@@ -1,0 +1,85 @@
+# Pseudogene vs. parent: model comparison
+
+Compares sequence-only classifiers that tell a pseudogene-derived protein (UniProt PE5)
+from its functional parent. The comparison covers composition baselines, a Transformer
+trained from scratch on amino-acid tokens, and models on ProtT5 embeddings. Every model
+uses the same grouped 5-fold split, so no pseudogene is ever tested against a parent or
+family member it was trained on.
+
+## Data
+
+- `dataset/clusters_Hong.json`: 658 pseudogene–parent pairs (1316 items). Item `id` 2k−1
+  is a pseudogene query, `id` 2k its top BLAST hit with PE1/2. Sequences are full-length
+  UniProt sequences.
+- `dataset/split.tsv` (built by `data.py`): `id, label, family, group, fold`.
+  - `family` is an MMseqs2 cluster of the full sequences (`easy-cluster --min-seq-id 0.5
+    -c 0.8 --cov-mode 0`).
+  - `group` is a connected component over shared pair, original cluster, family or
+    identical sequence. Folds come from `StratifiedGroupKFold` (seed 0). For test fold
+    k, fold k+1 is the validation fold used for early stopping.
+- `dataset/identity.tsv` (built by `identity.py`): BLAST percent identity of each
+  pseudogene to its parent, from `../MMseqs2Preprocessing/blast_results`. Both items of
+  a pair get the value. It is used only for reporting.
+- Only the sequence is ever a model input. `data.load_items` drops every annotation
+  field.
+
+## Layout
+
+| file | purpose |
+| --- | --- |
+| `data.py` | items, MMseqs2 re-clustering, groups, folds (core) |
+| `run.py` | trains and evaluates one configuration on all folds and seeds (core) |
+| `features.py` | sequence features (length, composition, …) and tokens |
+| `embed.py` | ProtT5 per-residue (fp16) and mean embeddings → `dataset/embeddings/` |
+| `identity.py` | pseudogene–parent identity from the BLAST XML |
+| `models/` | `logreg`, `mlp`, `transformer`, `la` (Light Attention) |
+| `run_all.sh` | every compared configuration |
+| `report.py` | comparison table with group-bootstrap CIs → `results/summary.md` |
+
+`--branch` selects the input and `--model` selects the architecture:
+
+| branch | vector input (`logreg`, `mlp`) | per-residue input (`transformer`, `la`) |
+| --- | --- | --- |
+| `length` | log length | – |
+| `meta` | sequence features | learned amino-acid embeddings, d=128 |
+| `plm` | mean ProtT5 | ProtT5 per residue projected to d=256 |
+
+`--fuse` adds the meta features before the head. Sequence models use crops of up to
+1024 residues: random crops in training, the N-terminal crop in evaluation.
+
+## Commands
+
+Use the `pp2-pseudo` environment, with `mmseqs` on `PATH`. Run from this folder.
+
+```bash
+python data.py        # MMseqs2 + groups + folds; prints fold balance and leakage check
+python identity.py    # identity file (needs ../MMseqs2Preprocessing/blast_results)
+python embed.py       # ProtT5 embeddings, about 1 min on one GPU, about 1 GB on disk
+```
+
+Smoke test (1 fold, 1 seed, 3 epochs, every model):
+
+```bash
+./run_all.sh --folds 1 --seeds 1 --epochs 3 --out results/smoke
+```
+
+Full comparison (5 folds × 3 seeds) and report:
+
+```bash
+./run_all.sh 2>&1 | tee results/run.log
+python report.py
+```
+
+Each configuration writes `results/<name>.metrics.tsv` (per-fold accuracy, AUROC, MCC)
+and `results/<name>.predictions.tsv` (per-item probabilities). Only
+`results/summary.md` is committed.
+
+## Limitations
+
+- The training settings shared by all models (learning rate 3e-4, early stopping on
+  validation AUROC) were chosen from validation curves on fold 1. Fold 1 is the
+  validation fold for test fold 0, but it is also a test fold in the cross-validation,
+  so the reported numbers are not fully independent of that choice. There is no
+  per-model tuning.
+- Accuracy and MCC use a fixed 0.5 threshold. Early stopping selects for ranking
+  (AUROC), not calibration, so these two metrics can understate a model.
