@@ -12,6 +12,7 @@ import identity
 from run import METRICS
 
 BINS = {"<50": (0, 50), "50–80": (50, 80), "80–95": (80, 95), "≥95": (95, 101)}
+COMPARED = {"auroc": "AUROC", "accuracy": "accuracy"}
 
 
 def read(path):
@@ -67,10 +68,10 @@ def main():
             for w in weights
         ])
 
-    def delta(name, reference, subset="all"):
+    def delta(name, reference, metric, subset="all"):
         if name == reference:
             return "–"
-        values = scores(name, "auroc", subset) - scores(reference, "auroc", subset)
+        values = scores(name, metric, subset) - scores(reference, metric, subset)
         return interval(values)
 
     def row(*cells):
@@ -81,23 +82,31 @@ def main():
         row("model", *(f"{b} (n={m.sum() // 2} pairs)" for b, m in bins.items())),
         row(*["---"] * (len(bins) + 1)),
     ])
+
+    def by_identity(metric, title):
+        yield from ("", f"## {title} by identity of pseudogene to parent (BLAST, %)")
+        yield from ("", header)
+        yield from (row(name, *(interval(scores(name, metric, b)) for b in bins))
+                    for name in prob)
+        for r in args.references:
+            yield from ("", f"### Paired Δ{title} vs {r} by identity", "", header)
+            yield from (row(name, *(delta(name, r, metric, b) for b in bins))
+                        for name in prob)
+
+    compared = [(m, r) for m in COMPARED for r in args.references]
     limitations = (data.ROOT / "README.md").read_text().split("## Limitations")[1]
     lines = [
         "# Model comparison", "",
         f"{len(y)} items in {count} homology groups, {data.FOLDS} grouped folds, "
         f"{seeds} seeds. Metrics on the pooled out-of-fold predictions, averaged over "
         f"seeds, with 95% CIs from {args.bootstrap} bootstrap resamples of groups. "
-        "ΔAUROC is the paired difference to the named run on the same resamples.", "",
-        row("model", *METRICS, *(f"ΔAUROC vs {r}" for r in args.references)),
-        row(*["---"] * (len(METRICS) + len(args.references) + 1)),
+        "Accuracy and MCC threshold at 0.5. Δ is the paired difference to the named "
+        "run on the same resamples.", "",
+        row("model", *METRICS, *(f"Δ{COMPARED[m]} vs {r}" for m, r in compared)),
+        row(*["---"] * (len(METRICS) + len(compared) + 1)),
         *(row(name, *(interval(scores(name, m)) for m in METRICS),
-              *(delta(name, r) for r in args.references)) for name in prob),
-        "", "## AUROC by identity of pseudogene to parent (BLAST, %)", "", header,
-        *(row(name, *(interval(scores(name, "auroc", b)) for b in bins))
-          for name in prob),
-        *(line for r in args.references for line in (
-            "", f"### Paired ΔAUROC vs {r} by identity", "", header,
-            *(row(name, *(delta(name, r, b) for b in bins)) for name in prob))),
+              *(delta(name, r, m) for m, r in compared)) for name in prob),
+        *(line for m, title in COMPARED.items() for line in by_identity(m, title)),
         "", "## Limitations" + limitations,
     ]
     summary = "\n".join(lines)
