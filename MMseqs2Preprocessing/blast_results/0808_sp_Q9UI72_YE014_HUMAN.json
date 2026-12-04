@@ -1,0 +1,265 @@
+{
+  "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "http://www.ebi.ac.uk/Tools/common/schema/ApplicationResult.xsd",
+  "Header": {
+    "program": {
+      "name": "blastp",
+      "version": "BLASTP 2.16.0+"
+    },
+    "commandLine": {
+      "command": "singularity exec $APPBIN/singularity/ncbiblast:2.16.0 /ncbiblast/bin/blastp -db \"uniprotkb\" -query ncbiblast-R20261113-205506-0532-43185901-p1m.sequence  -num_threads 32 -outfmt 11 -out ncbiblast-R20261113-205506-0532-43185901-p1m.archive -seg no -comp_based_stats F"
+    },
+    "parameters": {
+      "sequences": {
+        "total": 1,
+        "sequence": [
+          {
+            "number": 1,
+            "name": "sp|Q9UI72|YE014_HUMAN",
+            "type": "PROTEIN",
+            "length": 69
+          }
+        ]
+      },
+      "databases": {
+        "total": 1,
+        "sequences": 154263579,
+        "letters": 60059520377,
+        "database": [
+          {
+            "number": 1,
+            "name": "uniprotkb",
+            "type": "PROTEIN",
+            "created": "2026-11-02T10:56:00+00:00"
+          }
+        ]
+      },
+      "expectationUpper": 10.0,
+      "filter": "F",
+      "gapExtension": 1.0,
+      "gapOpen": 11.0,
+      "matrix": "BLOSUM62"
+    },
+    "timeInfo": {
+      "start": "2026-11-13T20:55:06+00:00",
+      "end": "2026-11-13T20:56:50+00:00",
+      "search": "P0Y0M0DT0H0M104.000S"
+    }
+  },
+  "SequenceSimilaritySearchResult": {
+    "hits": {
+      "total": 6,
+      "hit": [
+        {
+          "number": 1,
+          "database": "SP",
+          "id": "YE014_HUMAN",
+          "ac": "Q9UI72",
+          "length": 69,
+          "description": "Putative uncharacterized protein PRO0255 OS=Homo sapiens OX=9606 GN=PRO0255 PE=5 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 384,
+                "bits": 152.5,
+                "expectation": 5e-47,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 69,
+                  "text": "MGMALELYWLCGFRSYWPLGTNAENEGNRKENRRQMQSRNERGCNVRQTKTYRDREADRHIHGIACLLF"
+                },
+                "pattern": "MGMALELYWLCGFRSYWPLGTNAENEGNRKENRRQMQSRNERGCNVRQTKTYRDREADRHIHGIACLLF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 69,
+                  "text": "MGMALELYWLCGFRSYWPLGTNAENEGNRKENRRQMQSRNERGCNVRQTKTYRDREADRHIHGIACLLF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 2,
+          "database": "TR",
+          "id": "A0A1L9Q0U0_ASPVE",
+          "ac": "A0A1L9Q0U0",
+          "length": 182,
+          "description": "Uncharacterized protein OS=Aspergillus versicolor CBS 583.65 OX=1036611 GN=ASPVEDRAFT_56785 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 80,
+                "bits": 35.4,
+                "expectation": 3.5,
+                "identity": 39.0,
+                "positives": 56.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 24,
+                  "end": 64,
+                  "text": "ENEGNRKENRRQMQSRNERGCNVRQTKTYRDREADRHIHGI"
+                },
+                "pattern": "ENE N + NRR+  S   R C+  +T T  DR   +H+H +",
+                "matchSeq": {
+                  "start": 28,
+                  "end": 68,
+                  "text": "ENERNTRHNRRRTWSLPPRPCDASETSTISDRGDIQHLHRV"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 3,
+          "database": "TR",
+          "id": "A0A225W1L3_9STRA",
+          "ac": "A0A225W1L3",
+          "length": 602,
+          "description": "ZSWIM1/3 RNaseH-like domain-containing protein OS=Phytophthora megakarya OX=4795 GN=PHMEG_00015924 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 80,
+                "bits": 35.4,
+                "expectation": 4.1,
+                "identity": 33.3,
+                "positives": 51.9,
+                "gaps": 4,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 17,
+                  "end": 68,
+                  "text": "WPLGTNAENEGNRKENRRQMQSRNERGCNVRQTKTYRDREADRHIH--GIACLL"
+                },
+                "pattern": "WPL +     G  K  R++ QS+ +R   +  TK YR  + D+ +H   +A LL",
+                "matchSeq": {
+                  "start": 521,
+                  "end": 574,
+                  "text": "WPLSSGPVISGMTKAQRKRAQSKKDREVALELTKKYRQGKVDKIVHFDDVAALL"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 4,
+          "database": "TR",
+          "id": "A0ABP0AXV2_9PEZI",
+          "ac": "A0ABP0AXV2",
+          "length": 966,
+          "description": "Uncharacterized protein OS=Sporothrix eucalyptigena OX=1812306 GN=SEUCBS140593_001406 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 80,
+                "bits": 35.4,
+                "expectation": 4.1,
+                "identity": 34.1,
+                "positives": 58.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 22,
+                  "end": 62,
+                  "text": "NAENEGNRKENRRQMQSRNERGCNVRQTKTYRDREADRHIH"
+                },
+                "pattern": "N  N+ N + +R     RN+RG  V +T+ +RDR+ D  ++",
+                "matchSeq": {
+                  "start": 212,
+                  "end": 252,
+                  "text": "NDRNDRNDRNDRNDRNDRNDRGGRVDRTRNWRDRDPDNQLN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 5,
+          "database": "TR",
+          "id": "A0AA39KU13_9HYME",
+          "ac": "A0AA39KU13",
+          "length": 908,
+          "description": "RNA-binding protein 25 OS=Microctonus aethiopoides OX=144406 GN=PV328_007041 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 79,
+                "bits": 35.0,
+                "expectation": 5.7,
+                "identity": 38.1,
+                "positives": 54.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 18,
+                  "end": 59,
+                  "text": "PLGTNAENEGNRKENRRQMQSRNERGCNVRQTKTYRDREADR"
+                },
+                "pattern": "P+   A NE NR++ RR      ER     +T+T RDR+ +R",
+                "matchSeq": {
+                  "start": 316,
+                  "end": 357,
+                  "text": "PMSHKAHNESNRRDKRRSKSRSKERDRERDRTRTDRDRDRER"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 6,
+          "database": "TR",
+          "id": "A0A2Z6QM18_9GLOM",
+          "ac": "A0A2Z6QM18",
+          "length": 86,
+          "description": "Uncharacterized protein OS=Rhizophagus clarus OX=94130 GN=RclHR1_18480001 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 75,
+                "bits": 33.5,
+                "expectation": 7.7,
+                "identity": 39.0,
+                "positives": 53.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 21,
+                  "end": 61,
+                  "text": "TNAENEGNRKENRRQMQSRNERGCNVRQTKTYRDREADRHI"
+                },
+                "pattern": "T  ENEG +K+  R       +G N R+T+T R R+  R I",
+                "matchSeq": {
+                  "start": 7,
+                  "end": 47,
+                  "text": "TKGENEGKQKQRERPKGKAETKGKNERETETKRKRKQKRKI"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

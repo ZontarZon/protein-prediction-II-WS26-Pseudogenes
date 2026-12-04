@@ -1,0 +1,195 @@
+{
+  "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "http://www.ebi.ac.uk/Tools/common/schema/ApplicationResult.xsd",
+  "Header": {
+    "program": {
+      "name": "blastp",
+      "version": "BLASTP 2.16.0+"
+    },
+    "commandLine": {
+      "command": "singularity exec $APPBIN/singularity/ncbiblast:2.16.0 /ncbiblast/bin/blastp -db \"uniprotkb\" -query ncbiblast-R20261113-183042-0037-68719886-p1m.sequence  -num_threads 32 -outfmt 11 -out ncbiblast-R20261113-183042-0037-68719886-p1m.archive -seg no -comp_based_stats F"
+    },
+    "parameters": {
+      "sequences": {
+        "total": 1,
+        "sequence": [
+          {
+            "number": 1,
+            "name": "sp|Q3ED99|PUP9_ARATH",
+            "type": "PROTEIN",
+            "length": 45
+          }
+        ]
+      },
+      "databases": {
+        "total": 1,
+        "sequences": 154263579,
+        "letters": 60059520377,
+        "database": [
+          {
+            "number": 1,
+            "name": "uniprotkb",
+            "type": "PROTEIN",
+            "created": "2026-11-02T10:56:00+00:00"
+          }
+        ]
+      },
+      "expectationUpper": 10.0,
+      "filter": "F",
+      "gapExtension": 1.0,
+      "gapOpen": 11.0,
+      "matrix": "BLOSUM62"
+    },
+    "timeInfo": {
+      "start": "2026-11-13T18:30:42+00:00",
+      "end": "2026-11-13T18:32:17+00:00",
+      "search": "P0Y0M0DT0H0M95.000S"
+    }
+  },
+  "SequenceSimilaritySearchResult": {
+    "hits": {
+      "total": 4,
+      "hit": [
+        {
+          "number": 1,
+          "database": "TR",
+          "id": "A0A8T2H3E1_ARASU",
+          "ac": "A0A8T2H3E1",
+          "length": 45,
+          "description": "Uncharacterized protein OS=Arabidopsis suecica OX=45249 GN=ISN44_As01g018620 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 233,
+                "bits": 94.4,
+                "expectation": 1.1e-24,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 45,
+                  "text": "MDKEIHQFGKGHVLHQMLRILELEVIQIMPKVMTNKKKPTLHIGV"
+                },
+                "pattern": "MDKEIHQFGKGHVLHQMLRILELEVIQIMPKVMTNKKKPTLHIGV",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 45,
+                  "text": "MDKEIHQFGKGHVLHQMLRILELEVIQIMPKVMTNKKKPTLHIGV"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 2,
+          "database": "TR",
+          "id": "A0A8T2GG78_9BRAS",
+          "ac": "A0A8T2GG78",
+          "length": 45,
+          "description": "Uncharacterized protein OS=Arabidopsis thaliana x Arabidopsis arenosa OX=1240361 GN=ISN45_At01g018430 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 233,
+                "bits": 94.4,
+                "expectation": 1.1e-24,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 45,
+                  "text": "MDKEIHQFGKGHVLHQMLRILELEVIQIMPKVMTNKKKPTLHIGV"
+                },
+                "pattern": "MDKEIHQFGKGHVLHQMLRILELEVIQIMPKVMTNKKKPTLHIGV",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 45,
+                  "text": "MDKEIHQFGKGHVLHQMLRILELEVIQIMPKVMTNKKKPTLHIGV"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 3,
+          "database": "SP",
+          "id": "PUP9_ARATH",
+          "ac": "Q3ED99",
+          "length": 45,
+          "description": "Putative purine permease 9 OS=Arabidopsis thaliana OX=3702 GN=PUP9 PE=5 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 233,
+                "bits": 94.4,
+                "expectation": 1.1e-24,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 45,
+                  "text": "MDKEIHQFGKGHVLHQMLRILELEVIQIMPKVMTNKKKPTLHIGV"
+                },
+                "pattern": "MDKEIHQFGKGHVLHQMLRILELEVIQIMPKVMTNKKKPTLHIGV",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 45,
+                  "text": "MDKEIHQFGKGHVLHQMLRILELEVIQIMPKVMTNKKKPTLHIGV"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 4,
+          "database": "TR",
+          "id": "A0A9W8ZNE8_9PLEO",
+          "ac": "A0A9W8ZNE8",
+          "length": 320,
+          "description": "Peptidase C15, pyroglutamyl peptidase I-like protein OS=Didymella pomorum OX=749634 GN=N0V91_000385 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 74,
+                "bits": 33.1,
+                "expectation": 9.8,
+                "identity": 41.7,
+                "positives": 63.9,
+                "gaps": 6,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 12,
+                  "end": 45,
+                  "text": "HVLHQMLRILELEVIQIMPKVMTNKKKP--TLHIGV"
+                },
+                "pattern": "HV H+ +R+    V+ I+PK++T   KP   LHIG+",
+                "matchSeq": {
+                  "start": 90,
+                  "end": 125,
+                  "text": "HVHHEPIRVAYKNVVDIVPKLLTTTPKPDVVLHIGL"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

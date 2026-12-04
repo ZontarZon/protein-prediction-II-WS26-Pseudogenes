@@ -1,0 +1,405 @@
+{
+  "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "http://www.ebi.ac.uk/Tools/common/schema/ApplicationResult.xsd",
+  "Header": {
+    "program": {
+      "name": "blastp",
+      "version": "BLASTP 2.16.0+"
+    },
+    "commandLine": {
+      "command": "singularity exec $APPBIN/singularity/ncbiblast:2.16.0 /ncbiblast/bin/blastp -db \"uniprotkb\" -query ncbiblast-R20261113-195701-0749-94924914-p1m.sequence  -num_threads 32 -outfmt 11 -out ncbiblast-R20261113-195701-0749-94924914-p1m.archive -seg no -comp_based_stats F"
+    },
+    "parameters": {
+      "sequences": {
+        "total": 1,
+        "sequence": [
+          {
+            "number": 1,
+            "name": "sp|O29518|Y740_ARCFU",
+            "type": "PROTEIN",
+            "length": 202
+          }
+        ]
+      },
+      "databases": {
+        "total": 1,
+        "sequences": 154263579,
+        "letters": 60059520377,
+        "database": [
+          {
+            "number": 1,
+            "name": "uniprotkb",
+            "type": "PROTEIN",
+            "created": "2026-11-02T10:56:00+00:00"
+          }
+        ]
+      },
+      "expectationUpper": 10.0,
+      "filter": "F",
+      "gapExtension": 1.0,
+      "gapOpen": 11.0,
+      "matrix": "BLOSUM62"
+    },
+    "timeInfo": {
+      "start": "2026-11-13T19:57:01+00:00",
+      "end": "2026-11-13T20:00:51+00:00",
+      "search": "P0Y0M0DT0H0M230.000S"
+    }
+  },
+  "SequenceSimilaritySearchResult": {
+    "hits": {
+      "total": 10,
+      "hit": [
+        {
+          "number": 1,
+          "database": "SP",
+          "id": "Y740_ARCFU",
+          "ac": "O29518",
+          "length": 202,
+          "description": "Putative uncharacterized protein AF_0740 OS=Archaeoglobus fulgidus (strain ATCC 49558 / DSM 4304 / JCM 9628 / NBRC 100126 / VC-16) OX=224325 GN=AF_0740 PE=5 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 1059,
+                "bits": 412.5,
+                "expectation": 1.1e-145,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 202,
+                  "text": "MVVTAPVLPTLKTRTAPLSTLLSLTNFSTSGVMSAMSPKPSSSTSISLIIILPPYEVKLRTFIVYNSRLHVVPVEGLDEAVRTNFPRNLDYCGKKLRWWAEGVDERGPFIYFEVGLCHVVNVKSATLRSSPLNNIRCENLKAPPRQKLGYRSKSPYSHLHDLTSVVFCYVVGNLQHEQFLYLRGAIKFCADGDNQGLHAQGL"
+                },
+                "pattern": "MVVTAPVLPTLKTRTAPLSTLLSLTNFSTSGVMSAMSPKPSSSTSISLIIILPPYEVKLRTFIVYNSRLHVVPVEGLDEAVRTNFPRNLDYCGKKLRWWAEGVDERGPFIYFEVGLCHVVNVKSATLRSSPLNNIRCENLKAPPRQKLGYRSKSPYSHLHDLTSVVFCYVVGNLQHEQFLYLRGAIKFCADGDNQGLHAQGL",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 202,
+                  "text": "MVVTAPVLPTLKTRTAPLSTLLSLTNFSTSGVMSAMSPKPSSSTSISLIIILPPYEVKLRTFIVYNSRLHVVPVEGLDEAVRTNFPRNLDYCGKKLRWWAEGVDERGPFIYFEVGLCHVVNVKSATLRSSPLNNIRCENLKAPPRQKLGYRSKSPYSHLHDLTSVVFCYVVGNLQHEQFLYLRGAIKFCADGDNQGLHAQGL"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 2,
+          "database": "TR",
+          "id": "A0A165ZB19_9AGAM",
+          "ac": "A0A165ZB19",
+          "length": 62,
+          "description": "Uncharacterized protein OS=Athelia psychrophila OX=1759441 GN=FIBSPDRAFT_872609 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 83,
+                "bits": 36.6,
+                "expectation": 3.5,
+                "identity": 35.7,
+                "positives": 64.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 18,
+                  "end": 59,
+                  "text": "LSTLLSLTNFSTSGVMSAMSPKPSSSTSISLIIILPPYEVKL"
+                },
+                "pattern": "+STL SL+NF  + +++  +P P +++ IS+  + PPY   L",
+                "matchSeq": {
+                  "start": 18,
+                  "end": 59,
+                  "text": "VSTLRSLSNFQLTPILARSAPSPFATSRISIACVTPPYSALL"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 3,
+          "database": "TR",
+          "id": "A0A9D3PWL1_MEGAT",
+          "ac": "A0A9D3PWL1",
+          "length": 322,
+          "description": "Ig-like domain-containing protein OS=Megalops atlanticus OX=7932 GN=MATL_G00145170 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 90,
+                "bits": 39.3,
+                "expectation": 3.8,
+                "identity": 26.0,
+                "positives": 46.7,
+                "gaps": 8,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 12,
+                  "end": 150,
+                  "text": "KTRTAPLSTLLSLTNFSTSGVMSAMSPKPSSSTSISLIIILPPYEVKLR-TFIVYNSRLHVVPV------EGLDEAVRTNFPRNLDYCGKKLRWWAEGVDERGPFIY-FEVGLCHVVNVKS---ATLRSSPLNNIRCENLKAPPRQKLGY"
+                },
+                "pattern": "+ R   +S  L  T  S SGV    + +  S +S++L +++PP  + +R T + ++ R+  VPV      E  D+ V T    + +   +K+  W      +G +++   V +C ++ V        RS+ LNNI+ +   A P  K  Y",
+                "matchSeq": {
+                  "start": 174,
+                  "end": 322,
+                  "text": "RIRQGDISLTLRGTRLSDSGVYQCYTDQSQSLSSLTLHVLVPPQTISIRVTGMSFSLRVPHVPVDVYFSREAQDKGVYTVVQTSSNMTIEKVTLWIMPGPPQGFYMFVLVVSVCLILMVMKMGRCWRRSNYLNNIK-DYFYAKPSSKWIY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 4,
+          "database": "TR",
+          "id": "A0AAD4MDD0_9AGAM",
+          "ac": "A0AAD4MDD0",
+          "length": 284,
+          "description": "SMP-LTD domain-containing protein OS=Multifurca ochricompacta OX=376703 GN=B0F90DRAFT_1678996 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 89,
+                "bits": 38.9,
+                "expectation": 4.8,
+                "identity": 29.6,
+                "positives": 50.6,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 9,
+                  "end": 89,
+                  "text": "PTLKTRTAPLSTLLSLTNFSTSGVMSAMSPKPSSSTSISLIIILPPYEVKLRTFIVYNSRLHVVPVEGLDEAVRTNFPRNL"
+                },
+                "pattern": "PT+     P+S  +SL+ FS   V+  M P PS+S  +  + +LP + + L++  +  SR  +  V  L E + +   R L",
+                "matchSeq": {
+                  "start": 183,
+                  "end": 261,
+                  "text": "PTIGFARLPVSVTISLSAFSCHAVI--MPPSPSTSAPVLTLAMLPNFLLDLKSTSLLGSRAKLADVPKLHELIDSQIRRAL"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 5,
+          "database": "TR",
+          "id": "A0ABR4QMU1_9CEST",
+          "ac": "A0ABR4QMU1",
+          "length": 1693,
+          "description": "MPN domain-containing protein OS=Taenia crassiceps OX=6207 GN=TcWFU_000245 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 89,
+                "bits": 38.9,
+                "expectation": 7.0,
+                "identity": 29.2,
+                "positives": 49.1,
+                "gaps": 10,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 8,
+                  "end": 107,
+                  "text": "LPTLKTRTA--PLSTLLSLTNFSTSGVMSAMSPKPSSSTSISLIIILPPYEVKLRTFIV----YNSRLHVVPVEGLDEAVRTNFPRNLDYCGKKLRWWAEGVDERG"
+                },
+                "pattern": "LPT+ T ++      L   +N ++S +++ +S KP SST  + +  +   +  L T +V      SR+  +P E  D+ +R + P  L      LRWWA   + RG",
+                "matchSeq": {
+                  "start": 206,
+                  "end": 306,
+                  "text": "LPTVSTNSSLRRKDLLFEQSNEASSLMLTQLSSKPPSSTVAAAVYQITRLDAALNTLMVPPGNCTSRIPPLPDEQSDDKLRISEPERL-----FLRWWAMLENLRG"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 6,
+          "database": "TR",
+          "id": "B6HHR2_PENRW",
+          "ac": "B6HHR2",
+          "length": 485,
+          "description": "Pc21g18400 protein OS=Penicillium rubens (strain ATCC 28089 / DSM 1075 / NRRL 1951 / Wisconsin 54-1255) OX=500485 GN=Pc21g18400 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 88,
+                "bits": 38.5,
+                "expectation": 7.9,
+                "identity": 36.0,
+                "positives": 48.0,
+                "gaps": 15,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 34,
+                  "end": 98,
+                  "text": "SAMSPKPSSSTSISLIIILPPYEV----------KLRTFIVYNSRLHVVPVEGLDEAVRTNFPRNLDYCGKKLRW"
+                },
+                "pattern": "SA  P+  SS+ +S+   LPPY+           K RT   + SRL V+   GL  A+     R+L YC   LRW",
+                "matchSeq": {
+                  "start": 210,
+                  "end": 283,
+                  "text": "SAEPPRTRSSSDLSMAEPLPPYDEMRSPHYEEKPKRRTSATWQSRL-VISTSGLGVAMSEESLRSLQYCLTWLRW"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 7,
+          "database": "TR",
+          "id": "A0ABQ8WKJ4_PENCH",
+          "ac": "A0ABQ8WKJ4",
+          "length": 485,
+          "description": "Clock-controlled protein OS=Penicillium chrysogenum OX=5076 GN=N7505_006248 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 88,
+                "bits": 38.5,
+                "expectation": 7.9,
+                "identity": 36.0,
+                "positives": 48.0,
+                "gaps": 15,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 34,
+                  "end": 98,
+                  "text": "SAMSPKPSSSTSISLIIILPPYEV----------KLRTFIVYNSRLHVVPVEGLDEAVRTNFPRNLDYCGKKLRW"
+                },
+                "pattern": "SA  P+  SS+ +S+   LPPY+           K RT   + SRL V+   GL  A+     R+L YC   LRW",
+                "matchSeq": {
+                  "start": 210,
+                  "end": 283,
+                  "text": "SAEPPRTRSSSDLSMAEPLPPYDEMRSPHYEEKPKRRTSATWQSRL-VISTSGLGVAMSEESLRSLQYCLTWLRW"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 8,
+          "database": "TR",
+          "id": "A0A7N0VNC7_KALFE",
+          "ac": "A0A7N0VNC7",
+          "length": 103,
+          "description": "Uncharacterized protein OS=Kalanchoe fedtschenkoi OX=63787 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 83,
+                "bits": 36.6,
+                "expectation": 8.0,
+                "identity": 31.3,
+                "positives": 49.3,
+                "gaps": 1,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 25,
+                  "end": 90,
+                  "text": "TNFSTSGVMSAMSPKPSSSTSISLII-ILPPYEVKLRTFIVYNSRLHVVPVEGLDEAVRTNFPRNLD"
+                },
+                "pattern": "T+ S S   S++ P   SSTS+  ++ + PP  V      + N + HV  + GLD+A    + R  D",
+                "matchSeq": {
+                  "start": 11,
+                  "end": 77,
+                  "text": "TSSSISSASSSLPPSSKSSTSVDTVLAVSPPTTVNASAIQMVNIKTHVPIILGLDDATYRQWRRFFD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 9,
+          "database": "TR",
+          "id": "A0A6A6PKI2_9PEZI",
+          "ac": "A0A6A6PKI2",
+          "length": 89,
+          "description": "Secreted protein OS=Neohortaea acidophila OX=245834 GN=BDY17DRAFT_303049 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 82,
+                "bits": 36.2,
+                "expectation": 8.5,
+                "identity": 38.9,
+                "positives": 61.1,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 10,
+                  "end": 62,
+                  "text": "TLKTRTAPLSTLLSLTNFSTSGVMSAMSPKPSSSTSISLII-ILPPYEVKLRTF"
+                },
+                "pattern": "T  T  +P S   S+T+F +S  +S+ SP  S ST+ SL   +L  +E++LR+F",
+                "matchSeq": {
+                  "start": 36,
+                  "end": 89,
+                  "text": "TCVTSMSPSSLWSSVTSFLSSSAVSSTSPPVSPSTTSSLFFSLLVAFEIRLRSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 10,
+          "database": "TR",
+          "id": "A0AAV4STY5_CAEEX",
+          "ac": "A0AAV4STY5",
+          "length": 50,
+          "description": "Uncharacterized protein (Fragment) OS=Caerostris extrusa OX=172846 GN=CEXT_425861 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 79,
+                "bits": 35.0,
+                "expectation": 9.7,
+                "identity": 40.0,
+                "positives": 57.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 132,
+                  "end": 171,
+                  "text": "LNNIRCENLKAPPRQKLGYRSKSPYSHLHDLTSVVFCYVV"
+                },
+                "pattern": "+N IR + L  PP   LG R K P S+++ L   ++C VV",
+                "matchSeq": {
+                  "start": 3,
+                  "end": 42,
+                  "text": "INRIRLQGLVPPPENPLGLRRKEPSSNMYWLAVWIYCPVV"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

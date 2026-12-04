@@ -1,0 +1,2855 @@
+{
+  "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "http://www.ebi.ac.uk/Tools/common/schema/ApplicationResult.xsd",
+  "Header": {
+    "program": {
+      "name": "blastp",
+      "version": "BLASTP 2.16.0+"
+    },
+    "commandLine": {
+      "command": "singularity exec $APPBIN/singularity/ncbiblast:2.16.0 /ncbiblast/bin/blastp -db \"uniprotkb\" -query ncbiblast-R20261113-181656-0796-58851147-p1m.sequence  -num_threads 32 -outfmt 11 -out ncbiblast-R20261113-181656-0796-58851147-p1m.archive -seg no -comp_based_stats F"
+    },
+    "parameters": {
+      "sequences": {
+        "total": 1,
+        "sequence": [
+          {
+            "number": 1,
+            "name": "sp|Q08993|YP202_YEAST",
+            "type": "PROTEIN",
+            "length": 238
+          }
+        ]
+      },
+      "databases": {
+        "total": 1,
+        "sequences": 154263579,
+        "letters": 60059520377,
+        "database": [
+          {
+            "number": 1,
+            "name": "uniprotkb",
+            "type": "PROTEIN",
+            "created": "2026-11-02T10:56:00+00:00"
+          }
+        ]
+      },
+      "expectationUpper": 10.0,
+      "filter": "F",
+      "gapExtension": 1.0,
+      "gapOpen": 11.0,
+      "matrix": "BLOSUM62"
+    },
+    "timeInfo": {
+      "start": "2026-11-13T18:16:56+00:00",
+      "end": "2026-11-13T18:20:59+00:00",
+      "search": "P0Y0M0DT0H0M243.000S"
+    }
+  },
+  "SequenceSimilaritySearchResult": {
+    "hits": {
+      "total": 80,
+      "hit": [
+        {
+          "number": 1,
+          "database": "SP",
+          "id": "YP202_YEAST",
+          "ac": "Q08993",
+          "length": 238,
+          "description": "Putative uncharacterized protein YPR202W OS=Saccharomyces cerevisiae (strain ATCC 204508 / S288c) OX=559292 GN=YPR202W PE=5 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 1251,
+                "bits": 486.5,
+                "expectation": 9.2e-174,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 238,
+                  "text": "MEIENEQICTCIAQILHLLNSLIITFSDDDKTETGQSFVYIDGFLVKKHNNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSFPCPGTLSRNSECQAERQLYDAYFH"
+                },
+                "pattern": "MEIENEQICTCIAQILHLLNSLIITFSDDDKTETGQSFVYIDGFLVKKHNNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSFPCPGTLSRNSECQAERQLYDAYFH",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 238,
+                  "text": "MEIENEQICTCIAQILHLLNSLIITFSDDDKTETGQSFVYIDGFLVKKHNNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSFPCPGTLSRNSECQAERQLYDAYFH"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 2,
+          "database": "TR",
+          "id": "H0GQK4_SACCK",
+          "ac": "H0GQK4",
+          "length": 203,
+          "description": "YPR202W-like protein (Fragment) OS=Saccharomyces cerevisiae x Saccharomyces kudriavzevii (strain VIN7) OX=1095631 GN=VIN7_5291 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 1070,
+                "bits": 416.8,
+                "expectation": 1e-146,
+                "identity": 99.5,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 36,
+                  "end": 238,
+                  "text": "QSFVYIDGFLVKKHNNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSFPCPGTLSRNSECQAERQLYDAYFH"
+                },
+                "pattern": "QSFVYIDGFLVKKHNNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIV+SVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSFPCPGTLSRNSECQAERQLYDAYFH",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 203,
+                  "text": "QSFVYIDGFLVKKHNNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVVSVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSFPCPGTLSRNSECQAERQLYDAYFH"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 3,
+          "database": "TR",
+          "id": "B3LFC9_YEAS1",
+          "ac": "B3LFC9",
+          "length": 1059,
+          "description": "Helicase ATP-binding domain-containing protein (Fragment) OS=Saccharomyces cerevisiae (strain RM11-1a) OX=285006 GN=SCRG_00001 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 1108,
+                "bits": 431.4,
+                "expectation": 2.4e-141,
+                "identity": 99.5,
+                "positives": 99.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 214,
+                  "text": "MEIENEQICTCIAQILHLLNSLIITFSDDDKTETGQSFVYIDGFLVKKHNNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MEIENEQICTCIAQILHLLNSLIITF DDDKTETGQSFVYIDGFLVKKHNNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 214,
+                  "text": "MEIENEQICTCIAQILHLLNSLIITFLDDDKTETGQSFVYIDGFLVKKHNNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 4,
+          "database": "SP",
+          "id": "YRF17_YEAST",
+          "ac": "P0CX15",
+          "length": 1859,
+          "description": "Y' element ATP-dependent helicase protein 1 copy 7 OS=Saccharomyces cerevisiae (strain ATCC 204508 / S288c) OX=559292 GN=YRF1-7 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 1107,
+                "bits": 431.0,
+                "expectation": 2.8e-136,
+                "identity": 99.1,
+                "positives": 99.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 214,
+                  "text": "MEIENEQICTCIAQILHLLNSLIITFSDDDKTETGQSFVYIDGFLVKKHNNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MEIENEQICTCIAQILHLLNSLIITF DDDKTETGQSFVYIDGFLVKKHNNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIV+SVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 214,
+                  "text": "MEIENEQICTCIAQILHLLNSLIITFLDDDKTETGQSFVYIDGFLVKKHNNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVVSVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 5,
+          "database": "SP",
+          "id": "YRF16_YEAST",
+          "ac": "P53819",
+          "length": 1859,
+          "description": "Y' element ATP-dependent helicase protein 1 copy 6 OS=Saccharomyces cerevisiae (strain ATCC 204508 / S288c) OX=559292 GN=YRF1-6 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 1107,
+                "bits": 431.0,
+                "expectation": 2.8e-136,
+                "identity": 99.1,
+                "positives": 99.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 214,
+                  "text": "MEIENEQICTCIAQILHLLNSLIITFSDDDKTETGQSFVYIDGFLVKKHNNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MEIENEQICTCIAQILHLLNSLIITF DDDKTETGQSFVYIDGFLVKKHNNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIV+SVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 214,
+                  "text": "MEIENEQICTCIAQILHLLNSLIITFLDDDKTETGQSFVYIDGFLVKKHNNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVVSVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 6,
+          "database": "SP",
+          "id": "YRF13_YEAST",
+          "ac": "P0CX14",
+          "length": 1859,
+          "description": "Y' element ATP-dependent helicase protein 1 copy 3 OS=Saccharomyces cerevisiae (strain ATCC 204508 / S288c) OX=559292 GN=YRF1-3 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 1107,
+                "bits": 431.0,
+                "expectation": 2.8e-136,
+                "identity": 99.1,
+                "positives": 99.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 214,
+                  "text": "MEIENEQICTCIAQILHLLNSLIITFSDDDKTETGQSFVYIDGFLVKKHNNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MEIENEQICTCIAQILHLLNSLIITF DDDKTETGQSFVYIDGFLVKKHNNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIV+SVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 214,
+                  "text": "MEIENEQICTCIAQILHLLNSLIITFLDDDKTETGQSFVYIDGFLVKKHNNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVVSVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 7,
+          "database": "TR",
+          "id": "H0GFT2_SACCK",
+          "ac": "H0GFT2",
+          "length": 174,
+          "description": "YPR202W-like protein OS=Saccharomyces cerevisiae x Saccharomyces kudriavzevii (strain VIN7) OX=1095631 GN=VIN7_1574 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 914,
+                "bits": 356.7,
+                "expectation": 2.2e-123,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 238,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSFPCPGTLSRNSECQAERQLYDAYFH"
+                },
+                "pattern": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSFPCPGTLSRNSECQAERQLYDAYFH",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 174,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSFPCPGTLSRNSECQAERQLYDAYFH"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 8,
+          "database": "TR",
+          "id": "H0GFI7_SACCK",
+          "ac": "H0GFI7",
+          "length": 174,
+          "description": "YPR202W-like protein OS=Saccharomyces cerevisiae x Saccharomyces kudriavzevii (strain VIN7) OX=1095631 GN=VIN7_1467 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 913,
+                "bits": 356.3,
+                "expectation": 3.1e-123,
+                "identity": 99.4,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 238,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSFPCPGTLSRNSECQAERQLYDAYFH"
+                },
+                "pattern": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIV+SVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSFPCPGTLSRNSECQAERQLYDAYFH",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 174,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVVSVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSFPCPGTLSRNSECQAERQLYDAYFH"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 9,
+          "database": "SP",
+          "id": "YFG4_YEAST",
+          "ac": "P43540",
+          "length": 174,
+          "description": "Uncharacterized protein YFL064C OS=Saccharomyces cerevisiae (strain ATCC 204508 / S288c) OX=559292 GN=YFL064C PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 909,
+                "bits": 354.8,
+                "expectation": 1.3e-122,
+                "identity": 99.4,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 238,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSFPCPGTLSRNSECQAERQLYDAYFH"
+                },
+                "pattern": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAM+RKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSFPCPGTLSRNSECQAERQLYDAYFH",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 174,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMNRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSFPCPGTLSRNSECQAERQLYDAYFH"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 10,
+          "database": "SP",
+          "id": "YL462_YEAST",
+          "ac": "O13556",
+          "length": 202,
+          "description": "Putative uncharacterized protein YLR462W OS=Saccharomyces cerevisiae (strain ATCC 204508 / S288c) OX=559292 GN=YLR462W PE=5 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 771,
+                "bits": 301.6,
+                "expectation": 3.5e-101,
+                "identity": 98.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 214,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEK+VISVMVGKNV+KFLTFVEDEPDFQGGPIPSKYL+PKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 150,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKVVISVMVGKNVKKFLTFVEDEPDFQGGPIPSKYLVPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 11,
+          "database": "SP",
+          "id": "YHE9_YEAST",
+          "ac": "P38722",
+          "length": 271,
+          "description": "Uncharacterized protein YHL049C OS=Saccharomyces cerevisiae (strain ATCC 204508 / S288c) OX=559292 GN=YHL049C PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 776,
+                "bits": 303.5,
+                "expectation": 6.4e-101,
+                "identity": 99.3,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 214,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIV+SVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 150,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVVSVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 12,
+          "database": "TR",
+          "id": "H0GFW9_SACCK",
+          "ac": "H0GFW9",
+          "length": 308,
+          "description": "Yrf1-8p OS=Saccharomyces cerevisiae x Saccharomyces kudriavzevii (strain VIN7) OX=1095631 GN=VIN7_1576 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 777,
+                "bits": 303.9,
+                "expectation": 1.5e-100,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 214,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 150,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 13,
+          "database": "TR",
+          "id": "H0GQJ5_SACCK",
+          "ac": "H0GQJ5",
+          "length": 271,
+          "description": "YHL049C-like protein OS=Saccharomyces cerevisiae x Saccharomyces kudriavzevii (strain VIN7) OX=1095631 GN=VIN7_5282 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 770,
+                "bits": 301.2,
+                "expectation": 5.2e-100,
+                "identity": 98.7,
+                "positives": 99.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 214,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MKVSDRRKFEKANFDEFE ALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIV+SVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 150,
+                  "text": "MKVSDRRKFEKANFDEFELALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVVSVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 14,
+          "database": "SP",
+          "id": "YB111_YEAST",
+          "ac": "Q3E7Y5",
+          "length": 667,
+          "description": "Uncharacterized helicase-like protein YBL111C OS=Saccharomyces cerevisiae (strain ATCC 204508 / S288c) OX=559292 GN=YBL111C PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 776,
+                "bits": 303.5,
+                "expectation": 6.6e-96,
+                "identity": 99.3,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 214,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIV+SVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 150,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVVSVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 15,
+          "database": "TR",
+          "id": "H0GQM0_SACCK",
+          "ac": "H0GQM0",
+          "length": 145,
+          "description": "Yrf1-7p OS=Saccharomyces cerevisiae x Saccharomyces kudriavzevii (strain VIN7) OX=1095631 GN=VIN7_5307 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 716,
+                "bits": 280.4,
+                "expectation": 1.1e-93,
+                "identity": 97.2,
+                "positives": 98.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 206,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNR"
+                },
+                "pattern": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIV+SVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKK NLMVYTLFQVHTLKFNRKDYDTLSLFYL +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 142,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVVSVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKXNLMVYTLFQVHTLKFNRKDYDTLSLFYLEQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 16,
+          "database": "TR",
+          "id": "B3LUR8_YEAS1",
+          "ac": "B3LUR8",
+          "length": 988,
+          "description": "Helicase C-terminal domain-containing protein OS=Saccharomyces cerevisiae (strain RM11-1a) OX=285006 GN=SCRG_05607 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 776,
+                "bits": 303.5,
+                "expectation": 3.5e-93,
+                "identity": 99.3,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 214,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIV+SVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 150,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVVSVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 17,
+          "database": "TR",
+          "id": "H0GLL4_SACCK",
+          "ac": "H0GLL4",
+          "length": 147,
+          "description": "Yrf1-8p OS=Saccharomyces cerevisiae x Saccharomyces kudriavzevii (strain VIN7) OX=1095631 GN=VIN7_3541 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 710,
+                "bits": 278.1,
+                "expectation": 1e-92,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 202,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLF"
+                },
+                "pattern": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 138,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 18,
+          "database": "TR",
+          "id": "H0GQL1_SACCK",
+          "ac": "H0GQL1",
+          "length": 190,
+          "description": "Yrf1-8p OS=Saccharomyces cerevisiae x Saccharomyces kudriavzevii (strain VIN7) OX=1095631 GN=VIN7_5298 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 707,
+                "bits": 276.9,
+                "expectation": 1.2e-91,
+                "identity": 91.3,
+                "positives": 96.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 214,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MK+SD+RKFEKANF+EFESALNNKNDLV+C SITLFESI TEVRSFYEDEKS LIKVVK+RT AMDRKRSFEKIVI+VMV KNVQKFLTFVEDEPDFQ GPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYY+ELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 150,
+                  "text": "MKISDKRKFEKANFEEFESALNNKNDLVYCHSITLFESIRTEVRSFYEDEKSSLIKVVKYRTDAMDRKRSFEKIVIAVMVKKNVQKFLTFVEDEPDFQSGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYSELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 19,
+          "database": "SP",
+          "id": "YMN3_YEAST",
+          "ac": "Q03099",
+          "length": 1374,
+          "description": "Y' element ATP-dependent helicase YML133C OS=Saccharomyces cerevisiae (strain ATCC 204508 / S288c) OX=559292 GN=YML133C PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 776,
+                "bits": 303.5,
+                "expectation": 1.7e-91,
+                "identity": 99.3,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 214,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIV+SVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 150,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVVSVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 20,
+          "database": "SP",
+          "id": "YL067_YEAST",
+          "ac": "Q07888",
+          "length": 1374,
+          "description": "Y' element ATP-dependent helicase YLL067C OS=Saccharomyces cerevisiae (strain ATCC 204508 / S288c) OX=559292 GN=YLL067C PE=2 SV=2",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 776,
+                "bits": 303.5,
+                "expectation": 1.7e-91,
+                "identity": 99.3,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 214,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIV+SVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 150,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVVSVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 21,
+          "database": "SP",
+          "id": "YL066_YEAST",
+          "ac": "Q99208",
+          "length": 1374,
+          "description": "Y' element ATP-dependent helicase YLL066C OS=Saccharomyces cerevisiae (strain ATCC 204508 / S288c) OX=559292 GN=YLL066C PE=2 SV=2",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 776,
+                "bits": 303.5,
+                "expectation": 1.7e-91,
+                "identity": 99.3,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 214,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIV+SVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 150,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVVSVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 22,
+          "database": "SP",
+          "id": "YRF18_YEAST",
+          "ac": "P0CX22",
+          "length": 1796,
+          "description": "Y' element ATP-dependent helicase protein 1 copy 8 OS=Saccharomyces cerevisiae (strain ATCC 204508 / S288c) OX=559292 GN=YRF1-8 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 777,
+                "bits": 303.9,
+                "expectation": 3.3e-91,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 214,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 150,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 23,
+          "database": "SP",
+          "id": "YRF15_YEAST",
+          "ac": "P0CX21",
+          "length": 1796,
+          "description": "Y' element ATP-dependent helicase protein 1 copy 5 OS=Saccharomyces cerevisiae (strain ATCC 204508 / S288c) OX=559292 GN=YRF1-5 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 777,
+                "bits": 303.9,
+                "expectation": 3.3e-91,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 214,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 150,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 24,
+          "database": "SP",
+          "id": "YRF11_YEAST",
+          "ac": "P0CX20",
+          "length": 1796,
+          "description": "Y' element ATP-dependent helicase protein 1 copy 1 OS=Saccharomyces cerevisiae (strain ATCC 204508 / S288c) OX=559292 GN=YRF1-1 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 777,
+                "bits": 303.9,
+                "expectation": 3.3e-91,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 214,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 150,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 25,
+          "database": "SP",
+          "id": "YJW5_YEAST",
+          "ac": "P40889",
+          "length": 1758,
+          "description": "Y' element ATP-dependent helicase YJL225C OS=Saccharomyces cerevisiae (strain ATCC 204508 / S288c) OX=559292 GN=YJL225C PE=2 SV=2",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 772,
+                "bits": 302.0,
+                "expectation": 1.5e-90,
+                "identity": 98.7,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 214,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEK+VISVMVGKNV+KFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 150,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKVVISVMVGKNVKKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 26,
+          "database": "SP",
+          "id": "YIR7_YEAST",
+          "ac": "P40434",
+          "length": 1758,
+          "description": "Y' element ATP-dependent helicase YIL177C OS=Saccharomyces cerevisiae (strain ATCC 204508 / S288c) OX=559292 GN=YIL177C PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 772,
+                "bits": 302.0,
+                "expectation": 1.5e-90,
+                "identity": 98.7,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 214,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEK+VISVMVGKNV+KFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 150,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKVVISVMVGKNVKKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 27,
+          "database": "TR",
+          "id": "H0GQA4_SACCK",
+          "ac": "H0GQA4",
+          "length": 135,
+          "description": "Yrf1-7p (Fragment) OS=Saccharomyces cerevisiae x Saccharomyces kudriavzevii (strain VIN7) OX=1095631 GN=VIN7_5202 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 689,
+                "bits": 270.0,
+                "expectation": 1e-89,
+                "identity": 98.5,
+                "positives": 99.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 199,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTL"
+                },
+                "pattern": "MKVSDRRKFEKANFDEFE ALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIV+SVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTL",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 135,
+                  "text": "MKVSDRRKFEKANFDEFELALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVVSVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTL"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 28,
+          "database": "TR",
+          "id": "A0AA35J1I3_SACK1",
+          "ac": "A0AA35J1I3",
+          "length": 542,
+          "description": "SKDI11G3195 protein OS=Saccharomyces kudriavzevii (strain ATCC MYA-4449 / AS 2.2408 / CBS 8840 / NBRC 1802 / NCYC 2889) OX=226230 GN=SKDI11G3195 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 709,
+                "bits": 277.7,
+                "expectation": 3e-87,
+                "identity": 91.3,
+                "positives": 95.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 214,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MK+SD+RKFEK NF+EFESALNNKNDLVHC SITLFESI TEVRSFYEDEKS LIKVVK+RT AMDRKRSFEKIVI+VMV KNVQKFLTFVEDEPDFQ GPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYY+ELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 150,
+                  "text": "MKISDKRKFEKVNFEEFESALNNKNDLVHCHSITLFESIRTEVRSFYEDEKSSLIKVVKYRTDAMDRKRSFEKIVIAVMVKKNVQKFLTFVEDEPDFQSGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYSELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 29,
+          "database": "TR",
+          "id": "H0H2V4_SACCK",
+          "ac": "H0H2V4",
+          "length": 306,
+          "description": "Yrf1-7p (Fragment) OS=Saccharomyces cerevisiae x Saccharomyces kudriavzevii (strain VIN7) OX=1095631 GN=VIN7_8192 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 689,
+                "bits": 270.0,
+                "expectation": 3.2e-87,
+                "identity": 89.3,
+                "positives": 94.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 214,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MK+SD+RKFEKANF+EFESALNNKNDLVHC SITLFESI TEVRSFYEDEKSGLIKVVKFRT AMDRKRSFEKIVI+VMV KNVQKFLTFVEDEPD Q GPIPSKY  PKKINLMVYTLFQVHTLKFNR DY+TLSLFYLN+GYY+ELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 150,
+                  "text": "MKISDKRKFEKANFEEFESALNNKNDLVHCHSITLFESIRTEVRSFYEDEKSGLIKVVKFRTDAMDRKRSFEKIVIAVMVKKNVQKFLTFVEDEPDSQSGPIPSKYPTPKKINLMVYTLFQVHTLKFNRNDYNTLSLFYLNKGYYSELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 30,
+          "database": "TR",
+          "id": "A0AA35J8D2_SACK1",
+          "ac": "A0AA35J8D2",
+          "length": 916,
+          "description": "SKDI15G0025 protein OS=Saccharomyces kudriavzevii (strain ATCC MYA-4449 / AS 2.2408 / CBS 8840 / NBRC 1802 / NCYC 2889) OX=226230 GN=SKDI15G0025 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 709,
+                "bits": 277.7,
+                "expectation": 6e-84,
+                "identity": 91.3,
+                "positives": 95.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 214,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MK+SD+RKFEK NF+EFESALNNKNDLVHC SITLFESI TEVRSFYEDEKS LIKVVK+RT AMDRKRSFEKIVI+VMV KNVQKFLTFVEDEPDFQ GPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYY+ELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 150,
+                  "text": "MKISDKRKFEKVNFEEFESALNNKNDLVHCHSITLFESIRTEVRSFYEDEKSSLIKVVKYRTDAMDRKRSFEKIVIAVMVKKNVQKFLTFVEDEPDFQSGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYSELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 31,
+          "database": "TR",
+          "id": "H0GQL6_SACCK",
+          "ac": "H0GQL6",
+          "length": 674,
+          "description": "Yrf1-7p (Fragment) OS=Saccharomyces cerevisiae x Saccharomyces kudriavzevii (strain VIN7) OX=1095631 GN=VIN7_5303 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 686,
+                "bits": 268.9,
+                "expectation": 1.8e-82,
+                "identity": 89.3,
+                "positives": 93.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 214,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MK+SD+RKFEKANF+EFESALNNKNDLVHC SITLFESI TEVRSFYEDEKSGLIKVVKFRT AMDRKRSFEKIVI+VMV KNVQKFLTFVEDEPD Q GPIPSKY  PKKINLMVYTLFQVHTLKFNR DY+TLSLFYLN GYY+ELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 150,
+                  "text": "MKISDKRKFEKANFEEFESALNNKNDLVHCHSITLFESIRTEVRSFYEDEKSGLIKVVKFRTDAMDRKRSFEKIVIAVMVKKNVQKFLTFVEDEPDSQSGPIPSKYPTPKKINLMVYTLFQVHTLKFNRNDYNTLSLFYLNXGYYSELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 32,
+          "database": "TR",
+          "id": "A0AA35NI98_SACK1",
+          "ac": "A0AA35NI98",
+          "length": 1717,
+          "description": "Helicase C-terminal domain-containing protein OS=Saccharomyces kudriavzevii (strain ATCC MYA-4449 / AS 2.2408 / CBS 8840 / NBRC 1802 / NCYC 2889) OX=226230 GN=SKDI10G0030 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 709,
+                "bits": 277.7,
+                "expectation": 4.5e-82,
+                "identity": 91.3,
+                "positives": 95.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 214,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MK+SD+RKFEK NF+EFESALNNKNDLVHC SITLFESI TEVRSFYEDEKS LIKVVK+RT AMDRKRSFEKIVI+VMV KNVQKFLTFVEDEPDFQ GPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYY+ELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 150,
+                  "text": "MKISDKRKFEKVNFEEFESALNNKNDLVHCHSITLFESIRTEVRSFYEDEKSSLIKVVKYRTDAMDRKRSFEKIVIAVMVKKNVQKFLTFVEDEPDFQSGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYSELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 33,
+          "database": "TR",
+          "id": "A0AA35J643_SACK1",
+          "ac": "A0AA35J643",
+          "length": 1725,
+          "description": "Helicase C-terminal domain-containing protein OS=Saccharomyces kudriavzevii (strain ATCC MYA-4449 / AS 2.2408 / CBS 8840 / NBRC 1802 / NCYC 2889) OX=226230 GN=SKDI13G0030 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 709,
+                "bits": 277.7,
+                "expectation": 4.5e-82,
+                "identity": 91.3,
+                "positives": 95.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 214,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MK+SD+RKFEK NF+EFESALNNKNDLVHC SITLFESI TEVRSFYEDEKS LIKVVK+RT AMDRKRSFEKIVI+VMV KNVQKFLTFVEDEPDFQ GPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYY+ELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 150,
+                  "text": "MKISDKRKFEKVNFEEFESALNNKNDLVHCHSITLFESIRTEVRSFYEDEKSSLIKVVKYRTDAMDRKRSFEKIVIAVMVKKNVQKFLTFVEDEPDFQSGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYSELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 34,
+          "database": "TR",
+          "id": "A0AA35NQA0_SACK1",
+          "ac": "A0AA35NQA0",
+          "length": 1725,
+          "description": "SKDI03G1595 protein OS=Saccharomyces kudriavzevii (strain ATCC MYA-4449 / AS 2.2408 / CBS 8840 / NBRC 1802 / NCYC 2889) OX=226230 GN=SKDI03G1595 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 709,
+                "bits": 277.7,
+                "expectation": 4.5e-82,
+                "identity": 91.3,
+                "positives": 95.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 214,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MK+SD+RKFEK NF+EFESALNNKNDLVHC SITLFESI TEVRSFYEDEKS LIKVVK+RT AMDRKRSFEKIVI+VMV KNVQKFLTFVEDEPDFQ GPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYY+ELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 150,
+                  "text": "MKISDKRKFEKVNFEEFESALNNKNDLVHCHSITLFESIRTEVRSFYEDEKSSLIKVVKYRTDAMDRKRSFEKIVIAVMVKKNVQKFLTFVEDEPDFQSGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYSELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 35,
+          "database": "TR",
+          "id": "J5RW32_SACK1",
+          "ac": "J5RW32",
+          "length": 1725,
+          "description": "YRF1-6-like protein OS=Saccharomyces kudriavzevii (strain ATCC MYA-4449 / AS 2.2408 / CBS 8840 / NBRC 1802 / NCYC 2889) OX=226230 GN=YNL339C PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 709,
+                "bits": 277.7,
+                "expectation": 4.5e-82,
+                "identity": 91.3,
+                "positives": 95.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 214,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MK+SD+RKFEK NF+EFESALNNKNDLVHC SITLFESI TEVRSFYEDEKS LIKVVK+RT AMDRKRSFEKIVI+VMV KNVQKFLTFVEDEPDFQ GPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYY+ELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 150,
+                  "text": "MKISDKRKFEKVNFEEFESALNNKNDLVHCHSITLFESIRTEVRSFYEDEKSSLIKVVKYRTDAMDRKRSFEKIVIAVMVKKNVQKFLTFVEDEPDFQSGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYSELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 36,
+          "database": "TR",
+          "id": "A0AA35NN60_SACK1",
+          "ac": "A0AA35NN60",
+          "length": 1741,
+          "description": "Helicase C-terminal domain-containing protein OS=Saccharomyces kudriavzevii (strain ATCC MYA-4449 / AS 2.2408 / CBS 8840 / NBRC 1802 / NCYC 2889) OX=226230 GN=SKDI16G0030 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 709,
+                "bits": 277.7,
+                "expectation": 4.5e-82,
+                "identity": 91.3,
+                "positives": 95.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 214,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MK+SD+RKFEK NF+EFESALNNKNDLVHC SITLFESI TEVRSFYEDEKS LIKVVK+RT AMDRKRSFEKIVI+VMV KNVQKFLTFVEDEPDFQ GPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYY+ELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 150,
+                  "text": "MKISDKRKFEKVNFEEFESALNNKNDLVHCHSITLFESIRTEVRSFYEDEKSSLIKVVKYRTDAMDRKRSFEKIVIAVMVKKNVQKFLTFVEDEPDFQSGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYSELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 37,
+          "database": "TR",
+          "id": "A0AA35NIA1_SACK1",
+          "ac": "A0AA35NIA1",
+          "length": 1749,
+          "description": "SKDI11G3175 protein OS=Saccharomyces kudriavzevii (strain ATCC MYA-4449 / AS 2.2408 / CBS 8840 / NBRC 1802 / NCYC 2889) OX=226230 GN=SKDI11G3175 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 709,
+                "bits": 277.7,
+                "expectation": 4.5e-82,
+                "identity": 91.3,
+                "positives": 95.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 214,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MK+SD+RKFEK NF+EFESALNNKNDLVHC SITLFESI TEVRSFYEDEKS LIKVVK+RT AMDRKRSFEKIVI+VMV KNVQKFLTFVEDEPDFQ GPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYY+ELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 150,
+                  "text": "MKISDKRKFEKVNFEEFESALNNKNDLVHCHSITLFESIRTEVRSFYEDEKSSLIKVVKYRTDAMDRKRSFEKIVIAVMVKKNVQKFLTFVEDEPDFQSGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYSELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 38,
+          "database": "TR",
+          "id": "A0AA35IUF8_SACMI",
+          "ac": "A0AA35IUF8",
+          "length": 1470,
+          "description": "SMKI01G0955 protein OS=Saccharomyces mikatae IFO 1815 OX=226126 GN=SMKI01G0955 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 705,
+                "bits": 276.2,
+                "expectation": 1.3e-81,
+                "identity": 91.3,
+                "positives": 94.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 214,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MK+SD+RKFEKANF+EFESALNNKNDLVHC SITLFESI TEVRSFYEDEKS LIKVVK+RT AMDRKRSFEKIVI VMV KNVQKFLTFVEDEPDFQ GPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYD LSLFYLNRGYY+ELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 150,
+                  "text": "MKISDKRKFEKANFEEFESALNNKNDLVHCHSITLFESIRTEVRSFYEDEKSSLIKVVKYRTDAMDRKRSFEKIVIPVMVKKNVQKFLTFVEDEPDFQSGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDILSLFYLNRGYYSELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 39,
+          "database": "TR",
+          "id": "A0AA35NEQ2_SACMI",
+          "ac": "A0AA35NEQ2",
+          "length": 1869,
+          "description": "SMKI05G0005 protein OS=Saccharomyces mikatae IFO 1815 OX=226126 GN=SMKI12G5055 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 705,
+                "bits": 276.2,
+                "expectation": 1.6e-81,
+                "identity": 91.3,
+                "positives": 94.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 214,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MK+SD+RKFEKANF+EFESALNNKNDLVHC SITLFESI TEVRSFYEDEKS LIKVVK+RT AMDRKRSFEKIVI VMV KNVQKFLTFVEDEPDFQ GPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYD LSLFYLNRGYY+ELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 150,
+                  "text": "MKISDKRKFEKANFEEFESALNNKNDLVHCHSITLFESIRTEVRSFYEDEKSSLIKVVKYRTDAMDRKRSFEKIVIPVMVKKNVQKFLTFVEDEPDFQSGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDILSLFYLNRGYYSELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 40,
+          "database": "TR",
+          "id": "A0AA35NJ10_SACMI",
+          "ac": "A0AA35NJ10",
+          "length": 1859,
+          "description": "Helicase C-terminal domain-containing protein OS=Saccharomyces mikatae IFO 1815 OX=226126 GN=SMKI09G2080 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 648,
+                "bits": 254.2,
+                "expectation": 7.1e-74,
+                "identity": 85.3,
+                "positives": 91.3,
+                "gaps": 4,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 214,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "M+VSD+RKFEKANF+EFESALNNKNDL+HC SITLFE++ TEVRSFYEDEKSGLIKV KFRTGA+DRKRSFEKIVI+ MV KNVQKFLTFVEDE      P PSKYLIPKKINLMVYTLFQVHTLKFNRKDYD LSLFYLNRGYY+ELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 144,
+                  "text": "MEVSDKRKFEKANFEEFESALNNKNDLLHCHSITLFETVGTEVRSFYEDEKSGLIKVAKFRTGAIDRKRSFEKIVIAFMVKKNVQKFLTFVEDE------PYPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDILSLFYLNRGYYSELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 41,
+          "database": "TR",
+          "id": "A0AA35IZG5_SACMI",
+          "ac": "A0AA35IZG5",
+          "length": 1863,
+          "description": "Helicase C-terminal domain-containing protein OS=Saccharomyces mikatae IFO 1815 OX=226126 GN=SMKI08G0010 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 648,
+                "bits": 254.2,
+                "expectation": 7.1e-74,
+                "identity": 85.3,
+                "positives": 91.3,
+                "gaps": 4,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 214,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "M+VSD+RKFEKANF+EFESALNNKNDL+HC SITLFE++ TEVRSFYEDEKSGLIKV KFRTGA+DRKRSFEKIVI+ MV KNVQKFLTFVEDE      P PSKYLIPKKINLMVYTLFQVHTLKFNRKDYD LSLFYLNRGYY+ELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 144,
+                  "text": "MEVSDKRKFEKANFEEFESALNNKNDLLHCHSITLFETVGTEVRSFYEDEKSGLIKVAKFRTGAIDRKRSFEKIVIAFMVKKNVQKFLTFVEDE------PYPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDILSLFYLNRGYYSELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 42,
+          "database": "SP",
+          "id": "YE19_YEAST",
+          "ac": "P40104",
+          "length": 122,
+          "description": "Uncharacterized protein YER189W OS=Saccharomyces cerevisiae (strain ATCC 204508 / S288c) OX=559292 GN=YER189W PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 533,
+                "bits": 209.9,
+                "expectation": 3.6e-66,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 168,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPS"
+                },
+                "pattern": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPS",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 104,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 43,
+          "database": "SP",
+          "id": "YEI5_YEAST",
+          "ac": "P39972",
+          "length": 122,
+          "description": "Uncharacterized protein YEL075C OS=Saccharomyces cerevisiae (strain ATCC 204508 / S288c) OX=559292 GN=YEL075C PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 528,
+                "bits": 208.0,
+                "expectation": 2.1e-65,
+                "identity": 98.1,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 168,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPS"
+                },
+                "pattern": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEK+VISVMVGKNV+KFLTFVEDEPDFQGGPIPS",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 104,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKVVISVMVGKNVKKFLTFVEDEPDFQGGPIPS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 44,
+          "database": "TR",
+          "id": "A0A6C1DQH8_SACPS",
+          "ac": "A0A6C1DQH8",
+          "length": 113,
+          "description": "Sir1 ORC-binding domain-containing protein OS=Saccharomyces pastorianus OX=27292 GN=GRS66_001530 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 500,
+                "bits": 197.2,
+                "expectation": 2.7e-61,
+                "identity": 88.3,
+                "positives": 91.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 175,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKK"
+                },
+                "pattern": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEK+VISVMVGKNV+KFLTFVEDEPDF+        L P+K",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 111,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKVVISVMVGKNVKKFLTFVEDEPDFRADQSLQSILFPRK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 45,
+          "database": "TR",
+          "id": "A0A6C1DZW0_SACPS",
+          "ac": "A0A6C1DZW0",
+          "length": 144,
+          "description": "Y' element ATP-dependent helicase protein 1 copy 1 OS=Saccharomyces pastorianus OX=27292 GN=YRF11_3 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 449,
+                "bits": 177.6,
+                "expectation": 4e-53,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 129,
+                  "end": 214,
+                  "text": "MDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 86,
+                  "text": "MDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 46,
+          "database": "TR",
+          "id": "H0GCY8_SACCK",
+          "ac": "H0GCY8",
+          "length": 167,
+          "description": "Yrf1-8p OS=Saccharomyces cerevisiae x Saccharomyces kudriavzevii (strain VIN7) OX=1095631 GN=VIN7_0452 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 427,
+                "bits": 169.1,
+                "expectation": 1.8e-49,
+                "identity": 95.3,
+                "positives": 97.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 129,
+                  "end": 214,
+                  "text": "MDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MDRKRSFEKIVI+VMV KNVQKFLTFVEDEPDFQ GPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYY+ELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 86,
+                  "text": "MDRKRSFEKIVIAVMVKKNVQKFLTFVEDEPDFQSGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYSELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 47,
+          "database": "SP",
+          "id": "YH18_YEAST",
+          "ac": "P38899",
+          "length": 603,
+          "description": "Uncharacterized protein YHR218W OS=Saccharomyces cerevisiae (strain ATCC 204508 / S288c) OX=559292 GN=YHR218W PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 448,
+                "bits": 177.2,
+                "expectation": 3.2e-48,
+                "identity": 98.8,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 129,
+                  "end": 214,
+                  "text": "MDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MDRKRSFEKIV+SVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 86,
+                  "text": "MDRKRSFEKIVVSVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 48,
+          "database": "TR",
+          "id": "A0A6C1DWH3_SACPS",
+          "ac": "A0A6C1DWH3",
+          "length": 86,
+          "description": "Sir1 ORC-binding domain-containing protein OS=Saccharomyces pastorianus OX=27292 GN=GRS66_003768 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 390,
+                "bits": 154.8,
+                "expectation": 5.5e-45,
+                "identity": 96.3,
+                "positives": 97.6,
+                "gaps": 1,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 146,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGK"
+                },
+                "pattern": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRS  KIV+SVMVGK",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 81,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSL-KIVVSVMVGK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 49,
+          "database": "TR",
+          "id": "A0AA35JGI9_SACK1",
+          "ac": "A0AA35JGI9",
+          "length": 718,
+          "description": "YRF11-like helical domain-containing protein OS=Saccharomyces kudriavzevii (strain ATCC MYA-4449 / AS 2.2408 / CBS 8840 / NBRC 1802 / NCYC 2889) OX=226230 GN=SKDI07G0030 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 427,
+                "bits": 169.1,
+                "expectation": 1e-44,
+                "identity": 95.3,
+                "positives": 97.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 129,
+                  "end": 214,
+                  "text": "MDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MDRKRSFEKIVI+VMV KNVQKFLTFVEDEPDFQ GPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYY+ELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 86,
+                  "text": "MDRKRSFEKIVIAVMVKKNVQKFLTFVEDEPDFQSGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYSELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 50,
+          "database": "TR",
+          "id": "A0A6C1DRZ4_SACPS",
+          "ac": "A0A6C1DRZ4",
+          "length": 89,
+          "description": "Sir1 ORC-binding domain-containing protein OS=Saccharomyces pastorianus OX=27292 GN=GRS66_002096 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 385,
+                "bits": 152.9,
+                "expectation": 3.5e-44,
+                "identity": 96.3,
+                "positives": 96.3,
+                "gaps": 1,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 65,
+                  "end": 146,
+                  "text": "MKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGK"
+                },
+                "pattern": "MKVSDRRKFEKANFDEFE ALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRS  KIVISVMVGK",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 81,
+                  "text": "MKVSDRRKFEKANFDEFELALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSL-KIVISVMVGK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 51,
+          "database": "TR",
+          "id": "H0GQI5_SACCK",
+          "ac": "H0GQI5",
+          "length": 193,
+          "description": "YHL049C-like protein OS=Saccharomyces cerevisiae x Saccharomyces kudriavzevii (strain VIN7) OX=1095631 GN=VIN7_5271 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 383,
+                "bits": 152.1,
+                "expectation": 1.7e-42,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 143,
+                  "end": 214,
+                  "text": "MVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 72,
+                  "text": "MVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 52,
+          "database": "TR",
+          "id": "A0AA35J041_SACMI",
+          "ac": "A0AA35J041",
+          "length": 1141,
+          "description": "Helicase C-terminal domain-containing protein OS=Saccharomyces mikatae IFO 1815 OX=226126 GN=SMKI07G0030 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 353,
+                "bits": 140.6,
+                "expectation": 2.4e-34,
+                "identity": 81.9,
+                "positives": 86.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 132,
+                  "end": 214,
+                  "text": "KRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "K   +K+     + KNVQKFLTFVEDEPDFQ GPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYD LSLFYLNRGYY+ELSF",
+                "matchSeq": {
+                  "start": 6,
+                  "end": 88,
+                  "text": "KDLLKKLSFPSWLKKNVQKFLTFVEDEPDFQSGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDILSLFYLNRGYYSELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 53,
+          "database": "TR",
+          "id": "A0A7H9HPZ6_9SACH",
+          "ac": "A0A7H9HPZ6",
+          "length": 934,
+          "description": "Uncharacterized protein OS=Torulaspora globosa OX=48254 GN=HG537_0B07130 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 196,
+                "bits": 80.1,
+                "expectation": 1.7e-13,
+                "identity": 29.2,
+                "positives": 51.7,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 38,
+                  "end": 211,
+                  "text": "FVYIDGFLVK--KHNNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVE--DEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNE"
+                },
+                "pattern": "F+ + GFL++  K + ++ IVNF+     M  +++++ +     + +  L+ +NDL+   S  LFE I  E + FY D ++G IKVV  RT +  +K S  ++VI++    N +K+L + E    P F   P        +  N + + LF +  L F + D + +   YLN G+Y +",
+                "matchSeq": {
+                  "start": 11,
+                  "end": 187,
+                  "text": "FIAVGGFLLQAVKSDQRYKIVNFKYALRTMNEAEKKRLQNEELFDIDEYLSYENDLLDTSSKMLFEYIAPEQKDFYVDSETGAIKVVTGRTASAVKKSSATELVITITYPTNKKKYLRYSEALSAPTFT-NPQDLFTDTLETDNSLSHLLFDIEGLVFTKADSEIMKDCYLNIGFYQD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 54,
+          "database": "SP",
+          "id": "YRF12_YEAST",
+          "ac": "P40105",
+          "length": 1681,
+          "description": "Y' element ATP-dependent helicase protein 1 copy 2 OS=Saccharomyces cerevisiae (strain ATCC 204508 / S288c) OX=559292 GN=YRF1-2 PE=2 SV=2",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 193,
+                "bits": 79.0,
+                "expectation": 4.5e-13,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 179,
+                  "end": 214,
+                  "text": "MVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "MVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 36,
+                  "text": "MVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 55,
+          "database": "TR",
+          "id": "A0A7H9HWF0_9SACH",
+          "ac": "A0A7H9HWF0",
+          "length": 167,
+          "description": "Sir1 ORC-binding domain-containing protein OS=Torulaspora globosa OX=48254 GN=HG537_0E06030 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 170,
+                "bits": 70.1,
+                "expectation": 2.8e-11,
+                "identity": 31.9,
+                "positives": 58.0,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 38,
+                  "end": 154,
+                  "text": "FVYIDGFLVKKHNNQ--HTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTF"
+                },
+                "pattern": "++ +DG+L++  + +  + IV+F+  +++M + +R +FEK    + +  L+ ++DL  C S  LFE IPT+ R F+E  +    KVV  RT A  ++ S  + VI +    N +KFL +",
+                "matchSeq": {
+                  "start": 7,
+                  "end": 125,
+                  "text": "YINVDGYLLQAVDGETSYKIVSFKNARSRMSMKEREQFEKDELVDIDGYLSQESDLFDCTSKRLFEMIPTQQRLFWEQLEPRATKVVTTRTPAECKRSSTNEDVIQITYKANRKKFLRY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 56,
+          "database": "TR",
+          "id": "A0A7H9HNL1_9SACH",
+          "ac": "A0A7H9HNL1",
+          "length": 167,
+          "description": "Sir1 ORC-binding domain-containing protein OS=Torulaspora globosa OX=48254 GN=HG537_0A00110 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 168,
+                "bits": 69.3,
+                "expectation": 5.3e-11,
+                "identity": 32.8,
+                "positives": 57.1,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 38,
+                  "end": 154,
+                  "text": "FVYIDGFLVKKHNNQ--HTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTF"
+                },
+                "pattern": "++ +DG+L++  + +  + IV+F+  + KM + +R +FEK    + +  L+ ++DL  C S  LFE IPT+ R F+E  +    KVV  RT A  ++ S  + VI +    N +KFL +",
+                "matchSeq": {
+                  "start": 7,
+                  "end": 125,
+                  "text": "YINVDGYLLQAVDGETSYKIVSFKNARCKMSMKEREQFEKDELVDIDGYLSQESDLFDCTSKRLFEMIPTQQRLFWEQLEPRATKVVTTRTPAECKRSSTTEDVIQITYKANRKKFLRY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 57,
+          "database": "TR",
+          "id": "A0A0N7MMI4_9SACH",
+          "ac": "A0A0N7MMI4",
+          "length": 371,
+          "description": "LAQU0S36e00122g1_1 OS=Lachancea quebecensis OX=1654605 GN=LAQU0_S36e00122g PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 128,
+                "bits": 53.9,
+                "expectation": 8.5e-05,
+                "identity": 24.4,
+                "positives": 44.8,
+                "gaps": 6,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 41,
+                  "end": 209,
+                  "text": "IDGFL-VKKHNNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLM--VYTLFQVHTLKFNRKDYDTLSLFYLNRGYY"
+                },
+                "pattern": "+DGFL V +HN +  +++ ET    +  +++ +       +      N NDLV C S+ LF+ + T  ++F    +SG  +   +   AM R RS  +++I      +V+K   F  +E   Q  P    +L    +     ++    +   KFN  D D L  + +++  Y",
+                "matchSeq": {
+                  "start": 11,
+                  "end": 175,
+                  "text": "VDGFLIVSQHNGRKAVIDRETCCLSLNRAEKEQINAKKLRDLSRYRTNSNDLVPCESLPLFQIVGTVPQAF---TQSGCSERKSYTPNAMARARS--QLLIPAFFFSDVKKHFYFSNNEEGLQ--PRTRDFLTSAFVEERDDMFNTVNLEKTKFNTHDLDVLRCYAIDQDLY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 58,
+          "database": "TR",
+          "id": "A0A1G4MCC7_LACFM",
+          "ac": "A0A1G4MCC7",
+          "length": 627,
+          "description": "LAFE_0E00298g1_1 OS=Lachancea fermentati OX=4955 GN=LAFE_0E00298G PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 124,
+                "bits": 52.4,
+                "expectation": 0.00035,
+                "identity": 25.8,
+                "positives": 41.2,
+                "gaps": 8,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 36,
+                  "end": 209,
+                  "text": "QSFVYIDGFLVKKHNN-QHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFL-------TFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYY"
+                },
+                "pattern": "+ F  +DGF+VKK  +    +VN      +    +R K       +    L   ++L+ C S  LFE+  T VR  +    +G   VVK RT + D K++ E  VI +       +FL         + D  D +   + SK       N MV+ +  +  L    +DY+ L  +   R  Y",
+                "matchSeq": {
+                  "start": 24,
+                  "end": 198,
+                  "text": "ERFTVVDGFVVKKEKDGSRKVVNVTRGLARPTKEERAKISVHRLQDLSFFLAQSDELLPCSSRMLFETADT-VRKLFYRSPNGYKAVVKRRTKSPDIKKAREFEVIPINYPHKKFRFLYLNSVDDACISDHEDSRAEAVLSKN------NSMVFKMLHIEELPLLDEDYEVLKEYQFQRLAY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 59,
+          "database": "TR",
+          "id": "C5DDD3_LACTC",
+          "ac": "C5DDD3",
+          "length": 1548,
+          "description": "ATP-dependent RNA helicase OS=Lachancea thermotolerans (strain ATCC 56472 / CBS 6340 / NRRL Y-8284) OX=559295 GN=KLTH0B10318g PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 121,
+                "bits": 51.2,
+                "expectation": 0.00098,
+                "identity": 28.2,
+                "positives": 44.6,
+                "gaps": 5,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 38,
+                  "end": 209,
+                  "text": "FVYIDGFLVKKHNNQ-HTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKF-RTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPD---FQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYY"
+                },
+                "pattern": "F  IDGFLVKK  +    IVN  +   K    + R  EK          + K+DL+      LF+++ ++ + FY  E    IKVVK  +T + D +R+ E  VI + +  + +K+L   +D  D   ++ G   +   +    N  +       TL F  +DY  L  F L +  Y",
+                "matchSeq": {
+                  "start": 8,
+                  "end": 180,
+                  "text": "FAAIDGFLVKKDKSGLRRIVNTISTTFKPNKQEARCIEKLQLRNLALYFDCKDDLLPHDCPLLFKTVSSKRKLFYHTEDG--IKVVKSGKTSSRDMRRAIEHAVIEIPLSGSQKKYLVDCQDGIDQRLWREGRAMAP--LQNSNNSHITRTLACDTLLFTPQDYALLRSFALEKVLY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 60,
+          "database": "TR",
+          "id": "A0A370DA31_9GAMM",
+          "ac": "A0A370DA31",
+          "length": 423,
+          "description": "CheR-type methyltransferase domain-containing protein OS=endosymbiont of Galathealinum brachiosum OX=2200906 GN=DIZ80_14050 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 100,
+                "bits": 43.1,
+                "expectation": 0.34,
+                "identity": 32.3,
+                "positives": 59.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 49,
+                  "end": 110,
+                  "text": "HNNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSF"
+                },
+                "pattern": "+ N+H I   + YK K  +S + KF + N  + + AL NK D++ C ++ ++  IPT++ +F",
+                "matchSeq": {
+                  "start": 161,
+                  "end": 222,
+                  "text": "YQNKHFIKEDDFYKIKTAISKKVKFYQLNILQGDPALKNKFDVILCRNLLIYFDIPTKLTAF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 61,
+          "database": "TR",
+          "id": "A0ABV0HLW0_9ENTR",
+          "ac": "A0ABV0HLW0",
+          "length": 269,
+          "description": "3-deoxy-D-manno-oct-2-ulosonate III transferase WaaZ OS=Pseudocitrobacter cyperus OX=3112843 GN=waaZ PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 99,
+                "bits": 42.7,
+                "expectation": 0.35,
+                "identity": 26.6,
+                "positives": 45.6,
+                "gaps": 18,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 67,
+                  "end": 223,
+                  "text": "VSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTE-----------VRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQV-HTLKFNRKDYDTLSLFYLNRGYYNELSFPCPGTLSRN"
+                },
+                "pattern": "++D R   +   D +E + N++N +V+   I ++ES   E           +RSFY  EK GLIK +KF       KR    ++IS+ + K   + + F +D        I   Y      + + Y   Q+ ++L++ R     L L    + +Y+E + P P  LSR+",
+                "matchSeq": {
+                  "start": 68,
+                  "end": 217,
+                  "text": "LTDVRFLHQRRDDFYEFSKNSRNTIVN---IDVYESASEEDRKYIREHCLMIRSFYRREKGGLIKKIKFNI----LKRLHNDLLISIPLSKK-GRLVGFCKD--------ISVGYC---SCHTIAYAAIQIAYSLRYKRIICSGLDLTGNCQRFYDESNNPMPSELSRD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 62,
+          "database": "TR",
+          "id": "C5DLF8_LACTC",
+          "ac": "C5DLF8",
+          "length": 371,
+          "description": "KLTH0G00396p OS=Lachancea thermotolerans (strain ATCC 56472 / CBS 6340 / NRRL Y-8284) OX=559295 GN=KLTH0G00396g PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 99,
+                "bits": 42.7,
+                "expectation": 0.43,
+                "identity": 20.9,
+                "positives": 42.9,
+                "gaps": 6,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 41,
+                  "end": 214,
+                  "text": "IDGFLV-KKHNNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEP--DFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "+DGFL+  + N    I++ ET    +  +++         +      +K+ LV C S  LFE +    + F ++         +      + K +   +VI      +V+K+  F +      FQ G  P++ L+ ++ +L  +T  ++   KF+  D D L  + +++  Y +  F",
+                "matchSeq": {
+                  "start": 11,
+                  "end": 180,
+                  "text": "VDGFLIASQQNGTKVIIDHETCCLSLNKAEKDLISAKKLRDLSRYRKSKSKLVACESQLLFEIVTAAPQVFIQNS-----NYTREANKGNNIKYTQSLLVIPAFFFSDVKKYFFFSQGSKGLQFQTGDTPTRPLVEEREDL--FTNLELKKPKFSIHDLDVLRCYKIDQDLYAQECF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 63,
+          "database": "TR",
+          "id": "A0ABY1UPX0_9APIC",
+          "ac": "A0ABY1UPX0",
+          "length": 1494,
+          "description": "Insulinase, putative OS=Plasmodium gaboni OX=647221 GN=PGABG01_1115300 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 100,
+                "bits": 43.1,
+                "expectation": 0.44,
+                "identity": 29.2,
+                "positives": 51.7,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 17,
+                  "end": 103,
+                  "text": "HLLNSLIITFS-DDDKTETGQSFVYIDGFLVKKH-NNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESI"
+                },
+                "pattern": "+++N+ II FS + D T T QSF Y D     +  NN+H I+N E       ++++     +  D     +NNK+D+++    T  ++I",
+                "matchSeq": {
+                  "start": 1009,
+                  "end": 1097,
+                  "text": "YIINNPIINFSFNSDMTNTCQSFKYFDQDTNSQTINNKHDIMNSEEDTKSQTINNKHDIMNSEEDTKSQTINNKHDIINSEEDTKSQTI"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 64,
+          "database": "TR",
+          "id": "C5DFV4_LACTC",
+          "ac": "C5DFV4",
+          "length": 1258,
+          "description": "RNA helicase OS=Lachancea thermotolerans (strain ATCC 56472 / CBS 6340 / NRRL Y-8284) OX=559295 GN=KLTH0D00132g PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 98,
+                "bits": 42.4,
+                "expectation": 0.78,
+                "identity": 27.1,
+                "positives": 46.6,
+                "gaps": 5,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 38,
+                  "end": 152,
+                  "text": "FVYIDGFLVKKHNN---QHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFL"
+                },
+                "pattern": "F  I GFL+K + +   + T  N  + K   K  + ++  +         L  K DL++     LFE++ +E R FY  E  G+  V   RT + + +RS E  V+ + +    +K+L",
+                "matchSeq": {
+                  "start": 8,
+                  "end": 122,
+                  "text": "FAAIHGFLIKTNRDGTKRITCPNISSLKPTKK--EVQRILELKLQNLAVYLGMKEDLIYVDCPLLFETVTSEQRYFYSTE-DGMKAVRSGRTNSANTRRSIEYRVLPITLPNKTRKYL"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 65,
+          "database": "TR",
+          "id": "A0ACS3GF63_FRAAN",
+          "ac": "A0ACS3GF63",
+          "length": 256,
+          "description": "Uncharacterized protein OS=Fragaria ananassa OX=3747 GN=ACLB2K_002325 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 96,
+                "bits": 41.6,
+                "expectation": 0.81,
+                "identity": 28.7,
+                "positives": 49.4,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 7,
+                  "end": 91,
+                  "text": "QICTCIAQIL--HLLNSLIITFSDDDKTETGQSFVYIDGFLVKKHNNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDL"
+                },
+                "pattern": "QIC  I  I+  HLL +++    D D+      F  +D   VK   N H +   E + N+++VS     + ++  E ++ +N KN+L",
+                "matchSeq": {
+                  "start": 46,
+                  "end": 132,
+                  "text": "QICEQIEGIIMKHLLKTILSKKKDLDEMVAELQFYGVDPASVKDKLNGHPLFEDEDFSNEVRVSSTEPLKASSIREDDTCINKKNEL"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 66,
+          "database": "TR",
+          "id": "A9MKQ1_SALAR",
+          "ac": "A9MKQ1",
+          "length": 269,
+          "description": "Lipopolysaccharide core biosynthesis protein RfaZ OS=Salmonella arizonae (strain ATCC BAA-731 / CDC346-86 / RSK2980) OX=41514 GN=SARI_03926 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 95,
+                "bits": 41.2,
+                "expectation": 1.1,
+                "identity": 28.3,
+                "positives": 44.0,
+                "gaps": 16,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 66,
+                  "end": 223,
+                  "text": "KVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQV-HTLKFNRKDYDTLSLFYLNRGYYNELSFPCPGTLSRN"
+                },
+                "pattern": "K S   +F   N D +E A   ++D  +     L       +RSFY  EK G++K +KF       K+ ++ ++ISV   K   +   F +D        I   Y      + + YT  QV ++LK+NR     L L      +Y+E S P P  LS++",
+                "matchSeq": {
+                  "start": 83,
+                  "end": 217,
+                  "text": "KFSSNSQFTIVNLDVYEQA--GEDDKKYIQENCLI------IRSFYRREKGGVLKKIKFNF----LKQVYKALLISVPFSKR-GRLTGFSKD--------ISIGYC---SCHTIAYTAIQVAYSLKYNRIICSGLDLTGSCPRFYDEASGPMPSELSKD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 67,
+          "database": "TR",
+          "id": "A0A2X4SVG5_SALER",
+          "ac": "A0A2X4SVG5",
+          "length": 269,
+          "description": "Lipopolysaccharide core biosynthesis protein RfaZ OS=Salmonella enterica subsp. arizonae OX=59203 GN=waaZ PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 95,
+                "bits": 41.2,
+                "expectation": 1.1,
+                "identity": 28.3,
+                "positives": 44.0,
+                "gaps": 16,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 66,
+                  "end": 223,
+                  "text": "KVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQV-HTLKFNRKDYDTLSLFYLNRGYYNELSFPCPGTLSRN"
+                },
+                "pattern": "K S   +F   N D +E A   ++D  +     L       +RSFY  EK G++K +KF       K+ ++ ++ISV   K   +   F +D        I   Y      + + YT  QV ++LK+NR     L L      +Y+E S P P  LS++",
+                "matchSeq": {
+                  "start": 83,
+                  "end": 217,
+                  "text": "KFSSNSQFTIVNLDVYEQA--GEDDKKYIQENCLI------IRSFYRREKGGVLKKIKFNF----LKQVYKALLISVPFSKR-GRLTGFSKD--------ISIGYC---SCHTIAYTAIQVAYSLKYNRIICSGLDLTGSCPRFYDEASGPMPSELSKD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 68,
+          "database": "TR",
+          "id": "A0ACE2FJA2_9SACH",
+          "ac": "A0ACE2FJA2",
+          "length": 505,
+          "description": "DNA primase large subunit OS=Monosporozyma unispora OX=27294 GN=PRI2 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 96,
+                "bits": 41.6,
+                "expectation": 1.2,
+                "identity": 28.7,
+                "positives": 48.4,
+                "gaps": 12,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 62,
+                  "end": 175,
+                  "text": "KNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSIT-------LFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGG-PIPSKYLIPKK"
+                },
+                "pattern": "+NK +++ RR     NFD +ES  ++ ND     +         L+++I +   SFYE +  G I + +F T A+ R +   +I   +   KN+ +  T +  +P FQ   P+ S   I KK",
+                "matchSeq": {
+                  "start": 4,
+                  "end": 118,
+                  "text": "QNKRRIASRR-----NFDSYESNTDSLNDNKVILTSNNPEEEKRLYDTIYSSKLSFYEQQPQGEITLEQFETWAIARLKILLEIESGISRNKNLSEIETLI--KPQFQKFLPLNSDNFIDKK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 69,
+          "database": "TR",
+          "id": "C5DDD6_LACTC",
+          "ac": "C5DDD6",
+          "length": 1258,
+          "description": "RNA helicase OS=Lachancea thermotolerans (strain ATCC 56472 / CBS 6340 / NRRL Y-8284) OX=559295 GN=KLTH0B10428g PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 96,
+                "bits": 41.6,
+                "expectation": 1.4,
+                "identity": 27.1,
+                "positives": 45.8,
+                "gaps": 5,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 38,
+                  "end": 152,
+                  "text": "FVYIDGFLVKKHNN---QHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFL"
+                },
+                "pattern": "F  I GFL+K   +   + T  N  + K   K  + ++  +         L  K DL++     LFE++ +E R FY  E  G+  V   RT + + +RS E  V+ + +    +K+L",
+                "matchSeq": {
+                  "start": 8,
+                  "end": 122,
+                  "text": "FAAIHGFLIKTDRDGTKRITCPNISSLKPTKK--EVQRILELKLQNLAVYLGMKEDLIYVDCPLLFETVTSEQRYFYSTE-DGMKAVRSGRTNSANTRRSIEYRVLPITLPNKTRKYL"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 70,
+          "database": "TR",
+          "id": "G0WHV5_NAUDC",
+          "ac": "G0WHV5",
+          "length": 520,
+          "description": "DNA primase large subunit OS=Naumovozyma dairenensis (strain ATCC 10597 / BCRC 20456 / CBS 421 / NBRC 0211 / NRRL Y-12639) OX=1071378 GN=NDAI0K01750 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 93,
+                "bits": 40.4,
+                "expectation": 2.8,
+                "identity": 26.4,
+                "positives": 48.1,
+                "gaps": 8,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 62,
+                  "end": 162,
+                  "text": "KNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSIT-----LFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQ"
+                },
+                "pattern": "+NK K++ RR F+ + +   ++  N        P+ T     L++SI     SFY     G I + +F T A+DR +   +I   +   K++++  T +  +P FQ",
+                "matchSeq": {
+                  "start": 4,
+                  "end": 105,
+                  "text": "QNKRKIASRRNFDSSPY--VDNGSNESTPFALAPTSTEEEKKLYDSIYDSKLSFYTSRPQGEITLEQFETWAVDRLKILLEIESCISRNKSLKEIETII--KPQFQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 71,
+          "database": "TR",
+          "id": "A0A1J1H9P0_PLARL",
+          "ac": "A0A1J1H9P0",
+          "length": 831,
+          "description": "ABC transporter B family member 5, putative OS=Plasmodium relictum OX=85471 GN=MDR5 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 91,
+                "bits": 39.7,
+                "expectation": 5.5,
+                "identity": 24.6,
+                "positives": 44.9,
+                "gaps": 11,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 49,
+                  "end": 214,
+                  "text": "HNNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDL-VHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQVHTLKFNRKDYDTLSLFYLNRGYYNELSF"
+                },
+                "pattern": "+ N   ++N E+ KNK +  +++ FE AN D++ + LNNKN L  +      +E++     SF + +K+ ++K + F        +  EK+ I    G         +  E +++G      Y I K I+    T F+ + L  + ++        LNR  Y  L +",
+                "matchSeq": {
+                  "start": 397,
+                  "end": 546,
+                  "text": "NTNDTLLLNCESIKNKNENHNKKNFEIANNDDY-NVLNNKNILPENIKGAIKYENVNFSYNSF-DKKKNKILKNIHFEI------KENEKVAIIGKSGSGKSTLWKLLTREYEYEGNIYVDNYNI-KDIH---KTYFKKNILSISEQECS-----ILNRSLYENLIY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 72,
+          "database": "TR",
+          "id": "A0A0K0EQR1_STRER",
+          "ac": "A0A0K0EQR1",
+          "length": 424,
+          "description": "Nuclear receptor domain-containing protein OS=Strongyloides stercoralis OX=6248 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 90,
+                "bits": 39.3,
+                "expectation": 6.2,
+                "identity": 24.3,
+                "positives": 40.9,
+                "gaps": 15,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 62,
+                  "end": 223,
+                  "text": "KNKMKVSDR----RKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRS--FYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDE-----------PDFQGGPIPSKYLIPKKINLMVYTLFQVHT-LK-FNRKDYDTLSLFYLNRGYYNELSFPCPGTLSRN"
+                },
+                "pattern": "+N +KV+D+       E+ N   FE            P+I       TEV++          L+  +K     +++  + EK+ I+  +   ++KF+ F E             PDF G P   KY + KK   ++ TL +++T LK F   +   + LF     Y +     C G L +N",
+                "matchSeq": {
+                  "start": 111,
+                  "end": 282,
+                  "text": "QNIVKVNDKSLCTNNVERINLINFEKCSET-------PNIEYNNDFKTEVKTEELINLPLQALMLTIKDFLSTINKDLTIEKVSITNNI--TLKKFILFTESSINILFQKLMQAPDFVGIPYDDKYQMFKKKFPIILTLERIYTSLKLFKNCENKNIILFENTEAYDDNFGILCDGELDKN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 73,
+          "database": "TR",
+          "id": "A0A0F6B8L2_SALT1",
+          "ac": "A0A0F6B8L2",
+          "length": 269,
+          "description": "Lipopolysaccharide core biosynthesis protein OS=Salmonella typhimurium (strain 14028s / SGSC 2262) OX=588858 GN=rfaZ PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 89,
+                "bits": 38.9,
+                "expectation": 6.6,
+                "identity": 26.9,
+                "positives": 42.3,
+                "gaps": 26,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 50,
+                  "end": 223,
+                  "text": "NNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQV-HTLKFNRKDYDTLSLFYLNRGYYNELSFPCPGTLSRN"
+                },
+                "pattern": "N+Q TIVN + Y+ +  V D++  E+             N L+              +RSFY  EK G +K +KF       KR  + ++ISV + K   +   F +D        I   Y      + + YT  QV ++LK+ R     L L      +Y+E + P P  LS++",
+                "matchSeq": {
+                  "start": 87,
+                  "end": 217,
+                  "text": "NSQFTIVNLDVYE-QASVDDQKYIEE-------------NCLI--------------IRSFYRREKGGFLKKIKFNI----LKRVHKALLISVPLSKR-GRLAGFCKD--------ISIGYC---SCHTIAYTAIQVAYSLKYGRIICSGLDLTGSCPRFYDESTSPMPSELSKD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 74,
+          "database": "TR",
+          "id": "Q8Z2G0_SALTI",
+          "ac": "Q8Z2G0",
+          "length": 269,
+          "description": "Lipopolysaccharide core biosynthesis protein RfaZ OS=Salmonella typhi OX=90370 GN=waaZ PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 89,
+                "bits": 38.9,
+                "expectation": 6.6,
+                "identity": 26.9,
+                "positives": 42.3,
+                "gaps": 26,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 50,
+                  "end": 223,
+                  "text": "NNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQV-HTLKFNRKDYDTLSLFYLNRGYYNELSFPCPGTLSRN"
+                },
+                "pattern": "N+Q TIVN + Y+ +  V D++  E+             N L+              +RSFY  EK G +K +KF       KR  + ++ISV + K   +   F +D        I   Y      + + YT  QV ++LK+ R     L L      +Y+E + P P  LS++",
+                "matchSeq": {
+                  "start": 87,
+                  "end": 217,
+                  "text": "NSQFTIVNLDVYE-QASVDDQKYIEE-------------NCLI--------------IRSFYRREKGGFLKKIKFNI----LKRVHKALLISVPLSKR-GRLAGFCKD--------ISIGYC---SYHTIAYTAIQVAYSLKYGRIICSGLDLTGSCPRFYDESTSPMPSELSKD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 75,
+          "database": "TR",
+          "id": "A0A0H3NHF5_SALTS",
+          "ac": "A0A0H3NHF5",
+          "length": 269,
+          "description": "Lipopolysaccharide core biosynthesis protein RfaZ OS=Salmonella typhimurium (strain SL1344) OX=216597 GN=rfaZ PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 89,
+                "bits": 38.9,
+                "expectation": 6.6,
+                "identity": 26.9,
+                "positives": 42.3,
+                "gaps": 26,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 50,
+                  "end": 223,
+                  "text": "NNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQV-HTLKFNRKDYDTLSLFYLNRGYYNELSFPCPGTLSRN"
+                },
+                "pattern": "N+Q TIVN + Y+ +  V D++  E+             N L+              +RSFY  EK G +K +KF       KR  + ++ISV + K   +   F +D        I   Y      + + YT  QV ++LK+ R     L L      +Y+E + P P  LS++",
+                "matchSeq": {
+                  "start": 87,
+                  "end": 217,
+                  "text": "NSQFTIVNLDVYE-QASVDDQKYIEE-------------NCLI--------------IRSFYRREKGGFLKKIKFNI----LKRVHKALLISVPLSKR-GRLAGFCKD--------ISIGYC---SCHTIAYTAIQVAYSLKYGRIICSGLDLTGSCPRFYDESTSPMPSELSKD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 76,
+          "database": "SP",
+          "id": "WAAZ_SALTY",
+          "ac": "P26473",
+          "length": 269,
+          "description": "Probable 3-deoxy-manno-octulosonic acid transferase OS=Salmonella typhimurium (strain LT2 / SGSC1412 / ATCC 700720) OX=99287 GN=waaZ PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 89,
+                "bits": 38.9,
+                "expectation": 6.6,
+                "identity": 26.9,
+                "positives": 42.3,
+                "gaps": 26,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 50,
+                  "end": 223,
+                  "text": "NNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKFLTFVEDEPDFQGGPIPSKYLIPKKINLMVYTLFQV-HTLKFNRKDYDTLSLFYLNRGYYNELSFPCPGTLSRN"
+                },
+                "pattern": "N+Q TIVN + Y+ +  V D++  E+             N L+              +RSFY  EK G +K +KF       KR  + ++ISV + K   +   F +D        I   Y      + + YT  QV ++LK+ R     L L      +Y+E + P P  LS++",
+                "matchSeq": {
+                  "start": 87,
+                  "end": 217,
+                  "text": "NSQFTIVNLDVYE-QASVDDQKYIEE-------------NCLI--------------IRSFYRREKGGFLKKIKFNI----LKRVHKALLISVPLSKR-GRLAGFCKD--------ISIGYC---SCHTIAYTAIQVAYSLKYGRIICSGLDLTGSCPRFYDESTSPMPSELSKD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 77,
+          "database": "TR",
+          "id": "A0AAV5LXI0_9ROSI",
+          "ac": "A0AAV5LXI0",
+          "length": 676,
+          "description": "Uncharacterized protein OS=Rubroshorea leprosula OX=152421 GN=SLEP1_g49032 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 90,
+                "bits": 39.3,
+                "expectation": 7.1,
+                "identity": 25.2,
+                "positives": 49.5,
+                "gaps": 6,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 49,
+                  "end": 151,
+                  "text": "HNNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKF"
+                },
+                "pattern": "H+NQ T+ N +  K + KV +RR  ++ N DE+ +A++  N  +      L E +  +   F+E     ++++   R    D+KR   ++V  V   K+ + +",
+                "matchSeq": {
+                  "start": 445,
+                  "end": 541,
+                  "text": "HDNQFTMTNDKRRKTRKKVDERR--QQTNLDEY-AAIDIHNITLIYLKRDLLERLIDDADKFHEKVVGSIVRI---RISGSDQKRDMHRLVQVVGTSKSAEPY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 78,
+          "database": "TR",
+          "id": "A0A9Q0JF68_9ROSI",
+          "ac": "A0A9Q0JF68",
+          "length": 141,
+          "description": "MHF histone-fold complex component OS=Turnera subulata OX=218843 GN=MHF1 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 86,
+                "bits": 37.7,
+                "expectation": 7.1,
+                "identity": 26.7,
+                "positives": 46.5,
+                "gaps": 6,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 97,
+                  "text": "MEIENEQICTCIAQI-LHLLNSLIITFSDDDKTETGQSFVYIDGFLVKKHNNQHTIVNFETYKNKMKVSD---RRKFEKANFDEFESALNNKNDLVHCPSI"
+                },
+                "pattern": "MEI +E I TCI+ + LH    L   F +      G+  VY D  ++  H N+H      ++ N +K  +    RK +K +  E ++  +    ++H P +",
+                "matchSeq": {
+                  "start": 43,
+                  "end": 141,
+                  "text": "MEI-SEPIVTCISDLALHYTEQLAKEF-ELFAQHAGRKTVYTDDVILSAHRNEHLSTLLRSFCNDLKAKEPQSERKRKKVSKKEDKATASASASVIHIPDV"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 79,
+          "database": "TR",
+          "id": "V7PBR3_PLAYE",
+          "ac": "V7PBR3",
+          "length": 257,
+          "description": "Fam-b protein OS=Plasmodium yoelii 17X OX=1323249 GN=YYC_05580 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 88,
+                "bits": 38.5,
+                "expectation": 8.5,
+                "identity": 28.7,
+                "positives": 43.9,
+                "gaps": 7,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 21,
+                  "end": 170,
+                  "text": "SLIITFSD--DDKTETGQSFVYIDGFLVKKHNNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNK-NDLVHCPSITLFESIPTEVRSFYEDEKSGLIKVVKFRTGAMDRKRSFEKIVISVMVGKNVQKF----LTFVEDEPDFQGGPIPSKY"
+                },
+                "pattern": "SL+  F+D  DD  E       ID   +KKH   +  +NF+   +K K     KF +   +E +  L+NK N  +   SI   E I  +  + Y  E   L K+   +   +   RS++K  I+  + K V KF    L F+        GP+ +KY",
+                "matchSeq": {
+                  "start": 96,
+                  "end": 248,
+                  "text": "SLVNQFNDCNDDNKEITSIRNVIDSH-IKKHKESNISLNFKNLDSKTK-KKINKF-RTELEEVKKELDNKMNSELEMQSI-YDEQIVNKDENSYVSEHQDLEKLKNDKYNEVILSRSYKKFKITRKMKKEVTKFTMACLGFIVVVFSILIGPVVNKY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 80,
+          "database": "TR",
+          "id": "A0A3Q2VJP6_HAPBU",
+          "ac": "A0A3Q2VJP6",
+          "length": 98,
+          "description": "BHLH domain-containing protein OS=Haplochromis burtoni OX=8153 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 83,
+                "bits": 36.6,
+                "expectation": 9.2,
+                "identity": 25.8,
+                "positives": 41.9,
+                "gaps": 4,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 95,
+                  "text": "IENEQICTCIAQILHLLNSLIITFSDDDKTETGQSFVYIDGFLVKKHNNQHTIVNFETYKNKMKVSDRRKFEKANFDEFESALNNKNDLVHCP"
+                },
+                "pattern": "+  E+I TCI Q+  LL    +    D K E          FL +    +    N  T+ NK++ +  +K ++A+F    S + N      CP",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 89,
+                  "text": "LRRERINTCIEQLKSLLGPEFLKQQPDSKLEKADILEMTVCFLTQLQQQR----NLLTHCNKLQTASDKKLKEADFSPLSSTVQNMITKNKCP"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

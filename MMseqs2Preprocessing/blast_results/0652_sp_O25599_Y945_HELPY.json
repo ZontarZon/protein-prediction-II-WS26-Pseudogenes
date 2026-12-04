@@ -1,0 +1,195 @@
+{
+  "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "http://www.ebi.ac.uk/Tools/common/schema/ApplicationResult.xsd",
+  "Header": {
+    "program": {
+      "name": "blastp",
+      "version": "BLASTP 2.16.0+"
+    },
+    "commandLine": {
+      "command": "singularity exec $APPBIN/singularity/ncbiblast:2.16.0 /ncbiblast/bin/blastp -db \"uniprotkb\" -query ncbiblast-R20261113-195649-0450-44866870-p1m.sequence  -num_threads 32 -outfmt 11 -out ncbiblast-R20261113-195649-0450-44866870-p1m.archive -seg no -comp_based_stats F"
+    },
+    "parameters": {
+      "sequences": {
+        "total": 1,
+        "sequence": [
+          {
+            "number": 1,
+            "name": "sp|O25599|Y945_HELPY",
+            "type": "PROTEIN",
+            "length": 98
+          }
+        ]
+      },
+      "databases": {
+        "total": 1,
+        "sequences": 154263579,
+        "letters": 60059520377,
+        "database": [
+          {
+            "number": 1,
+            "name": "uniprotkb",
+            "type": "PROTEIN",
+            "created": "2026-11-02T10:56:00+00:00"
+          }
+        ]
+      },
+      "expectationUpper": 10.0,
+      "filter": "F",
+      "gapExtension": 1.0,
+      "gapOpen": 11.0,
+      "matrix": "BLOSUM62"
+    },
+    "timeInfo": {
+      "start": "2026-11-13T19:56:49+00:00",
+      "end": "2026-11-13T19:59:51+00:00",
+      "search": "P0Y0M0DT0H0M182.000S"
+    }
+  },
+  "SequenceSimilaritySearchResult": {
+    "hits": {
+      "total": 4,
+      "hit": [
+        {
+          "number": 1,
+          "database": "SP",
+          "id": "Y945_HELPY",
+          "ac": "O25599",
+          "length": 98,
+          "description": "Putative uncharacterized protein HP_0945 OS=Helicobacter pylori (strain ATCC 700392 / 26695) OX=85962 GN=HP_0945 PE=5 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 487,
+                "bits": 192.2,
+                "expectation": 7.7e-62,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 98,
+                  "text": "MVYLPTIPKKLFVSRLTILILVTPPLLAAFSTEQLPAATRLKTLQQLARPSLEYCASFPETGIVTIVIRVPVGEEDAQPLIKTPKHTLANFKRNLKSS"
+                },
+                "pattern": "MVYLPTIPKKLFVSRLTILILVTPPLLAAFSTEQLPAATRLKTLQQLARPSLEYCASFPETGIVTIVIRVPVGEEDAQPLIKTPKHTLANFKRNLKSS",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 98,
+                  "text": "MVYLPTIPKKLFVSRLTILILVTPPLLAAFSTEQLPAATRLKTLQQLARPSLEYCASFPETGIVTIVIRVPVGEEDAQPLIKTPKHTLANFKRNLKSS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 2,
+          "database": "TR",
+          "id": "A0ABQ5M8Z6_9FIRM",
+          "ac": "A0ABQ5M8Z6",
+          "length": 2039,
+          "description": "Cyclic beta 1-2 glucan synthetase OS=Lacrimispora amygdalina OX=253257 GN=LAD12857_33510 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 90,
+                "bits": 39.3,
+                "expectation": 0.52,
+                "identity": 33.3,
+                "positives": 51.6,
+                "gaps": 5,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 95,
+                  "text": "TIPKKLFVSRLTILILVTPPLLAAFSTEQLP-AATRLKTLQQLARPSLEYCASFPETGIVTIVIRVPVG--EEDAQPLIKTPKHTLANFKRNL"
+                },
+                "pattern": "T+ K   VSR  I++L   PLL   S E +    TR  T++++  P+L+Y    PE     +V+ V V   E+  + + +  KH LAN + NL",
+                "matchSeq": {
+                  "start": 461,
+                  "end": 551,
+                  "text": "TLGKMQTVSRSVIILLAVMPLLTGISMEIINFIFTRRITVRKI--PALDYLKEIPEDARTFVVMPVIVSSKEQGLEYMERLQKHYLANRQPNL"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 3,
+          "database": "TR",
+          "id": "A0A1G8S0L1_9BACI",
+          "ac": "A0A1G8S0L1",
+          "length": 361,
+          "description": "Acetyltransferase OS=Alteribacillus bidgolensis OX=930129 GN=SAMN05216352_1373 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 82,
+                "bits": 36.2,
+                "expectation": 5.6,
+                "identity": 31.0,
+                "positives": 45.1,
+                "gaps": 1,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 25,
+                  "end": 94,
+                  "text": "PLLAAFSTEQLPAATRLKTLQQLARPSLEYCASFPETGIVTIVIRVPVGEEDAQ-PLIKTPKHTLANFKRN"
+                },
+                "pattern": "P LA FS          K   ++++  LEY    P  GIV++ I  P+G+ D +     TP   LA  + N",
+                "matchSeq": {
+                  "start": 2,
+                  "end": 72,
+                  "text": "PELAPFSNPLDAWGKSKKEFSEVSKTCLEYLTKDPNIGIVSVAIDAPIGQGDHEFSFTGTPAKHLAQLREN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 4,
+          "database": "TR",
+          "id": "A0A1H2JZ10_9ACTN",
+          "ac": "A0A1H2JZ10",
+          "length": 391,
+          "description": "Xylose isomerase-like TIM barrel OS=Jiangella alkaliphila OX=419479 GN=SAMN04488563_3239 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 82,
+                "bits": 36.2,
+                "expectation": 5.7,
+                "identity": 31.4,
+                "positives": 50.0,
+                "gaps": 6,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 27,
+                  "end": 92,
+                  "text": "LAAFSTEQLPAATRLKTLQQLAR----PSLEYCASFPETGIVTIVIRVPVGEEDAQPLIKTPKHTLANFK"
+                },
+                "pattern": "LAA++ ++    TR++T  Q+      P+    A FP+ G   +   VPV E+ A PL  T +H  A  +",
+                "matchSeq": {
+                  "start": 263,
+                  "end": 332,
+                  "text": "LAAYAEDRFLHQTRVRTRGQVIGTDDLPAALSSAGFPDDGTWRVHFHVPVHEQPAPPLAATQQHLTATLR"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

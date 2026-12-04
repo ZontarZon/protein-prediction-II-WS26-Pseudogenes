@@ -23,14 +23,12 @@ class GELUClassefyer(nn.Module):
             nn.Linear(embedding_dim, 512),
             nn.BatchNorm1d(512),
             nn.GELU(),
-            nn.Linear(512, 512),
-            nn.BatchNorm1d(512),
+            nn.Linear(512, 128),
             nn.GELU(),
-            nn.Linear(512, 256),
+            nn.Linear(128, 64),
             nn.GELU(),
-            nn.Linear(256, 128),
-            nn.Sigmoid(),
-            nn.Linear(128, 2),
+            nn.Linear(64, 2),
+            nn.Softmax()
         )
 
     def forward(self, embeddings):

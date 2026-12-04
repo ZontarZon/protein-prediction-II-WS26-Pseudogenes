@@ -1,0 +1,300 @@
+{
+  "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "http://www.ebi.ac.uk/Tools/common/schema/ApplicationResult.xsd",
+  "Header": {
+    "program": {
+      "name": "blastp",
+      "version": "BLASTP 2.16.0+"
+    },
+    "commandLine": {
+      "command": "singularity exec $APPBIN/singularity/ncbiblast:2.16.0 /ncbiblast/bin/blastp -db \"uniprotkb\" -query ncbiblast-R20261113-192803-0831-49336963-p1m.sequence  -num_threads 32 -outfmt 11 -out ncbiblast-R20261113-192803-0831-49336963-p1m.archive -seg no -comp_based_stats F"
+    },
+    "parameters": {
+      "sequences": {
+        "total": 1,
+        "sequence": [
+          {
+            "number": 1,
+            "name": "sp|Q9BZ97|TTY13_HUMAN",
+            "type": "PROTEIN",
+            "length": 58
+          }
+        ]
+      },
+      "databases": {
+        "total": 1,
+        "sequences": 154263579,
+        "letters": 60059520377,
+        "database": [
+          {
+            "number": 1,
+            "name": "uniprotkb",
+            "type": "PROTEIN",
+            "created": "2026-11-02T10:56:00+00:00"
+          }
+        ]
+      },
+      "expectationUpper": 10.0,
+      "filter": "F",
+      "gapExtension": 1.0,
+      "gapOpen": 11.0,
+      "matrix": "BLOSUM62"
+    },
+    "timeInfo": {
+      "start": "2026-11-13T19:28:03+00:00",
+      "end": "2026-11-13T19:29:42+00:00",
+      "search": "P0Y0M0DT0H0M99.000S"
+    }
+  },
+  "SequenceSimilaritySearchResult": {
+    "hits": {
+      "total": 7,
+      "hit": [
+        {
+          "number": 1,
+          "database": "SP",
+          "id": "TTY13_HUMAN",
+          "ac": "Q9BZ97",
+          "length": 58,
+          "description": "Putative transcript Y 13 protein OS=Homo sapiens OX=9606 GN=TTTY13 PE=5 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 310,
+                "bits": 124.0,
+                "expectation": 4.6e-36,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 58,
+                  "text": "MKTQDDGVLPPYDVNQLLGWDLNLSLFLGLCLMLLLAGSCLPSPGITGLSHGSNREDR"
+                },
+                "pattern": "MKTQDDGVLPPYDVNQLLGWDLNLSLFLGLCLMLLLAGSCLPSPGITGLSHGSNREDR",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 58,
+                  "text": "MKTQDDGVLPPYDVNQLLGWDLNLSLFLGLCLMLLLAGSCLPSPGITGLSHGSNREDR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 2,
+          "database": "TR",
+          "id": "Q9UMI4_HUMAN",
+          "ac": "Q9UMI4",
+          "length": 64,
+          "description": "PFIV protein (Fragment) OS=Homo sapiens OX=9606 GN=pFIV PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 146,
+                "bits": 60.8,
+                "expectation": 5.8e-11,
+                "identity": 87.9,
+                "positives": 87.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 25,
+                  "end": 57,
+                  "text": "SLFLGLCLMLLLAGSCLPSPGITGLSHGSNRED"
+                },
+                "pattern": "SLFLGLCLMLLLA SCLP PGI GLSH SNRED",
+                "matchSeq": {
+                  "start": 13,
+                  "end": 45,
+                  "text": "SLFLGLCLMLLLAASCLPFPGIMGLSHRSNRED"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 3,
+          "database": "TR",
+          "id": "A0A517VM65_9PLAN",
+          "ac": "A0A517VM65",
+          "length": 578,
+          "description": "Uncharacterized protein OS=Gimesia algae OX=2527971 GN=Pan161_57970 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 86,
+                "bits": 37.7,
+                "expectation": 0.39,
+                "identity": 58.6,
+                "positives": 72.4,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 24,
+                  "end": 52,
+                  "text": "LSLFLGLCLMLLLAGSCLPSPGITGLSHG"
+                },
+                "pattern": "LSLF GLC  L+L G+C+ S  ITGL +G",
+                "matchSeq": {
+                  "start": 447,
+                  "end": 475,
+                  "text": "LSLFGGLCFALILIGACIQSESITGLLYG"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 4,
+          "database": "TR",
+          "id": "A0ABX5YW59_9PLAN",
+          "ac": "A0ABX5YW59",
+          "length": 578,
+          "description": "ABC-2 family transporter protein OS=Gimesia maris OX=122 GN=GmarT_56940 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 80,
+                "bits": 35.4,
+                "expectation": 2.6,
+                "identity": 55.2,
+                "positives": 69.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 24,
+                  "end": 52,
+                  "text": "LSLFLGLCLMLLLAGSCLPSPGITGLSHG"
+                },
+                "pattern": "LSLF GLC  L+L  +C+ S  ITGL +G",
+                "matchSeq": {
+                  "start": 447,
+                  "end": 475,
+                  "text": "LSLFGGLCFALILISACIQSEAITGLLYG"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 5,
+          "database": "TR",
+          "id": "A0A8T2GVC4_9BRAS",
+          "ac": "A0A8T2GVC4",
+          "length": 74,
+          "description": "Uncharacterized protein OS=Arabidopsis thaliana x Arabidopsis arenosa OX=1240361 GN=ISN45_At01g060550 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 76,
+                "bits": 33.9,
+                "expectation": 3.0,
+                "identity": 60.0,
+                "positives": 72.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 24,
+                  "end": 48,
+                  "text": "LSLFLGLCLMLLLAGSCLPSPGITG"
+                },
+                "pattern": "+S FL LCL +LLAG C+ SP  TG",
+                "matchSeq": {
+                  "start": 6,
+                  "end": 30,
+                  "text": "VSFFLVLCLCILLAGECIESPIFTG"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 6,
+          "database": "SP",
+          "id": "DEF36_ARATH",
+          "ac": "Q2V4D5",
+          "length": 74,
+          "description": "Putative defensin-like protein 36 OS=Arabidopsis thaliana OX=3702 GN=At1g69828 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 76,
+                "bits": 33.9,
+                "expectation": 3.0,
+                "identity": 60.0,
+                "positives": 72.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 24,
+                  "end": 48,
+                  "text": "LSLFLGLCLMLLLAGSCLPSPGITG"
+                },
+                "pattern": "+S FL LCL +LLAG C+ SP  TG",
+                "matchSeq": {
+                  "start": 6,
+                  "end": 30,
+                  "text": "VSFFLVLCLCILLAGECIESPIFTG"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 7,
+          "database": "TR",
+          "id": "A0ABX1E8W5_9PROT",
+          "ac": "A0ABX1E8W5",
+          "length": 772,
+          "description": "P-type Zn(2+) transporter OS=Falsiroseomonas selenitidurans OX=2716335 GN=cadA PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 79,
+                "bits": 35.0,
+                "expectation": 3.6,
+                "identity": 36.5,
+                "positives": 59.6,
+                "gaps": 15,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 8,
+                  "end": 55,
+                  "text": "VLPPYDVNQLLGWDLNLSLFLGLCLMLLLAGSCL----PSPGITGLSHGSNR"
+                },
+                "pattern": "+LPP+    LLGWD + S++ GL ++L+     L    P+  ++GLS G+ R",
+                "matchSeq": {
+                  "start": 394,
+                  "end": 441,
+                  "text": "LLPPF----LLGWDWSTSIYRGLAVLLIACPCALVISVPAAMVSGLSAGARR"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

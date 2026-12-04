@@ -1,0 +1,615 @@
+{
+  "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "http://www.ebi.ac.uk/Tools/common/schema/ApplicationResult.xsd",
+  "Header": {
+    "program": {
+      "name": "blastp",
+      "version": "BLASTP 2.16.0+"
+    },
+    "commandLine": {
+      "command": "singularity exec $APPBIN/singularity/ncbiblast:2.16.0 /ncbiblast/bin/blastp -db \"uniprotkb\" -query ncbiblast-R20261113-202657-0259-67666677-p1m.sequence  -num_threads 32 -outfmt 11 -out ncbiblast-R20261113-202657-0259-67666677-p1m.archive -seg no -comp_based_stats F"
+    },
+    "parameters": {
+      "sequences": {
+        "total": 1,
+        "sequence": [
+          {
+            "number": 1,
+            "name": "sp|P75600|Y092_MYCPN",
+            "type": "PROTEIN",
+            "length": 173
+          }
+        ]
+      },
+      "databases": {
+        "total": 1,
+        "sequences": 154263579,
+        "letters": 60059520377,
+        "database": [
+          {
+            "number": 1,
+            "name": "uniprotkb",
+            "type": "PROTEIN",
+            "created": "2026-11-02T10:56:00+00:00"
+          }
+        ]
+      },
+      "expectationUpper": 10.0,
+      "filter": "F",
+      "gapExtension": 1.0,
+      "gapOpen": 11.0,
+      "matrix": "BLOSUM62"
+    },
+    "timeInfo": {
+      "start": "2026-11-13T20:26:57+00:00",
+      "end": "2026-11-13T20:30:26+00:00",
+      "search": "P0Y0M0DT0H0M209.000S"
+    }
+  },
+  "SequenceSimilaritySearchResult": {
+    "hits": {
+      "total": 16,
+      "hit": [
+        {
+          "number": 1,
+          "database": "SP",
+          "id": "Y092_MYCPN",
+          "ac": "P75600",
+          "length": 173,
+          "description": "Putative MgpC-like protein MPN_092 OS=Mycoplasmoides pneumoniae (strain ATCC 29342 / M129 / Subtype 1) OX=272634 GN=MPN_092 PE=5 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 925,
+                "bits": 360.9,
+                "expectation": 3.2e-126,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 173,
+                  "text": "MVSKWGAGSAFGLQGNGSNSSGLRPLLKRTAQINLRQTQDNAQTGKFSKYLNTAQALHQMGVIVPSLETWPGKPSTGIATRAVGGVSVQAATRLDFYKWRSAECNNKVIPHLHVPTRLLKWPDRCDGFKRGTEFVVLGCRGGPGIGSRNLMSPHRAQLGHRQAEAVCRKPVGF"
+                },
+                "pattern": "MVSKWGAGSAFGLQGNGSNSSGLRPLLKRTAQINLRQTQDNAQTGKFSKYLNTAQALHQMGVIVPSLETWPGKPSTGIATRAVGGVSVQAATRLDFYKWRSAECNNKVIPHLHVPTRLLKWPDRCDGFKRGTEFVVLGCRGGPGIGSRNLMSPHRAQLGHRQAEAVCRKPVGF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 173,
+                  "text": "MVSKWGAGSAFGLQGNGSNSSGLRPLLKRTAQINLRQTQDNAQTGKFSKYLNTAQALHQMGVIVPSLETWPGKPSTGIATRAVGGVSVQAATRLDFYKWRSAECNNKVIPHLHVPTRLLKWPDRCDGFKRGTEFVVLGCRGGPGIGSRNLMSPHRAQLGHRQAEAVCRKPVGF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 2,
+          "database": "SP",
+          "id": "Y149_MYCPN",
+          "ac": "P75037",
+          "length": 434,
+          "description": "Putative MgpC-like protein MPN_149 OS=Mycoplasmoides pneumoniae (strain ATCC 29342 / M129 / Subtype 1) OX=272634 GN=MPN_149 PE=5 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 382,
+                "bits": 151.8,
+                "expectation": 8.6e-41,
+                "identity": 49.7,
+                "positives": 62.3,
+                "gaps": 5,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 14,
+                  "end": 173,
+                  "text": "QGNGSNSSGLRPLLKRTAQINLRQTQDNAQTG------KFSKYLNTAQALHQMGVIVPSLETWPGKPSTGIATRAVGGV-SVQAATRLDFYKWRSAECNNKVIPHLHVPTRLLKWPDRCDGFKRGTEFVVLGCRGGPGIGSRNLMSPHRAQLGHRQAEAVCRKPVGF"
+                },
+                "pattern": "Q +G N+ GL  L +R+  + ++++  +   G      KF KYLNT QALHQMGVIVPSLETW G+              S  +   + F+KWRS ECN+ VIP+ + PTRLLKWPDRCDGF+RGTEFVVLG      +    LMSPHR +LGHRQAE VC +   F",
+                "matchSeq": {
+                  "start": 260,
+                  "end": 425,
+                  "text": "QQSGDNN-GLVSLAQRSTTVAVQKSDSSGSQGQGTTDNKFQKYLNTTQALHQMGVIVPSLETWAGENKYWNRYPCCWWCFSPSSDPAIVFHKWRSTECNHPVIPYFNRPTRLLKWPDRCDGFERGTEFVVLGRGWANHVRKGYLMSPHRVELGHRQAEGVCGESAWF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 3,
+          "database": "SP",
+          "id": "Y503_MYCPN",
+          "ac": "P75283",
+          "length": 381,
+          "description": "Putative MgpC-like protein MPN_503 OS=Mycoplasmoides pneumoniae (strain ATCC 29342 / M129 / Subtype 1) OX=272634 GN=MPN_503 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 249,
+                "bits": 100.5,
+                "expectation": 7e-22,
+                "identity": 64.0,
+                "positives": 74.4,
+                "gaps": 8,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 14,
+                  "end": 93,
+                  "text": "QGNGSNSSGLRPLLKRTAQINLRQTQDNAQTG------KFSKYLNTAQALHQMGVIVPSLETWPGKPSTGIATRAVGGVSVQAATR"
+                },
+                "pattern": "Q +G NS GL  L +R+  + ++++  +   G      KF KYLNTAQALHQMGVIVPSLETWPGKPSTGIATRA GGVSVQAATR",
+                "matchSeq": {
+                  "start": 103,
+                  "end": 187,
+                  "text": "QQSGHNS-GLVSLAQRSTTVAVQKSDSSGSQGQGTTDNKFQKYLNTAQALHQMGVIVPSLETWPGKPSTGIATRAGGGVSVQAATR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 4,
+          "database": "TR",
+          "id": "B2BDZ7_MYCPM",
+          "ac": "B2BDZ7",
+          "length": 545,
+          "description": "Cytadherence-involved protein (Fragment) OS=Mycoplasmoides pneumoniae OX=2104 GN=MPN142 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 249,
+                "bits": 100.5,
+                "expectation": 1.9e-21,
+                "identity": 64.0,
+                "positives": 74.4,
+                "gaps": 8,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 14,
+                  "end": 93,
+                  "text": "QGNGSNSSGLRPLLKRTAQINLRQTQDNAQTG------KFSKYLNTAQALHQMGVIVPSLETWPGKPSTGIATRAVGGVSVQAATR"
+                },
+                "pattern": "Q +G NS GL  L +R+  + ++++  +   G      KF KYLNTAQALHQMGVIVPSLETWPGKPSTGIATRA GGVSVQAATR",
+                "matchSeq": {
+                  "start": 307,
+                  "end": 391,
+                  "text": "QQSGHNS-GLVSLAQRSTTVAVQKSDSSGSQGQGTTDNKFQKYLNTAQALHQMGVIVPSLETWPGKPSTGIATRAGGGVSVQAATR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 5,
+          "database": "TR",
+          "id": "A0A2Z6I6Q2_MYCPM",
+          "ac": "A0A2Z6I6Q2",
+          "length": 1148,
+          "description": "Cytadherence-related protein OS=Mycoplasmoides pneumoniae OX=2104 GN=MPN142 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 249,
+                "bits": 100.5,
+                "expectation": 2.4e-21,
+                "identity": 64.0,
+                "positives": 74.4,
+                "gaps": 8,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 14,
+                  "end": 93,
+                  "text": "QGNGSNSSGLRPLLKRTAQINLRQTQDNAQTG------KFSKYLNTAQALHQMGVIVPSLETWPGKPSTGIATRAVGGVSVQAATR"
+                },
+                "pattern": "Q +G NS GL  L +R+  + ++++  +   G      KF KYLNTAQALHQMGVIVPSLETWPGKPSTGIATRA GGVSVQAATR",
+                "matchSeq": {
+                  "start": 304,
+                  "end": 388,
+                  "text": "QQSGHNS-GLVSLAQRSTTVAVQKSDSSGSQGQGTTDNKFQKYLNTAQALHQMGVIVPSLETWPGKPSTGIATRAGGGVSVQAATR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 6,
+          "database": "TR",
+          "id": "A0A348GSS8_MYCPM",
+          "ac": "A0A348GSS8",
+          "length": 1151,
+          "description": "Adhesin P1 OS=Mycoplasmoides pneumoniae OX=2104 GN=MPN142 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 249,
+                "bits": 100.5,
+                "expectation": 2.4e-21,
+                "identity": 64.0,
+                "positives": 74.4,
+                "gaps": 8,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 14,
+                  "end": 93,
+                  "text": "QGNGSNSSGLRPLLKRTAQINLRQTQDNAQTG------KFSKYLNTAQALHQMGVIVPSLETWPGKPSTGIATRAVGGVSVQAATR"
+                },
+                "pattern": "Q +G NS GL  L +R+  + ++++  +   G      KF KYLNTAQALHQMGVIVPSLETWPGKPSTGIATRA GGVSVQAATR",
+                "matchSeq": {
+                  "start": 307,
+                  "end": 391,
+                  "text": "QQSGHNS-GLVSLAQRSTTVAVQKSDSSGSQGQGTTDNKFQKYLNTAQALHQMGVIVPSLETWPGKPSTGIATRAGGGVSVQAATR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 7,
+          "database": "SP",
+          "id": "Y464_MYCPN",
+          "ac": "P75319",
+          "length": 445,
+          "description": "Putative MgpC-like protein MPN_464 OS=Mycoplasmoides pneumoniae (strain ATCC 29342 / M129 / Subtype 1) OX=272634 GN=MPN_464 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 246,
+                "bits": 99.4,
+                "expectation": 3.2e-21,
+                "identity": 61.6,
+                "positives": 73.3,
+                "gaps": 8,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 14,
+                  "end": 93,
+                  "text": "QGNGSNSSGLRPLLKRTAQINLRQTQDNAQTG------KFSKYLNTAQALHQMGVIVPSLETWPGKPSTGIATRAVGGVSVQAATR"
+                },
+                "pattern": "Q +G N+ GL  L +R+  + ++++  +   G      KF KYLNT QALHQMGVIVPSLETWPGKPSTGIATRA GGVSVQAATR",
+                "matchSeq": {
+                  "start": 8,
+                  "end": 92,
+                  "text": "QQSGDNN-GLVSLAQRSTTVAVQKSDSSGSQGQGTTDNKFQKYLNTTQALHQMGVIVPSLETWPGKPSTGIATRAAGGVSVQAATR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 8,
+          "database": "SP",
+          "id": "Y414_MYCPN",
+          "ac": "P75372",
+          "length": 493,
+          "description": "Putative MgpC-like protein MPN_414 OS=Mycoplasmoides pneumoniae (strain ATCC 29342 / M129 / Subtype 1) OX=272634 GN=MPN_414 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 246,
+                "bits": 99.4,
+                "expectation": 4.2e-21,
+                "identity": 64.0,
+                "positives": 74.4,
+                "gaps": 8,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 14,
+                  "end": 93,
+                  "text": "QGNGSNSSGLRPLLKRTAQINLRQTQDNAQTG------KFSKYLNTAQALHQMGVIVPSLETWPGKPSTGIATRAVGGVSVQAATR"
+                },
+                "pattern": "Q +G NS GL  L +R+  + ++++  +   G      KF KYLNTAQALHQMGVIVPSLETWPGKPSTGIATRA GGVSVQAATR",
+                "matchSeq": {
+                  "start": 86,
+                  "end": 170,
+                  "text": "QQSGHNS-GLVSLAQRSTTVAVQKSDSSGFQGQGTTDNKFQKYLNTAQALHQMGVIVPSLETWPGKPSTGIATRAGGGVSVQAATR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 9,
+          "database": "SP",
+          "id": "Y367_MYCPN",
+          "ac": "P75414",
+          "length": 322,
+          "description": "Putative MgpC-like protein MPN_367 OS=Mycoplasmoides pneumoniae (strain ATCC 29342 / M129 / Subtype 1) OX=272634 GN=MPN_367 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 183,
+                "bits": 75.1,
+                "expectation": 8e-13,
+                "identity": 42.1,
+                "positives": 49.1,
+                "gaps": 33,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 78,
+                  "text": "MVSKWGAGSAFGLQGNGSNSSGLRPLLKR------------------------------------TAQINLRQTQDNAQTGKFSKYLNTAQALHQMGVIVPSLETWPGKPSTGI"
+                },
+                "pattern": "MV    AGSA  LQGNGSNSSGL+ LL+                                     TA +++ +T  +  T  FSKYLNTAQALHQMGVIVP LE W G   TG+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 112,
+                  "text": "MVGSGAAGSASSLQGNGSNSSGLKSLLRSAPVSVPPSSTSNQTLSLSNPAPVGPQAVVSQPAGGATAAVSVNRTASDTAT--FSKYLNTAQALHQMGVIVPGLEKWGGNNGTGV"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 10,
+          "database": "SP",
+          "id": "MGP3_MYCPN",
+          "ac": "Q50341",
+          "length": 1218,
+          "description": "Adhesin P40/P90 OS=Mycoplasmoides pneumoniae (strain ATCC 29342 / M129 / Subtype 1) OX=272634 GN=orf6 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 183,
+                "bits": 75.1,
+                "expectation": 1.7e-12,
+                "identity": 42.1,
+                "positives": 49.1,
+                "gaps": 33,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 78,
+                  "text": "MVSKWGAGSAFGLQGNGSNSSGLRPLLKR------------------------------------TAQINLRQTQDNAQTGKFSKYLNTAQALHQMGVIVPSLETWPGKPSTGI"
+                },
+                "pattern": "MV    AGSA  LQGNGSNSSGL+ LL+                                     TA +++ +T  +  T  FSKYLNTAQALHQMGVIVP LE W G   TG+",
+                "matchSeq": {
+                  "start": 295,
+                  "end": 406,
+                  "text": "MVGSGAAGSASSLQGNGSNSSGLKSLLRSAPVSVPPSSTSNQTLSLSNPAPVGPQAVVSQPAGGATAAVSVNRTASDTAT--FSKYLNTAQALHQMGVIVPGLEKWGGNNGTGV"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 11,
+          "database": "SP",
+          "id": "Y102_MYCPN",
+          "ac": "P75567",
+          "length": 272,
+          "description": "Putative MgpC-like protein MPN_102 OS=Mycoplasmoides pneumoniae (strain ATCC 29342 / M129 / Subtype 1) OX=272634 GN=MPN_102 PE=5 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 143,
+                "bits": 59.7,
+                "expectation": 1.9e-07,
+                "identity": 46.7,
+                "positives": 61.3,
+                "gaps": 8,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 15,
+                  "end": 83,
+                  "text": "GNGSNSSGLRPLLK---RTAQINLRQTQDNAQTG-KFSKYLNTAQALHQMGVIVPSLET--WPGKPSTGIATRAV"
+                },
+                "pattern": "GN  +++ L PLL+    T  + L+QT  N+Q   KF KYLNTAQALHQMGVIVP L    W  + +   +TR +",
+                "matchSeq": {
+                  "start": 8,
+                  "end": 82,
+                  "text": "GNVGDTTALTPLLRGATTTTTVQLKQTDSNSQDQQKFQKYLNTAQALHQMGVIVPELSQGGWQSQTARHSSTRGL"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 12,
+          "database": "TR",
+          "id": "A0ABT1VA69_9ACTN",
+          "ac": "A0ABT1VA69",
+          "length": 430,
+          "description": "Zinc-binding alcohol dehydrogenase family protein OS=Streptomyces rugosispiralis OX=2967341 GN=NP777_37700 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 90,
+                "bits": 39.3,
+                "expectation": 2.8,
+                "identity": 34.7,
+                "positives": 43.6,
+                "gaps": 14,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 102,
+                  "text": "SKWGAGSAFGLQGNGSNSSGLRPLLKRTAQINLRQTQDNAQTGKFS-KYLNTAQALHQMGVIVPSLETWPGKPSTGIATRAVGGVSVQAATRLDFYKWRSA"
+                },
+                "pattern": "S WGAG   GL  +G+ +  L     RTA   +      A+    +  YL  A AL   G +        G+ ST I T AVGGV   AA   D  +WR A",
+                "matchSeq": {
+                  "start": 172,
+                  "end": 259,
+                  "text": "SVWGAGGEIGLSCDGAYAQYLAS--SRTAVTPMPAGLSFAEAAASALSYLTAAAALRLAGPV--------GRESTVIVTGAVGGVGAAAA---DVARWRGA"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 13,
+          "database": "TR",
+          "id": "A0ABT9KI41_9PAST",
+          "ac": "A0ABT9KI41",
+          "length": 114,
+          "description": "Protein-export membrane protein SecG OS=Bisgaard Taxon 45 OX=304289 GN=secG PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 84,
+                "bits": 37.0,
+                "expectation": 5.3,
+                "identity": 31.9,
+                "positives": 52.2,
+                "gaps": 9,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 7,
+                  "end": 69,
+                  "text": "AGSAFGLQGNGSNSSGLRPLLKRTAQI------NLRQTQDNAQTGKFSKYLNTAQALHQMGVIVPSLET"
+                },
+                "pattern": "+G+ FG  G+G+  S +  LL     +      N+   +DN + GKF    +TA+ + Q  V VP++ET",
+                "matchSeq": {
+                  "start": 39,
+                  "end": 107,
+                  "text": "SGTIFGSVGSGNFLSKMTALLATAFFVMSIVIGNMNAHRDNVKQGKFDDLSSTAEQIQQQKVNVPAVET"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 14,
+          "database": "TR",
+          "id": "A0ABS6C6T6_9ACTN",
+          "ac": "A0ABS6C6T6",
+          "length": 324,
+          "description": "Zinc-binding alcohol dehydrogenase family protein OS=Streptomyces niphimycinicus OX=2842201 GN=KN815_00330 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 87,
+                "bits": 38.1,
+                "expectation": 6.2,
+                "identity": 33.0,
+                "positives": 41.0,
+                "gaps": 12,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 102,
+                  "text": "SKWGAGSAFGLQGNGSNSSGLRPLLKRTAQINLRQTQDNAQTGKFSKYLNTAQALHQMGVIVPSLETWPGKPSTGIATRAVGGVSVQAATRLDFYKWRSA"
+                },
+                "pattern": "S WGAG   GL  +G+ +  L         +    +   A     S YL  A AL   G +        G+ ST I T AVGGV   AA   D  +WR A",
+                "matchSeq": {
+                  "start": 66,
+                  "end": 153,
+                  "text": "SVWGAGGEIGLSCDGAYAQYLAAAGTAVTPMPAGLSFTEAAASALS-YLTAAAALRLTGPV--------GRESTVIVTGAVGGVGAAAA---DVARWRGA"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 15,
+          "database": "TR",
+          "id": "A0ABQ9WDR4_SAGOE",
+          "ac": "A0ABQ9WDR4",
+          "length": 1149,
+          "description": "SPATA31 domain-containing protein OS=Saguinus oedipus OX=9490 GN=P7K49_001141 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 87,
+                "bits": 38.1,
+                "expectation": 7.9,
+                "identity": 35.4,
+                "positives": 60.0,
+                "gaps": 6,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 67,
+                  "text": "SKWGAGSAFGLQGNGSNSSGLRPLLKRTAQINLRQTQDNAQTGKFSKYLNTAQALHQMGVIVPSL"
+                },
+                "pattern": "S+  AGS F L  +G N  G++  +   A+IN+R+ ++  + G F K +NT + L+ +G +V SL",
+                "matchSeq": {
+                  "start": 178,
+                  "end": 238,
+                  "text": "SQMEAGSPFLLSSDGQNVVGIQ--VTERARINIREEKE--KDGSFPKQMNTEKHLNSLGNLVKSL"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 16,
+          "database": "TR",
+          "id": "A0A401TDI3_CHIPU",
+          "ac": "A0A401TDI3",
+          "length": 150,
+          "description": "Uncharacterized protein OS=Chiloscyllium punctatum OX=137246 GN=chiPu_0024887 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 84,
+                "bits": 37.0,
+                "expectation": 8.2,
+                "identity": 31.9,
+                "positives": 51.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 70,
+                  "end": 116,
+                  "text": "WPGKPSTGIATRAVGGVSVQAATRLDFYKWRSAECNNKVIPHLHVPT"
+                },
+                "pattern": "WP  PS G+    +GG S  A  R  F  W+ ++ ++ + P  H P+",
+                "matchSeq": {
+                  "start": 97,
+                  "end": 143,
+                  "text": "WPAAPSIGVRADLIGGTSDNAPARGTFQPWKQSQSDSGLTPLEHRPS"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

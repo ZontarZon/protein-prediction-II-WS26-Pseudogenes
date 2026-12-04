@@ -1,0 +1,1140 @@
+{
+  "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "http://www.ebi.ac.uk/Tools/common/schema/ApplicationResult.xsd",
+  "Header": {
+    "program": {
+      "name": "blastp",
+      "version": "BLASTP 2.16.0+"
+    },
+    "commandLine": {
+      "command": "singularity exec $APPBIN/singularity/ncbiblast:2.16.0 /ncbiblast/bin/blastp -db \"uniprotkb\" -query ncbiblast-R20261113-202918-0417-76707337-p2m.sequence  -num_threads 32 -outfmt 11 -out ncbiblast-R20261113-202918-0417-76707337-p2m.archive -seg no -comp_based_stats F"
+    },
+    "parameters": {
+      "sequences": {
+        "total": 1,
+        "sequence": [
+          {
+            "number": 1,
+            "name": "sp|P75704|YKIA_ECOLI",
+            "type": "PROTEIN",
+            "length": 93
+          }
+        ]
+      },
+      "databases": {
+        "total": 1,
+        "sequences": 154263579,
+        "letters": 60059520377,
+        "database": [
+          {
+            "number": 1,
+            "name": "uniprotkb",
+            "type": "PROTEIN",
+            "created": "2026-11-02T10:56:00+00:00"
+          }
+        ]
+      },
+      "expectationUpper": 10.0,
+      "filter": "F",
+      "gapExtension": 1.0,
+      "gapOpen": 11.0,
+      "matrix": "BLOSUM62"
+    },
+    "timeInfo": {
+      "start": "2026-11-13T20:29:18+00:00",
+      "end": "2026-11-13T20:30:48+00:00",
+      "search": "P0Y0M0DT0H0M90.000S"
+    }
+  },
+  "SequenceSimilaritySearchResult": {
+    "hits": {
+      "total": 31,
+      "hit": [
+        {
+          "number": 1,
+          "database": "SP",
+          "id": "YKIA_ECOLI",
+          "ac": "P75704",
+          "length": 93,
+          "description": "Putative uncharacterized protein YkiA OS=Escherichia coli (strain K12) OX=83333 GN=ykiA PE=5 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 465,
+                "bits": 183.7,
+                "expectation": 1.2e-58,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 93,
+                  "text": "MLQSRNDHLRQTALRNAHTPALLLTTLTEPQDRSLAINNPQLAADVKTAWLKEDPSLLLFVEQPDLSLLRDLVKTGATRKIRSEARHRLEEKQ"
+                },
+                "pattern": "MLQSRNDHLRQTALRNAHTPALLLTTLTEPQDRSLAINNPQLAADVKTAWLKEDPSLLLFVEQPDLSLLRDLVKTGATRKIRSEARHRLEEKQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 93,
+                  "text": "MLQSRNDHLRQTALRNAHTPALLLTTLTEPQDRSLAINNPQLAADVKTAWLKEDPSLLLFVEQPDLSLLRDLVKTGATRKIRSEARHRLEEKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 2,
+          "database": "TR",
+          "id": "A0A384KVY3_SHIFL",
+          "ac": "A0A384KVY3",
+          "length": 93,
+          "description": "DUF2773 domain-containing protein OS=Shigella flexneri OX=623 GN=SF0328 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 453,
+                "bits": 179.1,
+                "expectation": 8.2e-57,
+                "identity": 97.8,
+                "positives": 97.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 93,
+                  "text": "MLQSRNDHLRQTALRNAHTPALLLTTLTEPQDRSLAINNPQLAADVKTAWLKEDPSLLLFVEQPDLSLLRDLVKTGATRKIRSEARHRLEEKQ"
+                },
+                "pattern": "MLQSRNDHLRQTALRNAHTPA LLTTLTEPQDRSLAINNPQLAADVKTAWLKEDPSLLLFVEQPDLS LRDLVKTGATRKIRSEARHRLEEKQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 93,
+                  "text": "MLQSRNDHLRQTALRNAHTPASLLTTLTEPQDRSLAINNPQLAADVKTAWLKEDPSLLLFVEQPDLSQLRDLVKTGATRKIRSEARHRLEEKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 3,
+          "database": "TR",
+          "id": "B7MD51_ECO45",
+          "ac": "B7MD51",
+          "length": 93,
+          "description": "DUF2773 domain-containing protein OS=Escherichia coli O45:K1 (strain S88 / ExPEC) OX=585035 GN=ykiA PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 440,
+                "bits": 174.1,
+                "expectation": 7.9e-55,
+                "identity": 94.6,
+                "positives": 96.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 93,
+                  "text": "MLQSRNDHLRQTALRNAHTPALLLTTLTEPQDRSLAINNPQLAADVKTAWLKEDPSLLLFVEQPDLSLLRDLVKTGATRKIRSEARHRLEEKQ"
+                },
+                "pattern": "MLQSRNDHLRQTAL NAHTP LLLTTLTEPQ+RSLAINN QLAADVKTAWLKE+PSLLLFVEQPDLSLLRDLVKTGATRKIRSEARHRLEEKQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 93,
+                  "text": "MLQSRNDHLRQTALHNAHTPVLLLTTLTEPQERSLAINNSQLAADVKTAWLKEEPSLLLFVEQPDLSLLRDLVKTGATRKIRSEARHRLEEKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 4,
+          "database": "TR",
+          "id": "A0A0H2V6U1_ECOL6",
+          "ac": "A0A0H2V6U1",
+          "length": 93,
+          "description": "DUF2773 domain-containing protein OS=Escherichia coli O6:H1 (strain CFT073 / ATCC 700928 / UPEC) OX=199310 GN=ykiA PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 440,
+                "bits": 174.1,
+                "expectation": 7.9e-55,
+                "identity": 94.6,
+                "positives": 96.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 93,
+                  "text": "MLQSRNDHLRQTALRNAHTPALLLTTLTEPQDRSLAINNPQLAADVKTAWLKEDPSLLLFVEQPDLSLLRDLVKTGATRKIRSEARHRLEEKQ"
+                },
+                "pattern": "MLQSRNDHLRQTAL NAHTP LLLTTLTEPQ+RSLAINN QLAADVKTAWLKE+PSLLLFVEQPDLSLLRDLVKTGATRKIRSEARHRLEEKQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 93,
+                  "text": "MLQSRNDHLRQTALHNAHTPVLLLTTLTEPQERSLAINNSQLAADVKTAWLKEEPSLLLFVEQPDLSLLRDLVKTGATRKIRSEARHRLEEKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 5,
+          "database": "TR",
+          "id": "Q3Z517_SHISS",
+          "ac": "Q3Z517",
+          "length": 93,
+          "description": "DUF2773 domain-containing protein OS=Shigella sonnei (strain Ss046) OX=300269 GN=SSON_0369 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 435,
+                "bits": 172.2,
+                "expectation": 4.6e-54,
+                "identity": 95.7,
+                "positives": 95.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 93,
+                  "text": "MLQSRNDHLRQTALRNAHTPALLLTTLTEPQDRSLAINNPQLAADVKTAWLKEDPSLLLFVEQPDLSLLRDLVKTGATRKIRSEARHRLEEKQ"
+                },
+                "pattern": "MLQSRNDHLRQTALRNAHTPA LLTTLTE QDRSLAINNPQLAADVKTAWLKED SLLLFVEQPDLS LRDLVKTGATRKIRSEARHRLEEKQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 93,
+                  "text": "MLQSRNDHLRQTALRNAHTPASLLTTLTESQDRSLAINNPQLAADVKTAWLKEDLSLLLFVEQPDLSQLRDLVKTGATRKIRSEARHRLEEKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 6,
+          "database": "TR",
+          "id": "B2U3Z5_SHIB3",
+          "ac": "B2U3Z5",
+          "length": 93,
+          "description": "DUF2773 domain-containing protein OS=Shigella boydii serotype 18 (strain CDC 3083-94 / BS512) OX=344609 GN=SbBS512_E0310 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 419,
+                "bits": 166.0,
+                "expectation": 1.3e-51,
+                "identity": 91.4,
+                "positives": 93.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 93,
+                  "text": "MLQSRNDHLRQTALRNAHTPALLLTTLTEPQDRSLAINNPQLAADVKTAWLKEDPSLLLFVEQPDLSLLRDLVKTGATRKIRSEARHRLEEKQ"
+                },
+                "pattern": "MLQSRNDHLRQTALRNAHTPA LLTTLTE + RSLA+NNPQLAADVKT WLKEDPSLLLFVEQPDLSLLRDLVKTGA RKIRSEARH LEEKQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 93,
+                  "text": "MLQSRNDHLRQTALRNAHTPASLLTTLTESRHRSLAMNNPQLAADVKTTWLKEDPSLLLFVEQPDLSLLRDLVKTGAMRKIRSEARHWLEEKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 7,
+          "database": "TR",
+          "id": "B7UJL6_ECO27",
+          "ac": "B7UJL6",
+          "length": 92,
+          "description": "DUF2773 domain-containing protein OS=Escherichia coli O127:H6 (strain E2348/69 / EPEC) OX=574521 GN=ykiA PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 413,
+                "bits": 163.7,
+                "expectation": 1e-50,
+                "identity": 91.4,
+                "positives": 94.6,
+                "gaps": 1,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 93,
+                  "text": "MLQSRNDHLRQTALRNAHTPALLLTTLTEPQDRSLAINNPQLAADVKTAWLKEDPSLLLFVEQPDLSLLRDLVKTGATRKIRSEARHRLEEKQ"
+                },
+                "pattern": "MLQSRNDHLRQTALRNAHTP +LLTTLTE QDRSLAINNPQLAADVKT WLKE+PSLLLFV+QP LS LRDLVKTGATRKIRSEARHRLEEKQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 92,
+                  "text": "MLQSRNDHLRQTALRNAHTP-VLLTTLTESQDRSLAINNPQLAADVKTVWLKEEPSLLLFVDQPALSQLRDLVKTGATRKIRSEARHRLEEKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 8,
+          "database": "TR",
+          "id": "A0A0H3EFN3_ECO8N",
+          "ac": "A0A0H3EFN3",
+          "length": 92,
+          "description": "DUF2773 domain-containing protein OS=Escherichia coli O83:H1 (strain NRG 857C / AIEC) OX=685038 GN=NRG857_01840 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 412,
+                "bits": 163.3,
+                "expectation": 1.4e-50,
+                "identity": 90.3,
+                "positives": 93.5,
+                "gaps": 1,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 93,
+                  "text": "MLQSRNDHLRQTALRNAHTPALLLTTLTEPQDRSLAINNPQLAADVKTAWLKEDPSLLLFVEQPDLSLLRDLVKTGATRKIRSEARHRLEEKQ"
+                },
+                "pattern": "MLQSRNDHLRQTAL NAHTP +LLTTLTEPQ+RSLAINN QLAADVKT WLKE+PSLLLFVEQPD SLLRDLVK GATRKIRSEARHRLEEKQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 92,
+                  "text": "MLQSRNDHLRQTALHNAHTP-VLLTTLTEPQERSLAINNSQLAADVKTTWLKEEPSLLLFVEQPDFSLLRDLVKNGATRKIRSEARHRLEEKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 9,
+          "database": "TR",
+          "id": "A7ZIE1_ECO24",
+          "ac": "A7ZIE1",
+          "length": 93,
+          "description": "DUF2773 domain-containing protein OS=Escherichia coli O139:H28 (strain E24377A / ETEC) OX=331111 GN=EcE24377A_0419 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 412,
+                "bits": 163.3,
+                "expectation": 1.5e-50,
+                "identity": 90.3,
+                "positives": 92.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 93,
+                  "text": "MLQSRNDHLRQTALRNAHTPALLLTTLTEPQDRSLAINNPQLAADVKTAWLKEDPSLLLFVEQPDLSLLRDLVKTGATRKIRSEARHRLEEKQ"
+                },
+                "pattern": "MLQSRNDHLRQTALRNAHTPA LLTTLTE + RSLA+NNPQLAADVKT WLKEDPSLLLFVEQPDLSLLRDLVKTGA RK RSEARH LEEKQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 93,
+                  "text": "MLQSRNDHLRQTALRNAHTPASLLTTLTESRHRSLAMNNPQLAADVKTTWLKEDPSLLLFVEQPDLSLLRDLVKTGAMRKNRSEARHWLEEKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 10,
+          "database": "TR",
+          "id": "Q8XEA4_ECO57",
+          "ac": "Q8XEA4",
+          "length": 759,
+          "description": "DUF2773 domain-containing protein OS=Escherichia coli O157:H7 OX=83334 GN=ydbD PE=4 SV=2",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 428,
+                "bits": 169.5,
+                "expectation": 4.4e-47,
+                "identity": 91.4,
+                "positives": 95.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 93,
+                  "text": "MLQSRNDHLRQTALRNAHTPALLLTTLTEPQDRSLAINNPQLAADVKTAWLKEDPSLLLFVEQPDLSLLRDLVKTGATRKIRSEARHRLEEKQ"
+                },
+                "pattern": "+LQSRNDHLRQTALRNAHTPA LLTTLTE QDRSLAINNPQLAADVKT WLKEDPSLLLFV++PDLS LRDLVKTGATRKIR+EARHRLEEKQ",
+                "matchSeq": {
+                  "start": 667,
+                  "end": 759,
+                  "text": "LLQSRNDHLRQTALRNAHTPASLLTTLTESQDRSLAINNPQLAADVKTVWLKEDPSLLLFVDKPDLSQLRDLVKTGATRKIRNEARHRLEEKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 11,
+          "database": "TR",
+          "id": "A0ABR8TGR6_9ESCH",
+          "ac": "A0ABR8TGR6",
+          "length": 759,
+          "description": "DUF2773 domain-containing protein OS=Escherichia whittamii OX=2762229 GN=H9644_18320 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 295,
+                "bits": 118.2,
+                "expectation": 7.7e-29,
+                "identity": 65.9,
+                "positives": 79.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 91,
+                  "text": "MLQSRNDHLRQTALRNAHTPALLLTTLTEPQDRSLAINNPQLAADVKTAWLKEDPSLLLFVEQPDLSLLRDLVKTGATRKIRSEARHRLEE"
+                },
+                "pattern": "+LQSR++ LR+TAL NAHTP    T L   QDR  AI NPQL  +VKTAWLKE+PSLLLFV++PD   LR LVKTG+TR+IRSEAR++LEE",
+                "matchSeq": {
+                  "start": 667,
+                  "end": 757,
+                  "text": "LLQSRHEQLRKTALINAHTPTSAFTALVTSQDRQGAIANPQLPVEVKTAWLKEEPSLLLFVDRPDPQQLRKLVKTGSTRQIRSEARNKLEE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 12,
+          "database": "TR",
+          "id": "Q32JE4_SHIDS",
+          "ac": "Q32JE4",
+          "length": 302,
+          "description": "DUF2773 domain-containing protein OS=Shigella dysenteriae serotype 1 (strain Sd197) OX=300267 GN=SDY_0348 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 260,
+                "bits": 104.8,
+                "expectation": 3.4e-25,
+                "identity": 96.2,
+                "positives": 98.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MLQSRNDHLRQTALRNAHTPALLLTTLTEPQDRSLAINNPQLAADVKTAWLKE"
+                },
+                "pattern": "+LQSRNDHLRQTALRNAHTPA LLTTLTEPQDRSLAINNPQLAADVKTAWLKE",
+                "matchSeq": {
+                  "start": 249,
+                  "end": 301,
+                  "text": "LLQSRNDHLRQTALRNAHTPASLLTTLTEPQDRSLAINNPQLAADVKTAWLKE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 13,
+          "database": "TR",
+          "id": "Q32GE5_SHIDS",
+          "ac": "Q32GE5",
+          "length": 185,
+          "description": "DUF2773 domain-containing protein OS=Shigella dysenteriae serotype 1 (strain Sd197) OX=300267 GN=SDY_1471 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 155,
+                "bits": 64.3,
+                "expectation": 1.3e-10,
+                "identity": 43.0,
+                "positives": 58.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 13,
+                  "end": 91,
+                  "text": "ALRNAHTPALLLTTLTEPQDRSLAINNPQLAADVKTAWLKEDPSLLLFVEQPDLSLLRDLVKTGATRKIRSEARHRLEE"
+                },
+                "pattern": "AL N HTP  +L    +P+   +A+NNP+   DV  A LK DP L L +  P+L L+R L   G TR IR +A  +L+E",
+                "matchSeq": {
+                  "start": 105,
+                  "end": 183,
+                  "text": "ALNNRHTPPAVLAAEIDPEWWIVAMNNPRFPVDVLKARLKRDPLLSLELVNPELDLVRQLALNGKTRAIREQAMRKLDE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 14,
+          "database": "TR",
+          "id": "B7LRG8_ESCF3",
+          "ac": "B7LRG8",
+          "length": 768,
+          "description": "DUF2773 domain-containing protein OS=Escherichia fergusonii (strain ATCC 35469 / DSM 13698 / CCUG 18766 / IAM 14443 / JCM 21226 / LMG 7866 / NBRC 102419 / NCTC 12128 / CDC 0568-73) OX=585054 GN=ydbD PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 160,
+                "bits": 66.2,
+                "expectation": 1.4e-10,
+                "identity": 44.3,
+                "positives": 58.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 13,
+                  "end": 91,
+                  "text": "ALRNAHTPALLLTTLTEPQDRSLAINNPQLAADVKTAWLKEDPSLLLFVEQPDLSLLRDLVKTGATRKIRSEARHRLEE"
+                },
+                "pattern": "AL N HTP   L   T+P+ R +A+NNP    DV  A LK DP L L +  P+L L+R L   G TR IR +A  +L++",
+                "matchSeq": {
+                  "start": 688,
+                  "end": 766,
+                  "text": "ALNNRHTPPAALAAETDPEWRIVAMNNPCFPVDVLKARLKRDPLLALELVNPELDLVRQLALNGKTRAIREQAMRKLDK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 15,
+          "database": "TR",
+          "id": "O69316_ECOLX",
+          "ac": "O69316",
+          "length": 592,
+          "description": "Gene, replication terminus region, partial and (Fragment) OS=Escherichia coli OX=562 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 156,
+                "bits": 64.7,
+                "expectation": 4.7e-10,
+                "identity": 43.0,
+                "positives": 58.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 13,
+                  "end": 91,
+                  "text": "ALRNAHTPALLLTTLTEPQDRSLAINNPQLAADVKTAWLKEDPSLLLFVEQPDLSLLRDLVKTGATRKIRSEARHRLEE"
+                },
+                "pattern": "AL N HTP  +L    +P+   +A+NNP+   DV  A LK DP L L +  P+L L+R L   G TR IR +A  +L+E",
+                "matchSeq": {
+                  "start": 512,
+                  "end": 590,
+                  "text": "ALNNRHTPPAVLAAEIDPEWWIVAMNNPRFPVDVLKARLKRDPLLALELVNPELDLVRQLALNGKTRAIREQAMRKLDE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 16,
+          "database": "TR",
+          "id": "Q8X9S0_ECO57",
+          "ac": "Q8X9S0",
+          "length": 768,
+          "description": "DUF2773 domain-containing protein OS=Escherichia coli O157:H7 OX=83334 GN=ydbD PE=4 SV=2",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 156,
+                "bits": 64.7,
+                "expectation": 4.8e-10,
+                "identity": 43.0,
+                "positives": 58.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 13,
+                  "end": 91,
+                  "text": "ALRNAHTPALLLTTLTEPQDRSLAINNPQLAADVKTAWLKEDPSLLLFVEQPDLSLLRDLVKTGATRKIRSEARHRLEE"
+                },
+                "pattern": "AL N HTP  +L    +P+   +A+NNP+   DV  A LK DP L L +  P+L L+R L   G TR IR +A  +L+E",
+                "matchSeq": {
+                  "start": 688,
+                  "end": 766,
+                  "text": "ALNNRHTPPAVLAAEIDPEWWIVAMNNPRFPVDVLKARLKRDPLLALKLVNPELDLVRQLALNGKTRAIREQAMRKLDE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 17,
+          "database": "TR",
+          "id": "B7L6C2_ECO55",
+          "ac": "B7L6C2",
+          "length": 768,
+          "description": "DUF2773 domain-containing protein OS=Escherichia coli (strain 55989 / EAEC) OX=585055 GN=ydbD PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 156,
+                "bits": 64.7,
+                "expectation": 4.8e-10,
+                "identity": 43.0,
+                "positives": 58.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 13,
+                  "end": 91,
+                  "text": "ALRNAHTPALLLTTLTEPQDRSLAINNPQLAADVKTAWLKEDPSLLLFVEQPDLSLLRDLVKTGATRKIRSEARHRLEE"
+                },
+                "pattern": "AL N HTP  +L    +P+   +A+NNP+   DV  A LK DP L L +  P+L L+R L   G TR IR +A  +L+E",
+                "matchSeq": {
+                  "start": 688,
+                  "end": 766,
+                  "text": "ALNNRHTPPAVLAAEIDPEWWIVAMNNPRFPVDVLKARLKRDPLLALELVNPELDLVRQLALNGKTRAIREQAMRKLDE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 18,
+          "database": "SP",
+          "id": "YDBD_ECOLI",
+          "ac": "P25907",
+          "length": 768,
+          "description": "Uncharacterized protein YdbD OS=Escherichia coli (strain K12) OX=83333 GN=ydbD PE=4 SV=2",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 156,
+                "bits": 64.7,
+                "expectation": 4.8e-10,
+                "identity": 43.0,
+                "positives": 58.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 13,
+                  "end": 91,
+                  "text": "ALRNAHTPALLLTTLTEPQDRSLAINNPQLAADVKTAWLKEDPSLLLFVEQPDLSLLRDLVKTGATRKIRSEARHRLEE"
+                },
+                "pattern": "AL N HTP  +L    +P+   +A+NNP+   DV  A LK DP L L +  P+L L+R L   G TR IR +A  +L+E",
+                "matchSeq": {
+                  "start": 688,
+                  "end": 766,
+                  "text": "ALNNRHTPPAVLAAEIDPEWWIVAMNNPRFPVDVLKARLKRDPLLALELVNPELDLVRQLALNGKTRAIREQAMRKLDE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 19,
+          "database": "TR",
+          "id": "A0A0H2UZX0_SHIFL",
+          "ac": "A0A0H2UZX0",
+          "length": 544,
+          "description": "DUF2773 domain-containing protein OS=Shigella flexneri OX=623 GN=ydbD PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 155,
+                "bits": 64.3,
+                "expectation": 6.4e-10,
+                "identity": 43.0,
+                "positives": 58.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 13,
+                  "end": 91,
+                  "text": "ALRNAHTPALLLTTLTEPQDRSLAINNPQLAADVKTAWLKEDPSLLLFVEQPDLSLLRDLVKTGATRKIRSEARHRLEE"
+                },
+                "pattern": "AL N HTP+  L    +P+   +A+NNP+   DV  A LK DP L L +  P+L L+R L   G TR IR +A  +L+E",
+                "matchSeq": {
+                  "start": 464,
+                  "end": 542,
+                  "text": "ALSNRHTPSAALAAEIDPEWWIVAMNNPRFPVDVLKARLKRDPLLALELVNPELDLVRQLALNGKTRAIREQAMRKLDE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 20,
+          "database": "TR",
+          "id": "A0ABX5HNZ5_ESCAL",
+          "ac": "A0ABX5HNZ5",
+          "length": 768,
+          "description": "DUF2773 domain-containing protein OS=Escherichia albertii OX=208962 GN=C7B09_03780 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 153,
+                "bits": 63.5,
+                "expectation": 1.2e-09,
+                "identity": 37.8,
+                "positives": 54.4,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 90,
+                  "text": "MLQSRNDHLRQTALRNAHTPALLLTTLTEPQDRSLAINNPQLAADVKTAWLKEDPSLLLFVEQPDLSLLRDLVKTGATRKIRSEARHRLE"
+                },
+                "pattern": "+ +S+  + +  AL N HTP   L   T+ +   +A+NNP   ADV    LK DP L L +  PD  L+R L + G TR IR +A  +L+",
+                "matchSeq": {
+                  "start": 676,
+                  "end": 765,
+                  "text": "LAKSKRTYFKFGALNNRHTPPAALAAETDAEWWIVAMNNPHFPADVLKVRLKRDPLLALELANPDPQLIRQLARQGKTRTIREQAMKKLD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 21,
+          "database": "TR",
+          "id": "A0ABR8TBV9_9ESCH",
+          "ac": "A0ABR8TBV9",
+          "length": 768,
+          "description": "DUF2773 domain-containing bactofilin OS=Escherichia whittamii OX=2762229 GN=H9644_09415 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 147,
+                "bits": 61.2,
+                "expectation": 7.9e-09,
+                "identity": 42.3,
+                "positives": 57.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 13,
+                  "end": 90,
+                  "text": "ALRNAHTPALLLTTLTEPQDRSLAINNPQLAADVKTAWLKEDPSLLLFVEQPDLSLLRDLVKTGATRKIRSEARHRLE"
+                },
+                "pattern": "AL N HTP   L   T+ + R +A+NNP   A+V +A LK +P L+L +  PD  L+R L   G TR IR +A   L+",
+                "matchSeq": {
+                  "start": 688,
+                  "end": 765,
+                  "text": "ALNNRHTPPAALAAETDSEWRIVAMNNPHFPANVLSARLKREPLLVLELANPDPQLIRQLALQGKTRTIREQAMKTLD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 22,
+          "database": "TR",
+          "id": "A0ACH4E2F0_SHIBO",
+          "ac": "A0ACH4E2F0",
+          "length": 36,
+          "description": "DUF2773 domain-containing protein OS=Shigella boydii OX=621 GN=ACNKHP_19640 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 131,
+                "bits": 55.1,
+                "expectation": 2.2e-08,
+                "identity": 93.1,
+                "positives": 93.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 35,
+                  "end": 63,
+                  "text": "LAINNPQLAADVKTAWLKEDPSLLLFVEQ"
+                },
+                "pattern": "LAINN QLAADVKTAWLKEDP LLLFVEQ",
+                "matchSeq": {
+                  "start": 2,
+                  "end": 30,
+                  "text": "LAINNRQLAADVKTAWLKEDPLLLLFVEQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 23,
+          "database": "TR",
+          "id": "A0A077ZK33_TRITR",
+          "ac": "A0A077ZK33",
+          "length": 1855,
+          "description": "Phosphatidate cytidylyltransferase OS=Trichuris trichiura OX=36087 GN=TTRE_0000846201 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 117,
+                "bits": 49.7,
+                "expectation": 9.5e-05,
+                "identity": 43.3,
+                "positives": 58.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 13,
+                  "end": 72,
+                  "text": "ALRNAHTPALLLTTLTEPQDRSLAINNPQLAADVKTAWLKEDPSLLLFVEQPDLSLLRDL"
+                },
+                "pattern": "AL N HTP  +L    +P+   +A+NNP+   DV  A LK DP L L +  P+L L+R L",
+                "matchSeq": {
+                  "start": 672,
+                  "end": 731,
+                  "text": "ALNNRHTPPAVLAAEIDPEWWIVAMNNPRFPVDVLKARLKRDPLLALELVNPELDLVRQL"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 24,
+          "database": "TR",
+          "id": "A0A917SFG0_9ACTN",
+          "ac": "A0A917SFG0",
+          "length": 214,
+          "description": "TetR family transcriptional regulator OS=Microlunatus endophyticus OX=1716077 GN=GCM10011575_36730 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 90,
+                "bits": 39.3,
+                "expectation": 0.35,
+                "identity": 29.5,
+                "positives": 51.1,
+                "gaps": 12,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 12,
+                  "end": 88,
+                  "text": "TALRNAHTPALLLTTLTEPQDRSLAINNP----QLAADVKTAWLKEDPSLLLFVE-------QPDLSLLRDLVKTGATRKIRSEARHR"
+                },
+                "pattern": "TA+ N HT AL+ TTLT  +    A+++P    Q+A DV    +   P+L + +E        P+L+ +   ++T   R + ++ R R",
+                "matchSeq": {
+                  "start": 75,
+                  "end": 162,
+                  "text": "TAVINEHTSALINTTLTSSERLVAAVSDPAAIDQVATDVADTIVANAPTLTMLMEFRSLAAGDPELAAVYSSLRTDQRRTLLADLRRR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 25,
+          "database": "TR",
+          "id": "A0ABQ5XCI1_9GAMM",
+          "ac": "A0ABQ5XCI1",
+          "length": 263,
+          "description": "tRNA uridine(34) hydroxylase OS=Dyella flagellata OX=1867833 GN=trhO PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 83,
+                "bits": 36.6,
+                "expectation": 3.4,
+                "identity": 40.4,
+                "positives": 53.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 9,
+                  "end": 55,
+                  "text": "LRQTALRNAHTPALLLTTLTEPQDRSLAINNPQLAADVKTAWLKEDP"
+                },
+                "pattern": "LR+  L   H  AL  T L  P+  +L +  P+ A D   AWLK+DP",
+                "matchSeq": {
+                  "start": 20,
+                  "end": 66,
+                  "text": "LRERMLAQCHALALKGTILLAPEGINLFLAGPREAVDAFLAWLKDDP"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 26,
+          "database": "TR",
+          "id": "M2NQA8_BAUPA",
+          "ac": "M2NQA8",
+          "length": 1348,
+          "description": "AB hydrolase-1 domain-containing protein OS=Baudoinia panamericana (strain UAMH 10762) OX=717646 GN=BAUCODRAFT_118932 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 82,
+                "bits": 36.2,
+                "expectation": 5.3,
+                "identity": 31.7,
+                "positives": 47.6,
+                "gaps": 7,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 5,
+                  "end": 86,
+                  "text": "RNDHLRQTALRNAHTPALLLTTLTEPQDRSLAINNPQLAADVKTAWLKEDPSLLLFVEQPDLSLLRDLVKTGATRKIRSEAR"
+                },
+                "pattern": "R  H RQT+  +    AL L  L +P D S   + P+  +  K    + DP+     + PDL L  +L +  + RK  S+AR",
+                "matchSeq": {
+                  "start": 814,
+                  "end": 889,
+                  "text": "RKQHKRQTSKSSGSVDALELPRLAQPLDSSSTTSRPRPMSSRK----RTDPTTRWTAQHPDLPL--ELERRKSRRKSMSDAR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 27,
+          "database": "TR",
+          "id": "A0A1I4Z3V3_9MICO",
+          "ac": "A0A1I4Z3V3",
+          "length": 130,
+          "description": "PPOX class probable F420-dependent enzyme OS=Mycetocola miduiensis OX=995034 GN=SAMN05216219_0714 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 79,
+                "bits": 35.0,
+                "expectation": 7.4,
+                "identity": 37.9,
+                "positives": 44.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 17,
+                  "end": 74,
+                  "text": "AHTPALLLTTLTEPQDRSLAINNPQLAADVKTAWLKEDPSLLLFVEQPDLSLLRDLVK"
+                },
+                "pattern": "A  PA L+  LTEP   SLA   P   A V   W + D   LLF      +  R+L K",
+                "matchSeq": {
+                  "start": 3,
+                  "end": 60,
+                  "text": "AEIPAHLVHLLTEPNFGSLATVRPNNTAQVNPMWFEYDGEHLLFTHTKKRAKFRNLQK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 28,
+          "database": "TR",
+          "id": "A0ABQ8LQH3_LABRO",
+          "ac": "A0ABQ8LQH3",
+          "length": 375,
+          "description": "Myosin-1 OS=Labeo rohita OX=84645 GN=H4Q32_005925 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 80,
+                "bits": 35.4,
+                "expectation": 9.1,
+                "identity": 30.3,
+                "positives": 53.0,
+                "gaps": 9,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 68,
+                  "text": "QSRNDHLRQTALRNAHTPALLLTTLTEPQDRSLAINNPQLAADVKTAWLKEDPSLLLFVEQPDLSL"
+                },
+                "pattern": "QS+N ++      +A  P L ++  T PQ    A+ +PQ+     T+WL++  S+ L   QP ++L",
+                "matchSeq": {
+                  "start": 221,
+                  "end": 280,
+                  "text": "QSKNHNV------SAMPPLLPVSPSTHPQPTICAVGSPQVCQSPATSWLEDPSSIPLAQPQPSVAL"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 29,
+          "database": "TR",
+          "id": "A0A3Q8S5N8_9BACL",
+          "ac": "A0A3Q8S5N8",
+          "length": 395,
+          "description": "Cytochrome P450 OS=Paenibacillus lentus OX=1338368 GN=EIM92_16690 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 80,
+                "bits": 35.4,
+                "expectation": 9.1,
+                "identity": 32.3,
+                "positives": 53.8,
+                "gaps": 6,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 31,
+                  "end": 91,
+                  "text": "QDRSLAINNPQLAADVKTAWLKEDPSLL----LFVEQPDLSLLRDLVKTGATRKIRSEARHRLEE"
+                },
+                "pattern": "+D  LA+ +P+   D++ A L ED   +    LF + PD   LR LV+   T ++ S  R R+++",
+                "matchSeq": {
+                  "start": 51,
+                  "end": 115,
+                  "text": "EDAVLALKDPRFVKDMRNAGLDEDVIFIKDNMLFSDPPDHKRLRGLVQKAFTPQLISGMRGRIQQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 30,
+          "database": "TR",
+          "id": "Q7VCX4_PROMA",
+          "ac": "Q7VCX4",
+          "length": 1110,
+          "description": "AbrB family trancriptional regulator fused to LRR containing domain OS=Prochlorococcus marinus (strain SARG / CCMP1375 / SS120) OX=167539 GN=Pro_0616 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 80,
+                "bits": 35.4,
+                "expectation": 9.8,
+                "identity": 29.8,
+                "positives": 51.2,
+                "gaps": 13,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 75,
+                  "text": "QSRNDHLRQTALRNAHTPALLLTTLTEPQD--------RSLAINNPQLAA---DVKTAWLKEDPSLLLFVEQPDLSLLRDLVKT"
+                },
+                "pattern": "+S + H+RQ   +N  TP  +LTTL E +D        +SL I NP   A   + K+ ++K +P   +   Q D + +  L+++",
+                "matchSeq": {
+                  "start": 854,
+                  "end": 937,
+                  "text": "KSSDWHVRQAVAQNTSTPEKILTTLREDEDDDVKEAANKSLRILNPNSDAFGKERKSIYMKTEPGGRIAFSQLDQNQVNLLIQS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 31,
+          "database": "TR",
+          "id": "A0A9D3NIF3_9TELE",
+          "ac": "A0A9D3NIF3",
+          "length": 2141,
+          "description": "Myosin VIIBb OS=Hemibagrus wyckioides OX=337641 GN=KOW79_014428 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 80,
+                "bits": 35.4,
+                "expectation": 10.0,
+                "identity": 41.8,
+                "positives": 50.9,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 2,
+                  "end": 56,
+                  "text": "LQSRNDHLRQTALRNAHTPALLLTTLTEPQDRSLAINNPQLAADVKTAWLKEDPS"
+                },
+                "pattern": "+  RND   QT   +  T   +L TL+ P D  LA+ NP     V TA LKED S",
+                "matchSeq": {
+                  "start": 1578,
+                  "end": 1631,
+                  "text": "INGRNDRTGQTGAVSTDT-ITVLPTLSRPSDDILALLNPSQRKLVATALLKEDMS"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

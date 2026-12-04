@@ -1,0 +1,580 @@
+{
+  "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "http://www.ebi.ac.uk/Tools/common/schema/ApplicationResult.xsd",
+  "Header": {
+    "program": {
+      "name": "blastp",
+      "version": "BLASTP 2.16.0+"
+    },
+    "commandLine": {
+      "command": "singularity exec $APPBIN/singularity/ncbiblast:2.16.0 /ncbiblast/bin/blastp -db \"uniprotkb\" -query ncbiblast-R20261113-201440-0138-23767326-p2m.sequence  -num_threads 32 -outfmt 11 -out ncbiblast-R20261113-201440-0138-23767326-p2m.archive -seg no -comp_based_stats F"
+    },
+    "parameters": {
+      "sequences": {
+        "total": 1,
+        "sequence": [
+          {
+            "number": 1,
+            "name": "sp|P44213|Y1486_HAEIN",
+            "type": "PROTEIN",
+            "length": 57
+          }
+        ]
+      },
+      "databases": {
+        "total": 1,
+        "sequences": 154263579,
+        "letters": 60059520377,
+        "database": [
+          {
+            "number": 1,
+            "name": "uniprotkb",
+            "type": "PROTEIN",
+            "created": "2026-11-02T10:56:00+00:00"
+          }
+        ]
+      },
+      "expectationUpper": 10.0,
+      "filter": "F",
+      "gapExtension": 1.0,
+      "gapOpen": 11.0,
+      "matrix": "BLOSUM62"
+    },
+    "timeInfo": {
+      "start": "2026-11-13T20:14:40+00:00",
+      "end": "2026-11-13T20:15:50+00:00",
+      "search": "P0Y0M0DT0H0M70.000S"
+    }
+  },
+  "SequenceSimilaritySearchResult": {
+    "hits": {
+      "total": 15,
+      "hit": [
+        {
+          "number": 1,
+          "database": "SP",
+          "id": "Y1486_HAEIN",
+          "ac": "P44213",
+          "length": 57,
+          "description": "Putative uncharacterized protein HI_1486 in Mu-like prophage FluMu region OS=Haemophilus influenzae (strain ATCC 51907 / DSM 11121 / KW20 / Rd) OX=71421 GN=HI_1486 PE=5 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 286,
+                "bits": 114.8,
+                "expectation": 2e-32,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 57,
+                  "text": "MMTETRKNELENQLNQMIVMLKEAQKSLFKGQYTHAAIFVGNVSDQLPNMRMMLARG"
+                },
+                "pattern": "MMTETRKNELENQLNQMIVMLKEAQKSLFKGQYTHAAIFVGNVSDQLPNMRMMLARG",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 57,
+                  "text": "MMTETRKNELENQLNQMIVMLKEAQKSLFKGQYTHAAIFVGNVSDQLPNMRMMLARG"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 2,
+          "database": "TR",
+          "id": "Q7VNL7_HAEDU",
+          "ac": "Q7VNL7",
+          "length": 59,
+          "description": "Uncharacterized protein OS=Haemophilus ducreyi (strain 35000HP / ATCC 700724) OX=233412 GN=HD_0492 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 172,
+                "bits": 70.9,
+                "expectation": 5.3e-15,
+                "identity": 58.2,
+                "positives": 81.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 55,
+                  "text": "MMTETRKNELENQLNQMIVMLKEAQKSLFKGQYTHAAIFVGNVSDQLPNMRMMLA"
+                },
+                "pattern": "MMT++RK ELE++LN+ I+ L++AQKSL K ++THA+IF+GN   QLP MR+ LA",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 55,
+                  "text": "MMTDSRKAELESRLNEAIIQLQQAQKSLRKDEFTHASIFIGNAQSQLPKMRIALA"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 3,
+          "database": "TR",
+          "id": "A0ABM5PAP5_BIBTR",
+          "ac": "A0ABM5PAP5",
+          "length": 58,
+          "description": "Uncharacterized protein OS=Bibersteinia trehalosi USDA-ARS-USMARC-189 OX=1263831 GN=F543_6070 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 126,
+                "bits": 53.1,
+                "expectation": 5.4e-08,
+                "identity": 46.4,
+                "positives": 67.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 56,
+                  "text": "MMTETRKNELENQLNQMIVMLKEAQKSLFKGQYTHAAIFVGNVSDQLPNMRMMLAR"
+                },
+                "pattern": "MM+E  ++ LE QL + IV L++AQ +L   Q+ HA+I+V NV +QLP MR  L +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 56,
+                  "text": "MMSELHRDLLEAQLCEAIVQLQQAQTALQNNQFIHASIYVSNVQNQLPQMRQKLTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 4,
+          "database": "TR",
+          "id": "A0A547EFC8_MANHA",
+          "ac": "A0A547EFC8",
+          "length": 60,
+          "description": "Uncharacterized protein OS=Mannheimia haemolytica OX=75985 GN=FEB89_09110 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 110,
+                "bits": 47.0,
+                "expectation": 1.5e-05,
+                "identity": 37.7,
+                "positives": 64.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 2,
+                  "end": 54,
+                  "text": "MTETRKNELENQLNQMIVMLKEAQKSLFKGQYTHAAIFVGNVSDQLPNMRMML"
+                },
+                "pattern": "MTE  KNEL +QLN+ ++ + +AQK L +  +  + +++G V D LP + + L",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MTEQEKNELNSQLNEALMQIIQAQKYLKQSDFIRSGVYLGTVQDLLPKVHLKL"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 5,
+          "database": "TR",
+          "id": "A0ABY1VRN1_HAEAE",
+          "ac": "A0ABY1VRN1",
+          "length": 55,
+          "description": "Uncharacterized protein OS=Haemophilus aegyptius OX=197575 GN=NCTC8502_00245 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 1.9e-05,
+                "identity": 45.5,
+                "positives": 60.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 2,
+                  "end": 56,
+                  "text": "MTETRKNELENQLNQMIVMLKEAQKSLFKGQYTHAAIFVGNVSDQLPNMRMMLAR"
+                },
+                "pattern": "MTE  K  L+ QL Q  + L +AQ  L   Q  +AA++VGNV + LP +RM L R",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 55,
+                  "text": "MTEQEKVRLDEQLEQAAMQLIKAQTYLRTRQAQYAAVYVGNVQNLLPGLRMRLGR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 6,
+          "database": "TR",
+          "id": "A0ABT5MSA9_9PAST",
+          "ac": "A0ABT5MSA9",
+          "length": 63,
+          "description": "Uncharacterized protein OS=Mannheimia cairinae OX=3025936 GN=PTQ27_04490 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 106,
+                "bits": 45.4,
+                "expectation": 6.6e-05,
+                "identity": 39.6,
+                "positives": 62.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 2,
+                  "end": 54,
+                  "text": "MTETRKNELENQLNQMIVMLKEAQKSLFKGQYTHAAIFVGNVSDQLPNMRMML"
+                },
+                "pattern": "MTET K +L +QLN+ I+ L +AQK L +     + +++G V D LP + + L",
+                "matchSeq": {
+                  "start": 4,
+                  "end": 56,
+                  "text": "MTETVKEQLNSQLNEAIIQLIQAQKYLNQDDAIRSGVYIGTVQDLLPKVHLKL"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 7,
+          "database": "TR",
+          "id": "A0A249A1Y3_MANHA",
+          "ac": "A0A249A1Y3",
+          "length": 60,
+          "description": "Uncharacterized protein OS=Mannheimia haemolytica OX=75985 GN=FEB89_07720 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 104,
+                "bits": 44.7,
+                "expectation": 0.00013,
+                "identity": 39.6,
+                "positives": 62.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 2,
+                  "end": 54,
+                  "text": "MTETRKNELENQLNQMIVMLKEAQKSLFKGQYTHAAIFVGNVSDQLPNMRMML"
+                },
+                "pattern": "MTET K +L +QLN+ I+ L +AQK L +     + +++G V D LP + + L",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MTETVKAQLNSQLNEAIIQLIQAQKYLNQDDAIRSGVYIGTVQDLLPKVHLKL"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 8,
+          "database": "TR",
+          "id": "A0ABT5MQW3_9PAST",
+          "ac": "A0ABT5MQW3",
+          "length": 64,
+          "description": "Uncharacterized protein OS=Mannheimia cairinae OX=3025936 GN=PTQ27_07745 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 103,
+                "bits": 44.3,
+                "expectation": 0.00019,
+                "identity": 37.0,
+                "positives": 61.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 54,
+                  "text": "MMTETRKNELENQLNQMIVMLKEAQKSLFKGQYTHAAIFVGNVSDQLPNMRMML"
+                },
+                "pattern": "MMTE  K+EL +QLN+ ++ L +AQK L +  +  + + +  V D LP + + L",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 54,
+                  "text": "MMTEREKSELNSQLNEAVMQLIQAQKYLNQRDFIRSGVHLSTVQDMLPKVHLKL"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 9,
+          "database": "TR",
+          "id": "A0ABU7QLB9_AVIPA",
+          "ac": "A0ABU7QLB9",
+          "length": 55,
+          "description": "Uncharacterized protein OS=Avibacterium paragallinarum OX=728 GN=M5S13_13110 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 88,
+                "bits": 38.5,
+                "expectation": 0.03,
+                "identity": 36.0,
+                "positives": 64.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 2,
+                  "end": 51,
+                  "text": "MTETRKNELENQLNQMIVMLKEAQKSLFKGQYTHAAIFVGNVSDQLPNMR"
+                },
+                "pattern": "MT  ++NEL+ +L+ MI  L++A +++  G Y  A +++  V +QLP  R",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 50,
+                  "text": "MTTQQQNELQLKLDMMIGQLQQAVRAINAGNYIAAGVYLDLVQNQLPKAR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 10,
+          "database": "TR",
+          "id": "A0A379AQC1_AVIAV",
+          "ac": "A0A379AQC1",
+          "length": 52,
+          "description": "Uncharacterized protein OS=Avibacterium avium OX=751 GN=NCTC11297_00911 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 86,
+                "bits": 37.7,
+                "expectation": 0.06,
+                "identity": 46.3,
+                "positives": 65.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 10,
+                  "end": 50,
+                  "text": "LENQLNQMIVMLKEAQKSLFKGQYTHAAIFVGNVSDQLPNM"
+                },
+                "pattern": "L+ QL Q I+ L++A+KSL K + THA+I+V N    L  M",
+                "matchSeq": {
+                  "start": 8,
+                  "end": 48,
+                  "text": "LKMQLRQAIIQLEQAEKSLNKEEMTHASIYVQNAKGILMKM"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 11,
+          "database": "TR",
+          "id": "Q65WC9_MANSM",
+          "ac": "Q65WC9",
+          "length": 53,
+          "description": "Uncharacterized protein OS=Mannheimia succiniciproducens (strain KCTC 0769BP / MBEL55E) OX=221988 GN=MS0124 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 82,
+                "bits": 36.2,
+                "expectation": 0.24,
+                "identity": 47.1,
+                "positives": 79.4,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 9,
+                  "end": 42,
+                  "text": "ELENQLNQMIVMLKEAQKSLFKGQYTHAAIFVGN"
+                },
+                "pattern": "+L+ Q++Q IV L++A+K+L K + THA+I+V N",
+                "matchSeq": {
+                  "start": 7,
+                  "end": 40,
+                  "text": "QLKLQIHQAIVQLEQAEKALHKQKMTHASIYVEN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 12,
+          "database": "TR",
+          "id": "A0A380U0V5_9PAST",
+          "ac": "A0A380U0V5",
+          "length": 53,
+          "description": "Uncharacterized protein OS=[Actinobacillus] rossii OX=123820 GN=NCTC10801_02261 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 79,
+                "bits": 35.0,
+                "expectation": 0.68,
+                "identity": 50.0,
+                "positives": 80.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 13,
+                  "end": 42,
+                  "text": "QLNQMIVMLKEAQKSLFKGQYTHAAIFVGN"
+                },
+                "pattern": "Q++Q IV L++A+K+L K + THA+I+V N",
+                "matchSeq": {
+                  "start": 11,
+                  "end": 40,
+                  "text": "QIHQAIVQLEQAEKALHKQEMTHASIYVEN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 13,
+          "database": "TR",
+          "id": "B8F589_GLAP5",
+          "ac": "B8F589",
+          "length": 52,
+          "description": "Uncharacterized protein OS=Glaesserella parasuis serovar 5 (strain SH0165) OX=557723 GN=HAPS_0862 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 78,
+                "bits": 34.7,
+                "expectation": 0.95,
+                "identity": 45.5,
+                "positives": 78.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 10,
+                  "end": 42,
+                  "text": "LENQLNQMIVMLKEAQKSLFKGQYTHAAIFVGN"
+                },
+                "pattern": "L+ Q+++ IV L++A+K+L K + THA+I+V N",
+                "matchSeq": {
+                  "start": 7,
+                  "end": 39,
+                  "text": "LKLQIHEAIVQLQQAEKALHKQEMTHASIYVEN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 14,
+          "database": "TR",
+          "id": "A0A011NCQ7_9PAST",
+          "ac": "A0A011NCQ7",
+          "length": 50,
+          "description": "Uncharacterized protein OS=Mannheimia granulomatis OX=85402 GN=AK33_05580 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 76,
+                "bits": 33.9,
+                "expectation": 1.8,
+                "identity": 36.1,
+                "positives": 75.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 7,
+                  "end": 42,
+                  "text": "KNELENQLNQMIVMLKEAQKSLFKGQYTHAAIFVGN"
+                },
+                "pattern": "K++L  +L + I  LK+A+K++++ + THA+++V N",
+                "matchSeq": {
+                  "start": 3,
+                  "end": 38,
+                  "text": "KDDLIMRLQKSITQLKQAEKAVYREEMTHASVYVEN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 15,
+          "database": "TR",
+          "id": "A0A814DAF0_9BILA",
+          "ac": "A0A814DAF0",
+          "length": 1645,
+          "description": "GRIP domain-containing protein (Fragment) OS=Didymodactylos carnosus OX=1234261 GN=GPM918_LOCUS11275 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 78,
+                "bits": 34.7,
+                "expectation": 4.8,
+                "identity": 38.0,
+                "positives": 60.0,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 51,
+                  "text": "TETRKNELENQLNQMIVMLKEAQKSLFK-GQYTHAAIFVGNVSDQLPNMR"
+                },
+                "pattern": "T+T KNE EN++NQ+   LKE  + + K  + T+  I + NVS +   +R",
+                "matchSeq": {
+                  "start": 673,
+                  "end": 722,
+                  "text": "TDTMKNEYENKINQLTTELKEQMEKIQKLDEITNLQISLDNVSKERDAIR"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

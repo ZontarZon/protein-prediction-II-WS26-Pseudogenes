@@ -1,0 +1,370 @@
+{
+  "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "http://www.ebi.ac.uk/Tools/common/schema/ApplicationResult.xsd",
+  "Header": {
+    "program": {
+      "name": "blastp",
+      "version": "BLASTP 2.16.0+"
+    },
+    "commandLine": {
+      "command": "singularity exec $APPBIN/singularity/ncbiblast:2.16.0 /ncbiblast/bin/blastp -db \"uniprotkb\" -query ncbiblast-R20261113-182539-0409-21635253-p2m.sequence  -num_threads 32 -outfmt 11 -out ncbiblast-R20261113-182539-0409-21635253-p2m.archive -seg no -comp_based_stats F"
+    },
+    "parameters": {
+      "sequences": {
+        "total": 1,
+        "sequence": [
+          {
+            "number": 1,
+            "name": "sp|Q2V3K9|DF312_ARATH",
+            "type": "PROTEIN",
+            "length": 69
+          }
+        ]
+      },
+      "databases": {
+        "total": 1,
+        "sequences": 154263579,
+        "letters": 60059520377,
+        "database": [
+          {
+            "number": 1,
+            "name": "uniprotkb",
+            "type": "PROTEIN",
+            "created": "2026-11-02T10:56:00+00:00"
+          }
+        ]
+      },
+      "expectationUpper": 10.0,
+      "filter": "F",
+      "gapExtension": 1.0,
+      "gapOpen": 11.0,
+      "matrix": "BLOSUM62"
+    },
+    "timeInfo": {
+      "start": "2026-11-13T18:25:39+00:00",
+      "end": "2026-11-13T18:26:46+00:00",
+      "search": "P0Y0M0DT0H0M67.000S"
+    }
+  },
+  "SequenceSimilaritySearchResult": {
+    "hits": {
+      "total": 9,
+      "hit": [
+        {
+          "number": 1,
+          "database": "SP",
+          "id": "DF312_ARATH",
+          "ac": "Q2V3K9",
+          "length": 69,
+          "description": "Putative defensin-like protein 312 OS=Arabidopsis thaliana OX=3702 GN=At4g08039 PE=5 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 370,
+                "bits": 147.1,
+                "expectation": 6.9e-45,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 69,
+                  "text": "MSCFSFLVYFLLFIVTKMSQSPLSQSSHEFTVVSPYLSCFGIEECLFYLYFKLYDLCVILLCTWFDLSE"
+                },
+                "pattern": "MSCFSFLVYFLLFIVTKMSQSPLSQSSHEFTVVSPYLSCFGIEECLFYLYFKLYDLCVILLCTWFDLSE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 69,
+                  "text": "MSCFSFLVYFLLFIVTKMSQSPLSQSSHEFTVVSPYLSCFGIEECLFYLYFKLYDLCVILLCTWFDLSE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 2,
+          "database": "TR",
+          "id": "A0A8T2E6B3_ARASU",
+          "ac": "A0A8T2E6B3",
+          "length": 69,
+          "description": "Uncharacterized protein OS=Arabidopsis suecica OX=45249 GN=ISN44_As04g007360 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 356,
+                "bits": 141.7,
+                "expectation": 9.4e-43,
+                "identity": 95.7,
+                "positives": 97.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 69,
+                  "text": "MSCFSFLVYFLLFIVTKMSQSPLSQSSHEFTVVSPYLSCFGIEECLFYLYFKLYDLCVILLCTWFDLSE"
+                },
+                "pattern": "MSCFSFLVYFL FIVTKMSQSPLSQSSHEFTVVSPYLSCFGIEECLFYLYFK YDLCVILLCTWFDL+E",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 69,
+                  "text": "MSCFSFLVYFLPFIVTKMSQSPLSQSSHEFTVVSPYLSCFGIEECLFYLYFKFYDLCVILLCTWFDLNE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 3,
+          "database": "TR",
+          "id": "A0ACE2EKL5_ARAHA",
+          "ac": "A0ACE2EKL5",
+          "length": 207,
+          "description": "Uncharacterized protein OS=Arabidopsis halleri OX=81970 GN=ARAHAL_2.1253.1 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 108,
+                "bits": 46.2,
+                "expectation": 0.00045,
+                "identity": 76.0,
+                "positives": 84.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 34,
+                  "end": 58,
+                  "text": "SPYLSCFGIEECLFYLYFKLYDLCV"
+                },
+                "pattern": "SPYLSC+GI ECL YL FKL DLC+",
+                "matchSeq": {
+                  "start": 175,
+                  "end": 199,
+                  "text": "SPYLSCYGIGECLLYLCFKLCDLCI"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 4,
+          "database": "TR",
+          "id": "A0A437ANR7_9MICR",
+          "ac": "A0A437ANR7",
+          "length": 293,
+          "description": "Uncharacterized protein OS=Tubulinosema ratisbonensis OX=291195 GN=TUBRATIS_006670 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 82,
+                "bits": 36.2,
+                "expectation": 2.1,
+                "identity": 30.4,
+                "positives": 53.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 4,
+                  "end": 59,
+                  "text": "FSFLVYFLLFIVTKMSQSPLSQSSHEFTVVSPYLSCFGIEECLFYLYFKLYDLCVI"
+                },
+                "pattern": "F  L+YFL F++ K     +   S    ++S + S F +   +F L+FKL  +C++",
+                "matchSeq": {
+                  "start": 72,
+                  "end": 127,
+                  "text": "FLLLIYFLQFLILKFRTFKILSISELQCILSEFFSLFHLALNVFLLFFKLVIVCIL"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 5,
+          "database": "TR",
+          "id": "A0A812DF54_ACAPH",
+          "ac": "A0A812DF54",
+          "length": 3460,
+          "description": "Uncharacterized protein OS=Acanthosepion pharaonis OX=158019 GN=SPHA_52933 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 79,
+                "bits": 35.0,
+                "expectation": 5.8,
+                "identity": 35.8,
+                "positives": 44.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 69,
+                  "text": "CFSFLVYFLLFIVTKMSQSPLSQSSHEFTVVSPYLSCFGIEECLFYLYFKLYDLCVILLCTWFDLSE"
+                },
+                "pattern": "C S  +Y L F+        LS SS     +S YL C  +   L  +   LY LCV L+C    LSE",
+                "matchSeq": {
+                  "start": 2736,
+                  "end": 2802,
+                  "text": "CVSLCLYLLCFVSFISFCLSLSLSSVSPFSLSLYLLCVSLSLYLLCVSLSLYLLCVYLICISLCLSE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 6,
+          "database": "TR",
+          "id": "F6KBI0_HETGL",
+          "ac": "F6KBI0",
+          "length": 277,
+          "description": "NADH-ubiquinone oxidoreductase chain 1 (Fragment) OS=Heterodera glycines OX=51029 GN=ND1 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 78,
+                "bits": 34.7,
+                "expectation": 7.3,
+                "identity": 30.4,
+                "positives": 53.6,
+                "gaps": 9,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 68,
+                  "text": "CFSFLVYF---LLFIVTKMSQSPLSQSSHEFTVVSPYLSCFGIEECLFYLYFKLYDLCVILLCTWFDLS"
+                },
+                "pattern": "CF FL +F   L+F++ + ++SP   +  E  +VS Y   F     LF+++F L +  ++    +F LS",
+                "matchSeq": {
+                  "start": 161,
+                  "end": 226,
+                  "text": "CFFFLFFFFVLLIFVLAESNRSPFDLAEGESELVSGYNIEF---SSLFFIFFFLSEYSILFFLYFFFLS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 7,
+          "database": "TR",
+          "id": "A0A8J5MWS9_HOMAM",
+          "ac": "A0A8J5MWS9",
+          "length": 489,
+          "description": "Dol-P-Glc:Glc(2)Man(9)GlcNAc(2)-PP-Dol alpha-1,2-glucosyltransferase OS=Homarus americanus OX=6706 GN=ALG10-L PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 78,
+                "bits": 34.7,
+                "expectation": 7.6,
+                "identity": 41.1,
+                "positives": 53.6,
+                "gaps": 12,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MSCFSF---LVYFLLFIVTKMSQSPLSQSSHEFTVVSPYLSCFGIEECLFYLYFKL"
+                },
+                "pattern": "+ CFS+   L  FLLF++   S     +S+HE TV  P L  F    CLF+L F L",
+                "matchSeq": {
+                  "start": 270,
+                  "end": 321,
+                  "text": "VDCFSYGIVLAGFLLFVMYNGSVVVGDRSAHEATVHLPQLGYF----CLFFLVFSL"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 8,
+          "database": "TR",
+          "id": "A0A6A5C7S6_NAEFO",
+          "ac": "A0A6A5C7S6",
+          "length": 545,
+          "description": "Uncharacterized protein OS=Naegleria fowleri OX=5763 GN=FDP41_011701 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 78,
+                "bits": 34.7,
+                "expectation": 7.6,
+                "identity": 36.5,
+                "positives": 46.2,
+                "gaps": 10,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 16,
+                  "end": 67,
+                  "text": "TKMSQSPLSQSSHEFTVVSPYLSCFGIEECLFYLYFKLYDLCVILLCTWFDL"
+                },
+                "pattern": "T+ + SP     H  TV+ PY+ C     C +Y  F L  L V L   W DL",
+                "matchSeq": {
+                  "start": 60,
+                  "end": 106,
+                  "text": "TRAATSPKKGLIHFRTVIKPYVQC-----CNYYFLFFLISLFVFLAGAWVDL"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 9,
+          "database": "TR",
+          "id": "A0A812ETH5_ACAPH",
+          "ac": "A0A812ETH5",
+          "length": 917,
+          "description": "Uncharacterized protein OS=Acanthosepion pharaonis OX=158019 GN=SPHA_80049 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 78,
+                "bits": 34.7,
+                "expectation": 7.8,
+                "identity": 31.3,
+                "positives": 47.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 2,
+                  "end": 68,
+                  "text": "SCFSFLVYFLLFIVTKMSQSPLSQSSHEFTVVSPYLSCFGIEECLFYLYFKLYDLCVILLCTWFDLS"
+                },
+                "pattern": "S FSF   F+LF    +    LS  S   ++ S +LS + +   L+ L+  LY L + L   +  LS",
+                "matchSeq": {
+                  "start": 571,
+                  "end": 637,
+                  "text": "SFFSFFSLFILFFSLSLYSFSLSLYSFSLSLYSLFLSLYSLFLSLYSLFLSLYSLFLSLYSLFLSLS"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

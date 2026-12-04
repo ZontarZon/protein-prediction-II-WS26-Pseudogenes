@@ -1,0 +1,2750 @@
+{
+  "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "http://www.ebi.ac.uk/Tools/common/schema/ApplicationResult.xsd",
+  "Header": {
+    "program": {
+      "name": "blastp",
+      "version": "BLASTP 2.16.0+"
+    },
+    "commandLine": {
+      "command": "singularity exec $APPBIN/singularity/ncbiblast:2.16.0 /ncbiblast/bin/blastp -db \"uniprotkb\" -query ncbiblast-R20261113-203031-0231-37230908-p1m.sequence  -num_threads 32 -outfmt 11 -out ncbiblast-R20261113-203031-0231-37230908-p1m.archive -seg no -comp_based_stats F"
+    },
+    "parameters": {
+      "sequences": {
+        "total": 1,
+        "sequence": [
+          {
+            "number": 1,
+            "name": "sp|P75718|REND_ECOLI",
+            "type": "PROTEIN",
+            "length": 61
+          }
+        ]
+      },
+      "databases": {
+        "total": 1,
+        "sequences": 154263579,
+        "letters": 60059520377,
+        "database": [
+          {
+            "number": 1,
+            "name": "uniprotkb",
+            "type": "PROTEIN",
+            "created": "2026-11-02T10:56:00+00:00"
+          }
+        ]
+      },
+      "expectationUpper": 10.0,
+      "filter": "F",
+      "gapExtension": 1.0,
+      "gapOpen": 11.0,
+      "matrix": "BLOSUM62"
+    },
+    "timeInfo": {
+      "start": "2026-11-13T20:30:31+00:00",
+      "end": "2026-11-13T20:32:16+00:00",
+      "search": "P0Y0M0DT0H0M105.000S"
+    }
+  },
+  "SequenceSimilaritySearchResult": {
+    "hits": {
+      "total": 77,
+      "hit": [
+        {
+          "number": 1,
+          "database": "SP",
+          "id": "REND_ECOLI",
+          "ac": "P75718",
+          "length": 61,
+          "description": "Putative protein RenD OS=Escherichia coli (strain K12) OX=83333 GN=renD PE=5 SV=4",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 315,
+                "bits": 125.9,
+                "expectation": 9.8e-37,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 61,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVYKRTSMGTQ"
+                },
+                "pattern": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVYKRTSMGTQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 61,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVYKRTSMGTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 2,
+          "database": "TR",
+          "id": "B7LB97_ECO55",
+          "ac": "B7LB97",
+          "length": 100,
+          "description": "Ren protein from phage origin OS=Escherichia coli (strain 55989 / EAEC) OX=585055 GN=EC55989_0771 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 315,
+                "bits": 125.9,
+                "expectation": 3e-36,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 61,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVYKRTSMGTQ"
+                },
+                "pattern": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVYKRTSMGTQ",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 100,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVYKRTSMGTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 3,
+          "database": "TR",
+          "id": "A0A0H3JDZ0_ECO57",
+          "ac": "A0A0H3JDZ0",
+          "length": 100,
+          "description": "Phage exclusion protein OS=Escherichia coli O157:H7 OX=83334 GN=ECs_1613 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 301,
+                "bits": 120.6,
+                "expectation": 4.1e-34,
+                "identity": 98.4,
+                "positives": 98.4,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 61,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVYKRTSMGTQ"
+                },
+                "pattern": "MARAGILVVDGKVWRTVYYRFATREE EGKVSTNLIFKECRQSAAMKRVLRVYKRTSMGTQ",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 100,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEREGKVSTNLIFKECRQSAAMKRVLRVYKRTSMGTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 4,
+          "database": "TR",
+          "id": "A7ZJF9_ECO24",
+          "ac": "A7ZJF9",
+          "length": 100,
+          "description": "Protein ren OS=Escherichia coli O139:H28 (strain E24377A / ETEC) OX=331111 GN=EcE24377A_0812 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 301,
+                "bits": 120.6,
+                "expectation": 4.1e-34,
+                "identity": 98.4,
+                "positives": 98.4,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 61,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVYKRTSMGTQ"
+                },
+                "pattern": "MARAGILVVDGKVWRTVYYRFATREE EGKVSTNLIFKECRQSAAMKRVLRVYKRTSMGTQ",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 100,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEREGKVSTNLIFKECRQSAAMKRVLRVYKRTSMGTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 5,
+          "database": "TR",
+          "id": "A0A653FT14_9CAUD",
+          "ac": "A0A653FT14",
+          "length": 100,
+          "description": "Ren protein OS=Escherichia phage 4A7 OX=2847059 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 296,
+                "bits": 118.6,
+                "expectation": 2.4e-33,
+                "identity": 96.7,
+                "positives": 96.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 61,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVYKRTSMGTQ"
+                },
+                "pattern": "MARAGILVVDGKVWRTVYYRFATREE EGKVS NLIFKECRQSAAMKRVLRVYKRTSMGTQ",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 100,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEREGKVSANLIFKECRQSAAMKRVLRVYKRTSMGTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 6,
+          "database": "TR",
+          "id": "A0A0H3EGB4_ECO8N",
+          "ac": "A0A0H3EGB4",
+          "length": 100,
+          "description": "Ren protein OS=Escherichia coli O83:H1 (strain NRG 857C / AIEC) OX=685038 GN=NRG857_05580 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 296,
+                "bits": 118.6,
+                "expectation": 2.4e-33,
+                "identity": 96.7,
+                "positives": 96.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 61,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVYKRTSMGTQ"
+                },
+                "pattern": "MARAGILVVDGKVWRTVYYRFATREE EGKVS NLIFKECRQSAAMKRVLRVYKRTSMGTQ",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 100,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEREGKVSANLIFKECRQSAAMKRVLRVYKRTSMGTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 7,
+          "database": "TR",
+          "id": "A0ABU1DLP1_9ESCH",
+          "ac": "A0ABU1DLP1",
+          "length": 97,
+          "description": "Protein ren OS=Escherichia ruysiae OX=2608867 GN=RGV86_00010 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 258,
+                "bits": 104.0,
+                "expectation": 1.3e-27,
+                "identity": 87.7,
+                "positives": 93.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 57,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVYKRTS"
+                },
+                "pattern": "MARAGILV+DGK+WRTVYYRFATREE EGKV TNLIFKECRQSAAMKRVL VY RT+",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 96,
+                  "text": "MARAGILVIDGKIWRTVYYRFATREEREGKVGTNLIFKECRQSAAMKRVLAVYGRTT"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 8,
+          "database": "TR",
+          "id": "A0A0N6WES4_9CAUD",
+          "ac": "A0A0N6WES4",
+          "length": 96,
+          "description": "Ren protein OS=Escherichia phage PA28 OX=1660368 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 254,
+                "bits": 102.4,
+                "expectation": 5.3e-27,
+                "identity": 94.3,
+                "positives": 96.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAGILV+DGKVWRTVYYRFATREE EGKVSTNLIFKECRQSAAMKRVL VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGILVIDGKVWRTVYYRFATREEREGKVSTNLIFKECRQSAAMKRVLAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 9,
+          "database": "TR",
+          "id": "B7LND9_ESCF3",
+          "ac": "B7LND9",
+          "length": 97,
+          "description": "Ren protein from phage origin OS=Escherichia fergusonii (strain ATCC 35469 / DSM 13698 / CCUG 18766 / IAM 14443 / JCM 21226 / LMG 7866 / NBRC 102419 / NCTC 12128 / CDC 0568-73) OX=585054 GN=EFER_2717 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 253,
+                "bits": 102.1,
+                "expectation": 7.8e-27,
+                "identity": 86.2,
+                "positives": 91.4,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 58,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVYKRTSM"
+                },
+                "pattern": "MARAGILV+DGKVWRTVYYRFATREE EGKVSTNLIFKECRQSAAMKRVL V+ R  +",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 97,
+                  "text": "MARAGILVIDGKVWRTVYYRFATREEREGKVSTNLIFKECRQSAAMKRVLMVWGRVGV"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 10,
+          "database": "TR",
+          "id": "A0A1I9LJ68_9CAUD",
+          "ac": "A0A1I9LJ68",
+          "length": 96,
+          "description": "Ren exclusion protein OS=Stx converting phage vB_EcoS_P27 OX=1792287 GN=vBEcoSP27_31 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 248,
+                "bits": 100.1,
+                "expectation": 4.4e-26,
+                "identity": 90.6,
+                "positives": 96.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFATREE EGKVSTNLIFKECRQSAAMKRVL VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATREEREGKVSTNLIFKECRQSAAMKRVLAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 11,
+          "database": "TR",
+          "id": "Q6H9X5_9CAUD",
+          "ac": "Q6H9X5",
+          "length": 96,
+          "description": "Putative Ren protein OS=Enterobacteria phage BP-4795 OX=196242 GN=ren PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 248,
+                "bits": 100.1,
+                "expectation": 4.4e-26,
+                "identity": 90.6,
+                "positives": 96.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFATREE EGKVSTNLIFKECRQSAAMKRVL VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATREEREGKVSTNLIFKECRQSAAMKRVLAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 12,
+          "database": "TR",
+          "id": "H6WZI4_9CAUD",
+          "ac": "H6WZI4",
+          "length": 96,
+          "description": "Putative Ren protein OS=Escherichia phage JLK-2012 OX=1147722 GN=ren PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 248,
+                "bits": 100.1,
+                "expectation": 4.4e-26,
+                "identity": 90.6,
+                "positives": 96.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFATREE EGKVSTNLIFKECRQSAAMKRVL VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATREEREGKVSTNLIFKECRQSAAMKRVLAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 13,
+          "database": "TR",
+          "id": "A0A0H3JFI3_ECO57",
+          "ac": "A0A0H3JFI3",
+          "length": 96,
+          "description": "Phage exclusion protein OS=Escherichia coli O157:H7 OX=83334 GN=ECs_2985 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 248,
+                "bits": 100.1,
+                "expectation": 4.4e-26,
+                "identity": 90.6,
+                "positives": 96.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFATREE EGKVSTNLIFKECRQSAAMKRVL VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATREEREGKVSTNLIFKECRQSAAMKRVLAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 14,
+          "database": "TR",
+          "id": "Q77AL8_9CAUD",
+          "ac": "Q77AL8",
+          "length": 96,
+          "description": "Ren protein OS=Escherichia phage 21 OX=2910191 GN=ren PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 245,
+                "bits": 99.0,
+                "expectation": 1.2e-25,
+                "identity": 88.7,
+                "positives": 96.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFATREE EGK+STNLIFKECRQSAAMKRVL VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATREEREGKMSTNLIFKECRQSAAMKRVLAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 15,
+          "database": "TR",
+          "id": "A0A0P0ZC54_9CAUD",
+          "ac": "A0A0P0ZC54",
+          "length": 96,
+          "description": "Exclusion protein OS=Stx2-converting phage Stx2a_WGPS9 OX=1226258 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 245,
+                "bits": 99.0,
+                "expectation": 1.2e-25,
+                "identity": 88.7,
+                "positives": 96.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFATREE EGK+STNLIFKECRQSAAMKRVL VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATREEREGKMSTNLIFKECRQSAAMKRVLAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 16,
+          "database": "TR",
+          "id": "A0A346FJ61_9CAUD",
+          "ac": "A0A346FJ61",
+          "length": 96,
+          "description": "Exclusion protein OS=Enterobacteria phage O276 OX=2282412 GN=49 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 245,
+                "bits": 99.0,
+                "expectation": 1.2e-25,
+                "identity": 88.7,
+                "positives": 96.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFATREE EGK+STNLIFKECRQSAAMKRVL VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATREEREGKMSTNLIFKECRQSAAMKRVLAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 17,
+          "database": "TR",
+          "id": "O32559_BP933",
+          "ac": "O32559",
+          "length": 96,
+          "description": "Ren protein OS=Escherichia phage 933W OX=10730 GN=ren PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 245,
+                "bits": 99.0,
+                "expectation": 1.2e-25,
+                "identity": 88.7,
+                "positives": 96.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFATREE EGK+STNLIFKECRQSAAMKRVL VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATREEREGKMSTNLIFKECRQSAAMKRVLAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 18,
+          "database": "TR",
+          "id": "A0A653FRE5_9CAUD",
+          "ac": "A0A653FRE5",
+          "length": 96,
+          "description": "Ren protein OS=Escherichia phage 2G7b OX=2847057 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 245,
+                "bits": 99.0,
+                "expectation": 1.2e-25,
+                "identity": 88.7,
+                "positives": 96.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFATREE EGK+STNLIFKECRQSAAMKRVL VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATREEREGKMSTNLIFKECRQSAAMKRVLAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 19,
+          "database": "TR",
+          "id": "A0A1U9AJF1_9CAUD",
+          "ac": "A0A1U9AJF1",
+          "length": 96,
+          "description": "Protein ren OS=Stx1 converting phage AU6Stx1 OX=1855816 GN=ren PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 245,
+                "bits": 99.0,
+                "expectation": 1.2e-25,
+                "identity": 88.7,
+                "positives": 96.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFATREE EGK+STNLIFKECRQSAAMKRVL VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATREEREGKMSTNLIFKECRQSAAMKRVLAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 20,
+          "database": "TR",
+          "id": "A0A1U9AJ76_9CAUD",
+          "ac": "A0A1U9AJ76",
+          "length": 96,
+          "description": "Protein ren OS=Stx1 converting phage AU5Stx1 OX=1855815 GN=ren PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 245,
+                "bits": 99.0,
+                "expectation": 1.2e-25,
+                "identity": 88.7,
+                "positives": 96.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFATREE EGK+STNLIFKECRQSAAMKRVL VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATREEREGKMSTNLIFKECRQSAAMKRVLAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 21,
+          "database": "TR",
+          "id": "A0A653FWU1_9CAUD",
+          "ac": "A0A653FWU1",
+          "length": 96,
+          "description": "Ren protein OS=Escherichia phage ev243 OX=2847063 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 245,
+                "bits": 99.0,
+                "expectation": 1.2e-25,
+                "identity": 88.7,
+                "positives": 96.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFATREE EGK+STNLIFKECRQSAAMKRVL VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATREEREGKMSTNLIFKECRQSAAMKRVLAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 22,
+          "database": "TR",
+          "id": "A0A1I9LJY4_9CAUD",
+          "ac": "A0A1I9LJY4",
+          "length": 96,
+          "description": "Ren protein OS=Stx converting phage vB_EcoS_ST2-8624 OX=1792289 GN=vBEcoSST28624_32 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 245,
+                "bits": 99.0,
+                "expectation": 1.2e-25,
+                "identity": 88.7,
+                "positives": 96.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFATREE EGK+STNLIFKECRQSAAMKRVL VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATREEREGKMSTNLIFKECRQSAAMKRVLAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 23,
+          "database": "TR",
+          "id": "A0A653FVZ3_9CAUD",
+          "ac": "A0A653FVZ3",
+          "length": 96,
+          "description": "Ren protein OS=Escherichia phage 1H12 OX=2847055 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 245,
+                "bits": 99.0,
+                "expectation": 1.2e-25,
+                "identity": 88.7,
+                "positives": 96.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFATREE EGK+STNLIFKECRQSAAMKRVL VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATREEREGKMSTNLIFKECRQSAAMKRVLAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 24,
+          "database": "TR",
+          "id": "A0A434AE92_9BACT",
+          "ac": "A0A434AE92",
+          "length": 95,
+          "description": "Protein ren (Fragment) OS=Ancylomarina longa OX=2487017 GN=DLK05_17125 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 244,
+                "bits": 98.6,
+                "expectation": 1.7e-25,
+                "identity": 86.8,
+                "positives": 96.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFATREE EGK+STNL+FKECRQSAAMKRVL VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATREEREGKMSTNLVFKECRQSAAMKRVLAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 25,
+          "database": "TR",
+          "id": "A0A1S1V496_9FIRM",
+          "ac": "A0A1S1V496",
+          "length": 96,
+          "description": "Protein ren OS=Andreesenia angusta OX=39480 GN=EUAN_21170 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 244,
+                "bits": 98.6,
+                "expectation": 1.8e-25,
+                "identity": 86.8,
+                "positives": 96.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFATREE EGK+STNL+FKECRQSAAMKRVL VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATREEREGKMSTNLVFKECRQSAAMKRVLAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 26,
+          "database": "TR",
+          "id": "K7P7K7_9CAUD",
+          "ac": "K7P7K7",
+          "length": 96,
+          "description": "Ren exclusion protein OS=Enterobacteria phage HK140 OX=1147143 GN=HK140_055 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 244,
+                "bits": 98.6,
+                "expectation": 1.8e-25,
+                "identity": 86.8,
+                "positives": 96.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFATREE EGK+STNL+FKECRQSAAMKRVL VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATREEREGKMSTNLVFKECRQSAAMKRVLAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 27,
+          "database": "TR",
+          "id": "A0A3S0RUM9_9GAMM",
+          "ac": "A0A3S0RUM9",
+          "length": 96,
+          "description": "Protein ren OS=Shewanella canadensis OX=271096 GN=EKG38_22685 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 244,
+                "bits": 98.6,
+                "expectation": 1.8e-25,
+                "identity": 86.8,
+                "positives": 96.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFATREE EGK+STNL+FKECRQSAAMKRVL VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATREEREGKMSTNLVFKECRQSAAMKRVLAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 28,
+          "database": "TR",
+          "id": "A0A2G1VLI1_9FLAO",
+          "ac": "A0A2G1VLI1",
+          "length": 96,
+          "description": "Protein ren OS=Leeuwenhoekiella nanhaiensis OX=1655491 GN=CJ305_19095 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 244,
+                "bits": 98.6,
+                "expectation": 1.8e-25,
+                "identity": 86.8,
+                "positives": 96.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFATREE EGK+STNL+FKECRQSAAMKRVL VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATREEREGKMSTNLVFKECRQSAAMKRVLAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 29,
+          "database": "TR",
+          "id": "A0A974PJL0_9BACL",
+          "ac": "A0A974PJL0",
+          "length": 96,
+          "description": "Protein ren OS=Paenibacillus sonchi OX=373687 GN=JI735_34960 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 244,
+                "bits": 98.6,
+                "expectation": 1.8e-25,
+                "identity": 86.8,
+                "positives": 96.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFATREE EGK+STNL+FKECRQSAAMKRVL VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATREEREGKMSTNLVFKECRQSAAMKRVLAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 30,
+          "database": "TR",
+          "id": "A0A7Y6BRK7_9BACL",
+          "ac": "A0A7Y6BRK7",
+          "length": 96,
+          "description": "Protein ren OS=Paenibacillus xylanilyticus OX=248903 GN=HP552_00200 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 244,
+                "bits": 98.6,
+                "expectation": 1.8e-25,
+                "identity": 86.8,
+                "positives": 96.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFATREE EGK+STNL+FKECRQSAAMKRVL VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATREEREGKMSTNLVFKECRQSAAMKRVLAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 31,
+          "database": "TR",
+          "id": "A0A417YDJ1_9BACI",
+          "ac": "A0A417YDJ1",
+          "length": 96,
+          "description": "Protein ren OS=Neobacillus notoginsengisoli OX=1578198 GN=D1B31_23410 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 244,
+                "bits": 98.6,
+                "expectation": 1.8e-25,
+                "identity": 86.8,
+                "positives": 96.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFATREE EGK+STNL+FKECRQSAAMKRVL VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATREEREGKMSTNLVFKECRQSAAMKRVLAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 32,
+          "database": "TR",
+          "id": "A0A417Y9U8_9BACI",
+          "ac": "A0A417Y9U8",
+          "length": 96,
+          "description": "Protein ren OS=Oceanobacillus profundus OX=372463 GN=D1B32_22615 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 244,
+                "bits": 98.6,
+                "expectation": 1.8e-25,
+                "identity": 86.8,
+                "positives": 96.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFATREE EGK+STNL+FKECRQSAAMKRVL VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATREEREGKMSTNLVFKECRQSAAMKRVLAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 33,
+          "database": "SP",
+          "id": "VREN_LAMBD",
+          "ac": "P03761",
+          "length": 96,
+          "description": "Protein ren OS=Escherichia phage lambda OX=2681611 GN=ren PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 244,
+                "bits": 98.6,
+                "expectation": 1.8e-25,
+                "identity": 86.8,
+                "positives": 96.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFATREE EGK+STNL+FKECRQSAAMKRVL VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATREEREGKMSTNLVFKECRQSAAMKRVLAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 34,
+          "database": "TR",
+          "id": "O48423_BPH19",
+          "ac": "O48423",
+          "length": 96,
+          "description": "Ren protein OS=Enterobacteria phage H19B OX=69932 GN=ren PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 242,
+                "bits": 97.8,
+                "expectation": 3.6e-25,
+                "identity": 86.8,
+                "positives": 96.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFAT+EE EGK+STNLIFKECRQSAAMKRVL VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATKEEREGKMSTNLIFKECRQSAAMKRVLAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 35,
+          "database": "TR",
+          "id": "A0A653FQY1_9CAUD",
+          "ac": "A0A653FQY1",
+          "length": 96,
+          "description": "Ren protein OS=Escherichia phage 2B8 OX=2847056 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 242,
+                "bits": 97.8,
+                "expectation": 3.6e-25,
+                "identity": 86.8,
+                "positives": 96.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFAT+EE EGK+STNLIFKECRQSAAMKRVL VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATKEEREGKMSTNLIFKECRQSAAMKRVLAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 36,
+          "database": "TR",
+          "id": "A0A653FVU2_9CAUD",
+          "ac": "A0A653FVU2",
+          "length": 96,
+          "description": "Ren protein OS=Escherichia phage ev099 OX=2847061 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 242,
+                "bits": 97.8,
+                "expectation": 3.6e-25,
+                "identity": 86.8,
+                "positives": 96.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFAT+EE EGK+STNLIFKECRQSAAMKRVL VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATKEEREGKMSTNLIFKECRQSAAMKRVLAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 37,
+          "database": "TR",
+          "id": "B7UN94_ECO27",
+          "ac": "B7UN94",
+          "length": 96,
+          "description": "Predicted exclusion protein OS=Escherichia coli O127:H6 (strain E2348/69 / EPEC) OX=574521 GN=E2348C_1001 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 242,
+                "bits": 97.8,
+                "expectation": 3.6e-25,
+                "identity": 86.8,
+                "positives": 96.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFAT+EE EGK+STNLIFKECRQSAAMKRVL VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATKEEREGKMSTNLIFKECRQSAAMKRVLAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 38,
+          "database": "TR",
+          "id": "A0ABX1VY72_9FIRM",
+          "ac": "A0ABX1VY72",
+          "length": 72,
+          "description": "Protein ren (Fragment) OS=Lacrimispora defluvii OX=2719233 GN=G9470_26955 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 237,
+                "bits": 95.9,
+                "expectation": 1.1e-24,
+                "identity": 84.9,
+                "positives": 94.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFATREE EGK+STNL+FKECRQSAAMKRVL  Y",
+                "matchSeq": {
+                  "start": 16,
+                  "end": 68,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATREEREGKMSTNLVFKECRQSAAMKRVLAGY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 39,
+          "database": "TR",
+          "id": "A0A653FVR8_9CAUD",
+          "ac": "A0A653FVR8",
+          "length": 96,
+          "description": "Ren protein OS=Escherichia phage ev017 OX=2847060 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 237,
+                "bits": 95.9,
+                "expectation": 2.1e-24,
+                "identity": 83.0,
+                "positives": 94.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFAT+EE EGK+STNLIFKECRQSA MKR+L VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATKEEREGKMSTNLIFKECRQSATMKRILAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 40,
+          "database": "TR",
+          "id": "A0A653FW80_9CAUD",
+          "ac": "A0A653FW80",
+          "length": 96,
+          "description": "Ren protein OS=Escherichia phage ev207 OX=2847062 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 237,
+                "bits": 95.9,
+                "expectation": 2.1e-24,
+                "identity": 83.0,
+                "positives": 94.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFAT+EE EGK+STNLIFKECRQSA MKR+L VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATKEEREGKMSTNLIFKECRQSATMKRILAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 41,
+          "database": "TR",
+          "id": "A0A0H2YXU3_ECOK1",
+          "ac": "A0A0H2YXU3",
+          "length": 96,
+          "description": "Exclusion protein ren of prophage OS=Escherichia coli O1:K1 / APEC OX=405955 GN=APECO1_235 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 237,
+                "bits": 95.9,
+                "expectation": 2.1e-24,
+                "identity": 83.0,
+                "positives": 94.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFAT+EE EGK+STNLIFKECRQSA MKR+L VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATKEEREGKMSTNLIFKECRQSATMKRILAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 42,
+          "database": "TR",
+          "id": "B7MJF0_ECO45",
+          "ac": "B7MJF0",
+          "length": 96,
+          "description": "Ren protein from phage origin OS=Escherichia coli O45:K1 (strain S88 / ExPEC) OX=585035 GN=ECS88_1177 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 237,
+                "bits": 95.9,
+                "expectation": 2.1e-24,
+                "identity": 83.0,
+                "positives": 94.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFAT+EE EGK+STNLIFKECRQSA MKR+L VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATKEEREGKMSTNLIFKECRQSATMKRILAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 43,
+          "database": "TR",
+          "id": "A0A0H2V6N1_ECOL6",
+          "ac": "A0A0H2V6N1",
+          "length": 96,
+          "description": "Putative exclusion protein ren of prophage OS=Escherichia coli O6:H1 (strain CFT073 / ATCC 700928 / UPEC) OX=199310 GN=c1551 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 237,
+                "bits": 95.9,
+                "expectation": 2.1e-24,
+                "identity": 83.0,
+                "positives": 94.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFAT+EE EGK+STNLIFKECRQSA MKR+L VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 92,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATKEEREGKMSTNLIFKECRQSATMKRILAVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 44,
+          "database": "TR",
+          "id": "A0ACG3PUZ6_9GAMM",
+          "ac": "A0ACG3PUZ6",
+          "length": 81,
+          "description": "Protein ren (Fragment) OS=Rheinheimera metallidurans OX=2925781 GN=MN199_14785 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 207,
+                "bits": 84.3,
+                "expectation": 5.1e-20,
+                "identity": 86.4,
+                "positives": 97.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 44,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSA"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFATREE EGK+STNL+FKECRQSA",
+                "matchSeq": {
+                  "start": 38,
+                  "end": 81,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATREEREGKMSTNLVFKECRQSA"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 45,
+          "database": "TR",
+          "id": "A0A807LJ27_9ENTR",
+          "ac": "A0A807LJ27",
+          "length": 97,
+          "description": "Protein ren OS=Kosakonia cowanii JCM 10956 = DSM 18146 OX=1300165 GN=BWI95_17145 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 205,
+                "bits": 83.6,
+                "expectation": 1.6e-19,
+                "identity": 71.4,
+                "positives": 80.4,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 56,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVYKRT"
+                },
+                "pattern": "+AR G+LVVDGKVWRTVYYR  T +E EG+ STN IF+ECR S AMKRVL VY RT",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 95,
+                  "text": "LARKGLLVVDGKVWRTVYYRMVTEDEKEGRRSTNRIFQECRNSEAMKRVLAVYGRT"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 46,
+          "database": "TR",
+          "id": "A0ABT6EEB1_9ENTR",
+          "ac": "A0ABT6EEB1",
+          "length": 97,
+          "description": "Protein ren OS=Klebsiella huaxiensis OX=2153354 GN=OXR69_016815 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 200,
+                "bits": 81.6,
+                "expectation": 9.1e-19,
+                "identity": 68.4,
+                "positives": 77.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 57,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVYKRTS"
+                },
+                "pattern": "+AR G+LVVDGK WRTVYYR  T +E  G+ STN IF+ECR S AMKRVL VY RTS",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 96,
+                  "text": "LAREGVLVVDGKAWRTVYYRLTTEDERAGRRSTNRIFQECRNSEAMKRVLAVYGRTS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 47,
+          "database": "TR",
+          "id": "A0AAP2BQI7_KLEOX",
+          "ac": "A0AAP2BQI7",
+          "length": 97,
+          "description": "Protein ren OS=Klebsiella oxytoca OX=571 GN=J7S78_33840 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 197,
+                "bits": 80.5,
+                "expectation": 2.6e-18,
+                "identity": 66.7,
+                "positives": 77.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 57,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVYKRTS"
+                },
+                "pattern": "+A+ G+LV + +VWRTVYYR AT EE  G+ STN IF ECRQS AMKRVL VY RTS",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 96,
+                  "text": "LAKQGVLVAEARVWRTVYYRLATEEEISGRKSTNQIFNECRQSPAMKRVLAVYGRTS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 48,
+          "database": "TR",
+          "id": "A0AAJ5R0K6_9ENTR",
+          "ac": "A0AAJ5R0K6",
+          "length": 97,
+          "description": "Protein ren OS=Klebsiella electrica OX=1259973 GN=OR613_10545 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 197,
+                "bits": 80.5,
+                "expectation": 2.6e-18,
+                "identity": 66.7,
+                "positives": 77.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 57,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVYKRTS"
+                },
+                "pattern": "+A+ G+LV + +VWRTVYYR AT EE  G+ STN IF ECRQS AMKRVL VY RTS",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 96,
+                  "text": "LAKQGVLVAEARVWRTVYYRLATEEEISGRKSTNQIFNECRQSPAMKRVLAVYGRTS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 49,
+          "database": "TR",
+          "id": "A0A0H3GKQ0_KLEPH",
+          "ac": "A0A0H3GKQ0",
+          "length": 97,
+          "description": "Protein ren OS=Klebsiella pneumoniae subsp. pneumoniae (strain HS11286) OX=1125630 GN=KPHS_12500 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 196,
+                "bits": 80.1,
+                "expectation": 3.7e-18,
+                "identity": 66.7,
+                "positives": 77.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 57,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVYKRTS"
+                },
+                "pattern": "+A+ G+LV + +VWRTVYYR AT EE  G+ STN IF ECRQS AMKRVL VY RTS",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 96,
+                  "text": "LAKQGVLVAEARVWRTVYYRLATEEEIAGRKSTNQIFNECRQSPAMKRVLAVYGRTS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 50,
+          "database": "TR",
+          "id": "A0ABZ2DWG8_KLEOR",
+          "ac": "A0ABZ2DWG8",
+          "length": 97,
+          "description": "Protein ren OS=Klebsiella ornithinolytica OX=54291 GN=LM286_17620 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 191,
+                "bits": 78.2,
+                "expectation": 2.1e-17,
+                "identity": 64.9,
+                "positives": 75.4,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 57,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVYKRTS"
+                },
+                "pattern": "+A+ G+LV + +VWRTVYYR AT EE  G+ STN IF ECRQS AMKRVL VY R S",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 96,
+                  "text": "LAKQGVLVAEARVWRTVYYRLATEEEITGRKSTNQIFNECRQSPAMKRVLAVYGRAS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 51,
+          "database": "TR",
+          "id": "A0A9J6Q600_9ENTR",
+          "ac": "A0A9J6Q600",
+          "length": 97,
+          "description": "Protein ren OS=Silvania hatchlandensis OX=2926469 GN=M8014_17425 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 181,
+                "bits": 74.3,
+                "expectation": 7.1e-16,
+                "identity": 61.4,
+                "positives": 73.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 57,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVYKRTS"
+                },
+                "pattern": "+ + G++VVD K WR V+YR  TR+E  GK STNLIF+ECRQS AMKRVL  Y R S",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 96,
+                  "text": "LEKQGVVVVDSKEWRAVHYRLITRDEQSGKRSTNLIFQECRQSEAMKRVLAFYGRVS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 52,
+          "database": "TR",
+          "id": "A0A0H3FUD5_KLEAK",
+          "ac": "A0A0H3FUD5",
+          "length": 97,
+          "description": "Protein ren OS=Klebsiella aerogenes (strain ATCC 13048 / DSM 30053 / CCUG 1429 / JCM 1235 / KCTC 2190 / NBRC 13534 / NCIMB 10102 / NCTC 10006 / CDC 819-56) OX=1028307 GN=EAE_22420 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 176,
+                "bits": 72.4,
+                "expectation": 4.1e-15,
+                "identity": 61.8,
+                "positives": 72.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 55,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVYKR"
+                },
+                "pattern": "+A+ G+LV   KVWRTV+YR AT EE  G+ STN IF ECRQS  MKR+L VY R",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 94,
+                  "text": "LAKQGVLVAVAKVWRTVHYRLATEEETSGQKSTNQIFNECRQSPVMKRILAVYGR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 53,
+          "database": "TR",
+          "id": "A0A0H3FTP4_KLEAK",
+          "ac": "A0A0H3FTP4",
+          "length": 154,
+          "description": "Ren protein from phage origin OS=Klebsiella aerogenes (strain ATCC 13048 / DSM 30053 / CCUG 1429 / JCM 1235 / KCTC 2190 / NBRC 13534 / NCIMB 10102 / NCTC 10006 / CDC 819-56) OX=1028307 GN=EAE_21175 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 160,
+                "bits": 66.2,
+                "expectation": 4e-12,
+                "identity": 62.5,
+                "positives": 75.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 2,
+                  "end": 49,
+                  "text": "ARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRV"
+                },
+                "pattern": "A+ G+LV   KVWRTV+YR AT EE+ G+ STN IF ECRQS  MKR+",
+                "matchSeq": {
+                  "start": 41,
+                  "end": 88,
+                  "text": "AKQGVLVAVAKVWRTVHYRLATEEEFSGQKSTNQIFNECRQSPVMKRI"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 54,
+          "database": "TR",
+          "id": "C6ZCW7_9CAUD",
+          "ac": "C6ZCW7",
+          "length": 267,
+          "description": "Ren exclusion protein OS=Escherichia phage DE3 OX=482822 GN=ren PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 164,
+                "bits": 67.8,
+                "expectation": 5.6e-12,
+                "identity": 81.6,
+                "positives": 94.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 38,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFK"
+                },
+                "pattern": "MARAG+LV++GKVWRTVYYRFATREE EGK+STNL+ K",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 77,
+                  "text": "MARAGLLVIEGKVWRTVYYRFATREEREGKMSTNLMNK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 55,
+          "database": "TR",
+          "id": "A0ABZ0H729_9ENTR",
+          "ac": "A0ABZ0H729",
+          "length": 99,
+          "description": "Protein ren OS=Citrobacter portucalensis OX=1639133 GN=RY846_09100 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 142,
+                "bits": 59.3,
+                "expectation": 6.2e-10,
+                "identity": 59.3,
+                "positives": 64.4,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 57,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKV--STNLIFKECRQSAAMKRVLRVYKRTS"
+                },
+                "pattern": "+ RA  LV   KVW+TV YR AT EE  G V  STN IF ECR SAAM+RVL  Y R S",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 98,
+                  "text": "LERANRLVRISKVWQTVTYRLATPEEQAGTVRNSTNGIFNECRNSAAMQRVLAFYGRAS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 56,
+          "database": "TR",
+          "id": "A0A6L5EJ27_9ENTR",
+          "ac": "A0A6L5EJ27",
+          "length": 104,
+          "description": "Protein ren OS=Citrobacter telavivensis OX=2653932 GN=GBB84_27560 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 138,
+                "bits": 57.8,
+                "expectation": 2.8e-09,
+                "identity": 57.9,
+                "positives": 68.4,
+                "gaps": 4,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 55,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEG--KVSTNLIFKECRQSAAMKRVLRVYKR"
+                },
+                "pattern": "+ RA  +V   KVWRTV YR AT+EE  G  +  TN IF+ECR SAAMKRVL V+ R",
+                "matchSeq": {
+                  "start": 45,
+                  "end": 101,
+                  "text": "LERARKIVRVSKVWRTVTYRLATQEEQAGTARSCTNGIFQECRNSAAMKRVLMVWGR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 57,
+          "database": "TR",
+          "id": "A0ABY7L0S1_CITFR",
+          "ac": "A0ABY7L0S1",
+          "length": 99,
+          "description": "Protein ren OS=Citrobacter freundii OX=546 GN=O4000_19045 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 135,
+                "bits": 56.6,
+                "expectation": 7.1e-09,
+                "identity": 55.9,
+                "positives": 64.4,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 57,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEG--KVSTNLIFKECRQSAAMKRVLRVYKRTS"
+                },
+                "pattern": "+ RA  +V   KVWRTV YR AT EE  G  +  TN IF+ECR SAAM+RVL  Y R S",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 98,
+                  "text": "LERARKIVRVSKVWRTVTYRLATPEEQAGTARSCTNGIFQECRNSAAMQRVLAFYGRVS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 58,
+          "database": "TR",
+          "id": "A0ABU9VB25_9ENTR",
+          "ac": "A0ABU9VB25",
+          "length": 93,
+          "description": "Protein ren OS=Phytobacter palmae OX=1855371 GN=AAIG39_21690 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 134,
+                "bits": 56.2,
+                "expectation": 8.7e-09,
+                "identity": 54.7,
+                "positives": 69.8,
+                "gaps": 6,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "M RAG LV+D + WRTV YR  T  +   +++ N IF+ECR SAAM+RVL VY",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 89,
+                  "text": "MCRAGELVIDSRNWRTVTYRATTDFD---RMNKNFIFEECRSSAAMQRVLSVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 59,
+          "database": "TR",
+          "id": "A0A0H3CJX4_ENTCC",
+          "ac": "A0A0H3CJX4",
+          "length": 104,
+          "description": "Ren protein from phage origin OS=Enterobacter cloacae subsp. cloacae (strain ATCC 13047 / DSM 30054 / NBRC 13535 / NCTC 10005 / WDCM 00083 / NCDC 279-56) OX=716541 GN=ECL_01307 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 134,
+                "bits": 56.2,
+                "expectation": 1.1e-08,
+                "identity": 53.3,
+                "positives": 65.0,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 58,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEG--KVSTNLIFKECRQSAAMKRVLRVYKRTSM"
+                },
+                "pattern": "+ RA  +V   KVWRTV YR AT EE +G  +  TN IF+ECR S AMKRVL V+ R  +",
+                "matchSeq": {
+                  "start": 45,
+                  "end": 104,
+                  "text": "LERARKIVRVSKVWRTVTYRLATPEEQDGTARSCTNGIFQECRNSPAMKRVLMVWGRVGV"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 60,
+          "database": "TR",
+          "id": "A0A2P5GSV1_9ENTR",
+          "ac": "A0A2P5GSV1",
+          "length": 97,
+          "description": "Protein ren OS=Superficieibacter electus OX=2022662 GN=CHU33_05355 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 132,
+                "bits": 55.5,
+                "expectation": 1.9e-08,
+                "identity": 50.9,
+                "positives": 66.7,
+                "gaps": 4,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 55,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWE--GKVSTNLIFKECRQSAAMKRVLRVYKR"
+                },
+                "pattern": "+A+ G+L+++ KVWR+V YR AT  E    G    N IF +CR+S AMKRVL VY R",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 96,
+                  "text": "LAQEGVLILESKVWRSVTYRLATDAERRNGGCDGINTIFADCRKSDAMKRVLSVYGR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 61,
+          "database": "TR",
+          "id": "A0AAE9CAV0_9CAUD",
+          "ac": "A0AAE9CAV0",
+          "length": 133,
+          "description": "Protein ren OS=Enterobacter phage vB_EclS_CobraSix OX=2894794 GN=COBRASIX_60 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 134,
+                "bits": 56.2,
+                "expectation": 2.1e-08,
+                "identity": 53.3,
+                "positives": 65.0,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 58,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEG--KVSTNLIFKECRQSAAMKRVLRVYKRTSM"
+                },
+                "pattern": "+ RA  +V   KVWRTV YR AT EE +G  +  TN IF+ECR S AMKRVL V+ R  +",
+                "matchSeq": {
+                  "start": 74,
+                  "end": 133,
+                  "text": "LERARKIVRVNKVWRTVTYRLATPEEQDGTARSCTNGIFQECRNSPAMKRVLMVWGRVGV"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 62,
+          "database": "TR",
+          "id": "A0ABU6KQ07_ENTAS",
+          "ac": "A0ABU6KQ07",
+          "length": 99,
+          "description": "Protein ren OS=Enterobacter asburiae OX=61645 GN=QAA55_006300 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 119,
+                "bits": 50.4,
+                "expectation": 1.8e-06,
+                "identity": 55.1,
+                "positives": 65.3,
+                "gaps": 4,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 12,
+                  "end": 58,
+                  "text": "KVWRTVYYRFATREEWE--GKVSTNLIFKECRQSAAMKRVLRVYKRTSM"
+                },
+                "pattern": "KVWRT  YR AT EE +   +  TN IF+ECR S AMKRVL V+ R  +",
+                "matchSeq": {
+                  "start": 51,
+                  "end": 99,
+                  "text": "KVWRTATYRLATPEEQDCTARSCTNGIFQECRNSPAMKRVLMVWGRVGV"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 63,
+          "database": "TR",
+          "id": "A0AB35RJ91_9ENTR",
+          "ac": "A0AB35RJ91",
+          "length": 94,
+          "description": "Protein ren OS=Phytobacter ursingii OX=1972431 GN=R0H02_04980 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 104,
+                "bits": 44.7,
+                "expectation": 0.0003,
+                "identity": 49.1,
+                "positives": 58.2,
+                "gaps": 15,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVST--NLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "M ++G LVV+ + WR   YR A      G VS   N I  +CR SAAMKRVL VY",
+                "matchSeq": {
+                  "start": 42,
+                  "end": 90,
+                  "text": "MCKSGELVVESRTWRKTVYRKA------GAVSEKKNSIIDDCRNSAAMKRVLSVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 64,
+          "database": "TR",
+          "id": "A0ABN8T6Z4_9ENTR",
+          "ac": "A0ABN8T6Z4",
+          "length": 192,
+          "description": "DUF977 domain-containing protein OS=Pseudocitrobacter vendiensis OX=2488306 GN=FBBNIHIM_04285 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 98,
+                "bits": 42.4,
+                "expectation": 0.008,
+                "identity": 40.7,
+                "positives": 59.3,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 58,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGK-VSTNLIFKECRQSAAMKRVLRVYKRTSM"
+                },
+                "pattern": "MA+AG +   G+    +Y+    + + E K  S N+I +ECRQS AMKRVL V+ R  +",
+                "matchSeq": {
+                  "start": 134,
+                  "end": 192,
+                  "text": "MAKAGEIKFTGRTGHRIYHLSGLKRKAEVKRQSVNVICQECRQSEAMKRVLMVWGRVGV"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 65,
+          "database": "TR",
+          "id": "A0ABX6DVY0_KLUIN",
+          "ac": "A0ABX6DVY0",
+          "length": 103,
+          "description": "Protein ren OS=Kluyvera intermedia OX=61648 GN=GHC21_15960 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 95,
+                "bits": 41.2,
+                "expectation": 0.008,
+                "identity": 42.9,
+                "positives": 58.9,
+                "gaps": 7,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVS---TNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "M R+G + +  + WR   Y +A   E + K+S    N IF ECR SAAM+RVL +Y",
+                "matchSeq": {
+                  "start": 45,
+                  "end": 99,
+                  "text": "MRRSGEITLLERRWRVGIYAWADEGE-DRKISRDGVNTIFSECRSSAAMRRVLSIY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 66,
+          "database": "TR",
+          "id": "A0ABW1Q027_9ENTR",
+          "ac": "A0ABW1Q027",
+          "length": 95,
+          "description": "Protein ren OS=Citrobacter bitternis OX=1585982 GN=ACFPZP_11950 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 93,
+                "bits": 40.4,
+                "expectation": 0.01,
+                "identity": 50.0,
+                "positives": 61.9,
+                "gaps": 7,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 42,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQ"
+                },
+                "pattern": "M R+G LV++ + WRTV YR AT  + E K   N I  ECRQ",
+                "matchSeq": {
+                  "start": 41,
+                  "end": 79,
+                  "text": "MCRSGELVIENRTWRTVTYRAATNFDRENK---NTICDECRQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 67,
+          "database": "TR",
+          "id": "A0ABY6J909_9ENTR",
+          "ac": "A0ABY6J909",
+          "length": 100,
+          "description": "Protein ren OS=Siccibacter colletis OX=1505757 GN=KFZ77_10370 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 91,
+                "bits": 39.7,
+                "expectation": 0.03,
+                "identity": 41.7,
+                "positives": 48.3,
+                "gaps": 5,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 57,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREE---WEGKVSTNLIFKECRQSAAMKRVLRVYKRTS"
+                },
+                "pattern": "M R G  VV  + W    YR  T EE   +      N+I  ECR S  MKR+L VY R S",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 99,
+                  "text": "MTREGETVVVHRKWPDNTYRLTTDEERAKFGPLTGINVICAECRNSPVMKRILTVYGRAS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 68,
+          "database": "TR",
+          "id": "A0ABR6RZC2_9ENTR",
+          "ac": "A0ABR6RZC2",
+          "length": 98,
+          "description": "Uncharacterized protein OS=Kluyvera sichuanensis OX=2725494 GN=HII27_22615 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 86,
+                "bits": 37.7,
+                "expectation": 0.16,
+                "identity": 42.4,
+                "positives": 54.2,
+                "gaps": 12,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 55,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKV----STNLIFKECRQSAAMKRVLRVYKR"
+                },
+                "pattern": "M R G + +  + WR   Y +A   E +GK       N IF+EC QS AM+RVL VY R",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 95,
+                  "text": "MRRRGEITLLERRWRVGVYAWA---EDDGKPISRDGVNTIFQECLQSEAMRRVLSVYGR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 69,
+          "database": "TR",
+          "id": "A0AAP4FX93_9ENTR",
+          "ac": "A0AAP4FX93",
+          "length": 99,
+          "description": "Protein ren OS=Lelliottia wanjuensis OX=3050585 GN=QQF32_19390 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 82,
+                "bits": 36.2,
+                "expectation": 0.65,
+                "identity": 40.7,
+                "positives": 50.8,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 57,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWE--GKVSTNLIFKECRQSAAMKRVLRVYKRTS"
+                },
+                "pattern": "M   G +V+  + WRT  Y     +E +   +   N IF EC  S AMKRVL VY R S",
+                "matchSeq": {
+                  "start": 40,
+                  "end": 98,
+                  "text": "MRERGEIVLLERNWRTHVYVAGEDDEDKPINRDGENTIFSECLASDAMKRVLTVYGRLS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 70,
+          "database": "TR",
+          "id": "A0AAW8H4Y6_9ENTR",
+          "ac": "A0AAW8H4Y6",
+          "length": 114,
+          "description": "Winged helix-turn-helix transcriptional regulator OS=Enterobacter soli OX=885040 GN=RBJ67_02770 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 80,
+                "bits": 35.4,
+                "expectation": 1.6,
+                "identity": 55.2,
+                "positives": 72.4,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 30,
+                  "end": 58,
+                  "text": "KVSTNLIFKECRQSAAMKRVLRVYKRTSM"
+                },
+                "pattern": "+  TN+I +ECR SAAMKRVL V+ R  +",
+                "matchSeq": {
+                  "start": 86,
+                  "end": 114,
+                  "text": "RTDTNVICQECRNSAAMKRVLMVWGRVGV"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 71,
+          "database": "TR",
+          "id": "A0ACS9P4R9_9ENTR",
+          "ac": "A0ACS9P4R9",
+          "length": 251,
+          "description": "Uncharacterized protein OS=Huaxiibacter chinensis OX=2899785 GN=ACQ4LJ_26110 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 80,
+                "bits": 35.4,
+                "expectation": 2.8,
+                "identity": 55.2,
+                "positives": 72.4,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 30,
+                  "end": 58,
+                  "text": "KVSTNLIFKECRQSAAMKRVLRVYKRTSM"
+                },
+                "pattern": "+  TN+I +ECR SAAMKRVL V+ R  +",
+                "matchSeq": {
+                  "start": 223,
+                  "end": 251,
+                  "text": "RTETNVICQECRNSAAMKRVLMVWGRVGV"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 72,
+          "database": "TR",
+          "id": "A0AAW8H7P8_9ENTR",
+          "ac": "A0AAW8H7P8",
+          "length": 191,
+          "description": "Winged helix-turn-helix domain-containing protein OS=Enterobacter soli OX=885040 GN=RBJ67_09845 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 79,
+                "bits": 35.0,
+                "expectation": 3.7,
+                "identity": 40.0,
+                "positives": 55.0,
+                "gaps": 5,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 58,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGK--VSTNLIFKECRQSAAMKRVLRVYKRTSM"
+                },
+                "pattern": "M  AG L  +G+    VY   A  ++  G+   S N+I +ECR S AMKRVL V+ R  +",
+                "matchSeq": {
+                  "start": 133,
+                  "end": 191,
+                  "text": "MVNAGELKFEGQKGHRVY-SLANPKKKVGRRAESVNVICEECRNSPAMKRVLMVWGRVGV"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 73,
+          "database": "TR",
+          "id": "K7ZZS2_9ENTR",
+          "ac": "K7ZZS2",
+          "length": 102,
+          "description": "Uncharacterized protein OS=Cronobacter condimenti 1330 OX=1073999 GN=AFK62_13950 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 77,
+                "bits": 34.3,
+                "expectation": 3.8,
+                "identity": 47.5,
+                "positives": 55.0,
+                "gaps": 8,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 14,
+                  "end": 53,
+                  "text": "WRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "WR + Y        E   S N+IF ECR S AM+RVL VY",
+                "matchSeq": {
+                  "start": 52,
+                  "end": 88,
+                  "text": "WRRLIYSLPGDNTGE---SVNVIFDECRLSGAMRRVLCVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 74,
+          "database": "TR",
+          "id": "A0ACS9P4S6_9ENTR",
+          "ac": "A0ACS9P4S6",
+          "length": 114,
+          "description": "Winged helix-turn-helix transcriptional regulator OS=Huaxiibacter chinensis OX=2899785 GN=ACQ4LJ_26050 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 77,
+                "bits": 34.3,
+                "expectation": 4.4,
+                "identity": 51.7,
+                "positives": 75.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 30,
+                  "end": 58,
+                  "text": "KVSTNLIFKECRQSAAMKRVLRVYKRTSM"
+                },
+                "pattern": "+ ++N+I +ECR SAAMKRVL V+ R  +",
+                "matchSeq": {
+                  "start": 86,
+                  "end": 114,
+                  "text": "RTASNVICQECRNSAAMKRVLMVWGRVGV"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 75,
+          "database": "TR",
+          "id": "A0ABX9EYG7_9ENTR",
+          "ac": "A0ABX9EYG7",
+          "length": 114,
+          "description": "Winged helix-turn-helix transcriptional regulator OS=Enterobacter kobei OX=208224 GN=DP181_22460 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 76,
+                "bits": 33.9,
+                "expectation": 6.1,
+                "identity": 51.7,
+                "positives": 69.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 30,
+                  "end": 58,
+                  "text": "KVSTNLIFKECRQSAAMKRVLRVYKRTSM"
+                },
+                "pattern": "+  TN+I +ECR SA MKRVL V+ R  +",
+                "matchSeq": {
+                  "start": 86,
+                  "end": 114,
+                  "text": "RTDTNVICQECRNSATMKRVLMVWGRVGV"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 76,
+          "database": "TR",
+          "id": "A0ABY0IZC7_9ENTR",
+          "ac": "A0ABY0IZC7",
+          "length": 114,
+          "description": "Ren protein from phage origin OS=Enterobacter roggenkampii OX=1812935 GN=SAMEA2273443_01486 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 76,
+                "bits": 33.9,
+                "expectation": 6.1,
+                "identity": 62.5,
+                "positives": 79.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 30,
+                  "end": 53,
+                  "text": "KVSTNLIFKECRQSAAMKRVLRVY"
+                },
+                "pattern": "+  TN+I +ECR SAAMKRVL V+",
+                "matchSeq": {
+                  "start": 86,
+                  "end": 109,
+                  "text": "RTETNVICQECRNSAAMKRVLMVW"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 77,
+          "database": "TR",
+          "id": "A0ABX1KCW6_9MICO",
+          "ac": "A0ABX1KCW6",
+          "length": 442,
+          "description": "Alpha/beta hydrolase OS=Microbacterium salsuginis OX=2722803 GN=HF576_13590 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 77,
+                "bits": 34.3,
+                "expectation": 7.6,
+                "identity": 34.0,
+                "positives": 52.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 50,
+                  "text": "MARAGILVVDGKVWRTVYYRFATREEWEGKVSTNLIFKECRQSAAMKRVL"
+                },
+                "pattern": "MA  G  V++G++  +  YRF    +W G V  NL F   R S A + ++",
+                "matchSeq": {
+                  "start": 28,
+                  "end": 77,
+                  "text": "MAAEGEQVIEGRLADSTAYRFIVPSDWNGTVFVNLDFAGGRPSGAQQELV"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "http://www.ebi.ac.uk/Tools/common/schema/ApplicationResult.xsd",
+  "Header": {
+    "program": {
+      "name": "blastp",
+      "version": "BLASTP 2.16.0+"
+    },
+    "commandLine": {
+      "command": "singularity exec $APPBIN/singularity/ncbiblast:2.16.0 /ncbiblast/bin/blastp -db \"uniprotkb\" -query ncbiblast-R20261113-203711-0792-30485312-p1m.sequence  -num_threads 32 -outfmt 11 -out ncbiblast-R20261113-203711-0792-30485312-p1m.archive -seg no -comp_based_stats F"
+    },
+    "parameters": {
+      "sequences": {
+        "total": 1,
+        "sequence": [
+          {
+            "number": 1,
+            "name": "sp|Q2V3R5|DF315_ARATH",
+            "type": "PROTEIN",
+            "length": 88
+          }
+        ]
+      },
+      "databases": {
+        "total": 1,
+        "sequences": 154263579,
+        "letters": 60059520377,
+        "database": [
+          {
+            "number": 1,
+            "name": "uniprotkb",
+            "type": "PROTEIN",
+            "created": "2026-11-02T10:56:00+00:00"
+          }
+        ]
+      },
+      "expectationUpper": 10.0,
+      "filter": "F",
+      "gapExtension": 1.0,
+      "gapOpen": 11.0,
+      "matrix": "BLOSUM62"
+    },
+    "timeInfo": {
+      "start": "2026-11-13T20:37:11+00:00",
+      "end": "2026-11-13T20:38:54+00:00",
+      "search": "P0Y0M0DT0H0M103.000S"
+    }
+  },
+  "SequenceSimilaritySearchResult": {
+    "hits": {
+      "total": 6,
+      "hit": [
+        {
+          "number": 1,
+          "database": "SP",
+          "id": "DF315_ARATH",
+          "ac": "Q2V3R5",
+          "length": 88,
+          "description": "Putative defensin-like protein 315 OS=Arabidopsis thaliana OX=3702 GN=At3g33187 PE=5 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 459,
+                "bits": 181.4,
+                "expectation": 7e-58,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 88,
+                  "text": "MYLSSRTGSRLLFLVKASFNTFEKVATISSTLIYFVSHKLVSSRSCSHNFRNICGYIRHNCRKCIRFCFCTFSIKISLPLVIARRIEY"
+                },
+                "pattern": "MYLSSRTGSRLLFLVKASFNTFEKVATISSTLIYFVSHKLVSSRSCSHNFRNICGYIRHNCRKCIRFCFCTFSIKISLPLVIARRIEY",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 88,
+                  "text": "MYLSSRTGSRLLFLVKASFNTFEKVATISSTLIYFVSHKLVSSRSCSHNFRNICGYIRHNCRKCIRFCFCTFSIKISLPLVIARRIEY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 2,
+          "database": "TR",
+          "id": "D7ML23_ARALL",
+          "ac": "D7ML23",
+          "length": 72,
+          "description": "Uncharacterized protein OS=Arabidopsis lyrata subsp. lyrata OX=81972 GN=ARALYDRAFT_684214 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 314,
+                "bits": 125.6,
+                "expectation": 5.8e-36,
+                "identity": 84.7,
+                "positives": 87.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 72,
+                  "text": "MYLSSRTGSRLLFLVKASFNTFEKVATISSTLIYFVSHKLVSSRSCSHNFRNICGYIRHNCRKCIRFCFCTF"
+                },
+                "pattern": "MY+ S TGSRLLFLVKASFNTFEKVATISSTLIYFVSHKLV SRS  HN RNICGYIR+NCRKCI FCF  F",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 72,
+                  "text": "MYVPSGTGSRLLFLVKASFNTFEKVATISSTLIYFVSHKLVCSRSSLHNLRNICGYIRYNCRKCIGFCFLEF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 3,
+          "database": "TR",
+          "id": "A0ABD1BZU0_CARAN",
+          "ac": "A0ABD1BZU0",
+          "length": 77,
+          "description": "Defensin-like protein 2 OS=Cardamine amara subsp. amara OX=228776 GN=V5N11_004441 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 80,
+                "bits": 35.4,
+                "expectation": 2.1,
+                "identity": 32.4,
+                "positives": 44.6,
+                "gaps": 4,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 71,
+                  "text": "MYLSSRTGSRLLFLVKASFNTFEKVATISSTLIYFVSHKLVSSRSCSHNFRNIC---GYIRHNCRKCIRFCFCT"
+                },
+                "pattern": "M LS R  S +LFL      T     T+ +      SH+   +   + N  N+C   G++  NCR   R CFCT",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 74,
+                  "text": "MKLSMRLISAVLFLFMIFIATGMGPVTVEARTCESQSHRFKGTCVSASNCGNVCHNEGFMGGNCRGFRRRCFCT"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 4,
+          "database": "TR",
+          "id": "A0ABQ8S1X9_PERAM",
+          "ac": "A0ABQ8S1X9",
+          "length": 150,
+          "description": "Uncharacterized protein OS=Periplaneta americana OX=6978 GN=ANN_25629 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 81,
+                "bits": 35.8,
+                "expectation": 3.9,
+                "identity": 32.7,
+                "positives": 48.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 17,
+                  "end": 68,
+                  "text": "ASFNTFEKVATISSTLIYFVSHKLVSSRSCSHNFRNICGYIRHNCRKCIRFC"
+                },
+                "pattern": "A+  T   VA I   L    +   V+ + C    +++C Y RH C  C+RFC",
+                "matchSeq": {
+                  "start": 85,
+                  "end": 136,
+                  "text": "AALFTSNYVARIRYRLAALFTSNYVARKRCIKAEKDLCKYYRHVCLPCVRFC"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 5,
+          "database": "TR",
+          "id": "W7XBZ3_TETTS",
+          "ac": "W7XBZ3",
+          "length": 920,
+          "description": "Transmembrane protein, putative OS=Tetrahymena thermophila (strain SB210) OX=312017 GN=TTHERM_000030595 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 81,
+                "bits": 35.8,
+                "expectation": 6.0,
+                "identity": 30.8,
+                "positives": 50.0,
+                "gaps": 5,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 2,
+                  "end": 79,
+                  "text": "YLSSRTGSRLLFLVKASFNTFEKVATISSTLIYFVSHKLVSSRSCSHNFRNICGYIRHNCRKCIRFCFCTFSIKISLP"
+                },
+                "pattern": "Y+++  G  LL+L +A  N  EK+A    +   F++  +V+S  CS+ F     Y  H    C+ FCF  +   + LP",
+                "matchSeq": {
+                  "start": 642,
+                  "end": 715,
+                  "text": "YVNAFNGIVLLYLNRAETNFEEKIAIFMLSFSPFINF-IVTSEQCSNFF---FVYSSHIALYCLLFCFAAYLKILYLP"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 6,
+          "database": "TR",
+          "id": "A0ACE2FH50_ARAHA",
+          "ac": "A0ACE2FH50",
+          "length": 77,
+          "description": "Knottins-like domain-containing protein OS=Arabidopsis halleri OX=81970 GN=ARAHAL_5.4723.1 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 76,
+                "bits": 33.9,
+                "expectation": 8.4,
+                "identity": 31.1,
+                "positives": 43.2,
+                "gaps": 4,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 71,
+                  "text": "MYLSSRTGSRLLFLVKASFNTFEKVATISSTLIYFVSHKLVSSRSCSHNFRNIC---GYIRHNCRKCIRFCFCT"
+                },
+                "pattern": "M LS R  S +L +      T     T+ +      SH+   +   + N  N+C   G+I  NCR   R CFCT",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 74,
+                  "text": "MKLSMRLISAVLIMFMVFVATGMGPVTVEARTCESQSHRFKGTCVSASNCANVCHNEGFIGGNCRGFRRRCFCT"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,2295 @@
+{
+  "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "http://www.ebi.ac.uk/Tools/common/schema/ApplicationResult.xsd",
+  "Header": {
+    "program": {
+      "name": "blastp",
+      "version": "BLASTP 2.16.0+"
+    },
+    "commandLine": {
+      "command": "singularity exec $APPBIN/singularity/ncbiblast:2.16.0 /ncbiblast/bin/blastp -db \"uniprotkb\" -query ncbiblast-R20261113-201626-0029-88302134-p1m.sequence  -num_threads 32 -outfmt 11 -out ncbiblast-R20261113-201626-0029-88302134-p1m.archive -seg no -comp_based_stats F"
+    },
+    "parameters": {
+      "sequences": {
+        "total": 1,
+        "sequence": [
+          {
+            "number": 1,
+            "name": "sp|P46856|YRHA_ECOLI",
+            "type": "PROTEIN",
+            "length": 138
+          }
+        ]
+      },
+      "databases": {
+        "total": 1,
+        "sequences": 154263579,
+        "letters": 60059520377,
+        "database": [
+          {
+            "number": 1,
+            "name": "uniprotkb",
+            "type": "PROTEIN",
+            "created": "2026-11-02T10:56:00+00:00"
+          }
+        ]
+      },
+      "expectationUpper": 10.0,
+      "filter": "F",
+      "gapExtension": 1.0,
+      "gapOpen": 11.0,
+      "matrix": "BLOSUM62"
+    },
+    "timeInfo": {
+      "start": "2026-11-13T20:16:26+00:00",
+      "end": "2026-11-13T20:19:35+00:00",
+      "search": "P0Y0M0DT0H0M189.000S"
+    }
+  },
+  "SequenceSimilaritySearchResult": {
+    "hits": {
+      "total": 64,
+      "hit": [
+        {
+          "number": 1,
+          "database": "SP",
+          "id": "YRHA_ECOLI",
+          "ac": "P46856",
+          "length": 138,
+          "description": "Putative uncharacterized protein YrhA OS=Escherichia coli (strain K12) OX=83333 GN=yrhA PE=5 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 709,
+                "bits": 277.7,
+                "expectation": 2e-94,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 138,
+                  "text": "MMTKTQINKLIKMMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGDAANLLI"
+                },
+                "pattern": "MMTKTQINKLIKMMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGDAANLLI",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 138,
+                  "text": "MMTKTQINKLIKMMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGDAANLLI"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 2,
+          "database": "TR",
+          "id": "A7ZSX6_ECO24",
+          "ac": "A7ZSX6",
+          "length": 164,
+          "description": "Knr4/Smi1-like domain-containing protein OS=Escherichia coli O139:H28 (strain E24377A / ETEC) OX=331111 GN=EcE24377A_3922 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 662,
+                "bits": 259.6,
+                "expectation": 7.2e-87,
+                "identity": 97.7,
+                "positives": 98.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 132,
+                  "text": "MMTKTQINKLIKMMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGD"
+                },
+                "pattern": "MMTKTQINKLIKMMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGD SISIFTYDIK +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 132,
+                  "text": "MMTKTQINKLIKMMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDDSISIFTYDIKSN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 3,
+          "database": "TR",
+          "id": "B7L4X4_ECO55",
+          "ac": "B7L4X4",
+          "length": 164,
+          "description": "Uncharacterized protein OS=Escherichia coli (strain 55989 / EAEC) OX=585055 GN=yrhA PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 657,
+                "bits": 257.7,
+                "expectation": 4.1e-86,
+                "identity": 97.0,
+                "positives": 98.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 132,
+                  "text": "MMTKTQINKLIKMMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGD"
+                },
+                "pattern": "MMTKTQINKLIKMMN+LDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGD SISIFTYDIK +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 132,
+                  "text": "MMTKTQINKLIKMMNNLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDDSISIFTYDIKSN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 4,
+          "database": "TR",
+          "id": "A0A0H3EMW2_ECO8N",
+          "ac": "A0A0H3EMW2",
+          "length": 164,
+          "description": "Uncharacterized protein OS=Escherichia coli O83:H1 (strain NRG 857C / AIEC) OX=685038 GN=NRG857_17080 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 641,
+                "bits": 251.5,
+                "expectation": 1.1e-83,
+                "identity": 94.7,
+                "positives": 97.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 132,
+                  "text": "MMTKTQINKLIKMMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGD"
+                },
+                "pattern": "MMTKTQINKL KMMNDLDYPFEAPLKESFIESIIQI+FNSNSTNCLEKLCNEVSILF NQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYR+NDDFINPDLQERLVIGD SISIFTYDIK +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 132,
+                  "text": "MMTKTQINKLKKMMNDLDYPFEAPLKESFIESIIQIKFNSNSTNCLEKLCNEVSILFNNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRDNDDFINPDLQERLVIGDDSISIFTYDIKSN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 5,
+          "database": "TR",
+          "id": "A0A0H2Z3S0_ECOK1",
+          "ac": "A0A0H2Z3S0",
+          "length": 164,
+          "description": "Uncharacterized protein OS=Escherichia coli O1:K1 / APEC OX=405955 GN=yrhA PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 636,
+                "bits": 249.6,
+                "expectation": 6.6e-83,
+                "identity": 93.9,
+                "positives": 97.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 132,
+                  "text": "MMTKTQINKLIKMMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGD"
+                },
+                "pattern": "MMTKTQINKL KMMNDLDYPFEAPLKESFIESIIQI+FNSNSTNCLEKLCNEVSILF NQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYR+NDDFINPDLQERLVIG+ SISIFTYDIK +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 132,
+                  "text": "MMTKTQINKLKKMMNDLDYPFEAPLKESFIESIIQIKFNSNSTNCLEKLCNEVSILFNNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRDNDDFINPDLQERLVIGNDSISIFTYDIKSN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 6,
+          "database": "TR",
+          "id": "A0A0H2VBM8_ECOL6",
+          "ac": "A0A0H2VBM8",
+          "length": 164,
+          "description": "Knr4/Smi1-like domain-containing protein OS=Escherichia coli O6:H1 (strain CFT073 / ATCC 700928 / UPEC) OX=199310 GN=yrhA PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 636,
+                "bits": 249.6,
+                "expectation": 6.6e-83,
+                "identity": 93.9,
+                "positives": 97.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 132,
+                  "text": "MMTKTQINKLIKMMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGD"
+                },
+                "pattern": "MMTKTQI+KL KMMNDLDYPFEAPLKESFIESIIQI+FNSNSTNCLEKLCNEVSILF NQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYR+NDDFINPDLQERLVIGD SISIFTYDIK +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 132,
+                  "text": "MMTKTQISKLKKMMNDLDYPFEAPLKESFIESIIQIKFNSNSTNCLEKLCNEVSILFNNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRDNDDFINPDLQERLVIGDDSISIFTYDIKSN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 7,
+          "database": "TR",
+          "id": "B7MDS9_ECO45",
+          "ac": "B7MDS9",
+          "length": 163,
+          "description": "Uncharacterized protein OS=Escherichia coli O45:K1 (strain S88 / ExPEC) OX=585035 GN=yrhA PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 631,
+                "bits": 247.7,
+                "expectation": 3.7e-82,
+                "identity": 93.9,
+                "positives": 96.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 2,
+                  "end": 132,
+                  "text": "MTKTQINKLIKMMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGD"
+                },
+                "pattern": "MTKTQINKL KMMNDLDYPFEAPLKESFIESIIQI+FNSNSTNCLEKLCNEVSILF NQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYR+NDDFINPDLQERLVIG+ SISIFTYDIK +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 131,
+                  "text": "MTKTQINKLKKMMNDLDYPFEAPLKESFIESIIQIKFNSNSTNCLEKLCNEVSILFNNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRDNDDFINPDLQERLVIGNDSISIFTYDIKSN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 8,
+          "database": "TR",
+          "id": "A0ABT1BAL0_9ENTR",
+          "ac": "A0ABT1BAL0",
+          "length": 164,
+          "description": "YrhA family protein OS=Citrobacter meridianamericanus OX=2894201 GN=LOD26_15055 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 430,
+                "bits": 170.2,
+                "expectation": 1.5e-51,
+                "identity": 67.2,
+                "positives": 79.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 9,
+                  "end": 130,
+                  "text": "KLIKMMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIK"
+                },
+                "pattern": "+L KMM+D DYP E  +K SF+ESI +    + ++  LE+LC+EV ILF NQPDYLTFL  MDGFE NGLR+FS+SIPEP VKNLF +NEFYRNNDD+INPDL ERLVIGD SIS+F YD K",
+                "matchSeq": {
+                  "start": 9,
+                  "end": 130,
+                  "text": "ELKKMMDDFDYPIEDAIKNSFVESITKRNSETETSPILEQLCDEVCILFSNQPDYLTFLETMDGFEYNGLRIFSVSIPEPLVKNLFIMNEFYRNNDDYINPDLAERLVIGDDSISLFIYDTK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 9,
+          "database": "TR",
+          "id": "A0A9X4G7K8_9ENTR",
+          "ac": "A0A9X4G7K8",
+          "length": 164,
+          "description": "YrhA family protein OS=Citrobacter portucalensis OX=1639133 GN=RY846_01540 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 414,
+                "bits": 164.1,
+                "expectation": 4.1e-49,
+                "identity": 68.6,
+                "positives": 78.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 13,
+                  "end": 130,
+                  "text": "MMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIK"
+                },
+                "pattern": "MM+   YP E  +K SFIESI +    + ++  LE+LC+EV IL  NQPDYLTFL  MDGFE NGLR+FSLSIPEP VKNLF VNEFYRNNDD+INPDL ERLVIGD SIS+FTYD K",
+                "matchSeq": {
+                  "start": 13,
+                  "end": 130,
+                  "text": "MMDSFAYPIEDAIKSSFIESITKRNSKTETSPILEQLCDEVCILCSNQPDYLTFLETMDGFEYNGLRIFSLSIPEPLVKNLFLVNEFYRNNDDYINPDLAERLVIGDDSISLFTYDTK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 10,
+          "database": "TR",
+          "id": "A0ABX5SYX6_9ENTR",
+          "ac": "A0ABX5SYX6",
+          "length": 166,
+          "description": "SMI1/KNR4 family protein OS=Citrobacter tructae OX=2562449 GN=E4Z61_03095 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 383,
+                "bits": 152.1,
+                "expectation": 2.2e-44,
+                "identity": 60.5,
+                "positives": 76.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 7,
+                  "end": 130,
+                  "text": "INKLIKMMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIK"
+                },
+                "pattern": "+N L   M + +YP E P+ + +IESI + + NS+ +  LEKL +EV +LF NQPDY+ FL  MDGFE +GL LFSLSIPEP V+NLF +N+FYR+NDD+INPDL ERLVIG+ SISIFTYD K",
+                "matchSeq": {
+                  "start": 9,
+                  "end": 132,
+                  "text": "LNNLKSKMTNWNYPIEEPIIDQYIESITKRKSNSSLSPILEKLGDEVCLLFVNQPDYVAFLETMDGFEFDGLILFSLSIPEPLVRNLFVMNDFYRDNDDYINPDLSERLVIGNDSISIFTYDSK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 11,
+          "database": "TR",
+          "id": "A0AB35X4Y1_9ENTR",
+          "ac": "A0AB35X4Y1",
+          "length": 166,
+          "description": "YrhA family protein OS=Kluyvera ascorbata OX=51288 GN=V4836_02885 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 382,
+                "bits": 151.8,
+                "expectation": 3.1e-44,
+                "identity": 60.5,
+                "positives": 75.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 7,
+                  "end": 130,
+                  "text": "INKLIKMMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIK"
+                },
+                "pattern": "+N L   M D +YP E P+ + +IESI + +  S+ +  LEKL +EV ILF N PDY+TFL  MDGFE +GL LFSLSIPEP V+NLF +N+FYR NDD+INPDL ER+VIG+ SISIFTYD K",
+                "matchSeq": {
+                  "start": 9,
+                  "end": 132,
+                  "text": "LNSLKSKMTDWNYPIEEPITDQYIESITKRKSTSSLSPILEKLGDEVFILFVNHPDYVTFLETMDGFEFDGLILFSLSIPEPLVRNLFVMNDFYRGNDDYINPDLSERIVIGNDSISIFTYDSK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 12,
+          "database": "TR",
+          "id": "A0AAW3HFJ4_9ENTR",
+          "ac": "A0AAW3HFJ4",
+          "length": 166,
+          "description": "SMI1/KNR4 family protein OS=Enterobacter chengduensis OX=2494701 GN=SG71_16275 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 371,
+                "bits": 147.5,
+                "expectation": 1.5e-42,
+                "identity": 59.0,
+                "positives": 75.4,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 7,
+                  "end": 128,
+                  "text": "INKLIKMMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYD"
+                },
+                "pattern": "+N L   M + +YP E P+   +IES+ + +  +  +  LEKL +EV +LF NQPDY+TFL  MDGFE +GL LFSLSIPEP V+NLF +N+FYRNNDD+INPDL ER+VIG+ SISIFTYD",
+                "matchSeq": {
+                  "start": 9,
+                  "end": 130,
+                  "text": "LNDLKSKMTNWNYPIEEPITGQYIESMTKRKSTAGLSPMLEKLGDEVYLLFVNQPDYVTFLETMDGFEFDGLILFSLSIPEPLVRNLFVMNDFYRNNDDYINPDLSERIVIGNDSISIFTYD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 13,
+          "database": "TR",
+          "id": "A0ABU5D7E0_9ENTR",
+          "ac": "A0ABU5D7E0",
+          "length": 166,
+          "description": "YrhA family protein OS=Enterobacter chinensis OX=3030997 GN=PYW49_17020 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 333,
+                "bits": 132.9,
+                "expectation": 8.5e-37,
+                "identity": 54.1,
+                "positives": 73.0,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 9,
+                  "end": 130,
+                  "text": "KLIKMMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIK"
+                },
+                "pattern": "+L KMM DL+YP E P+  SF++S+ +      ++  L+++ NE  +L  NQPDY TF+  MDGFE NGL +FSLSIPEP VKNLF +NEFYRNN D+++ +LQ RLVIG+  +S+FTYD K",
+                "matchSeq": {
+                  "start": 13,
+                  "end": 132,
+                  "text": "ELRKMMTDLEYPIEKPINASFLDSLTKGR-RKTASPILDQIGNETCLLLVNQPDYTTFIETMDGFEYNGLIMFSLSIPEPIVKNLFIMNEFYRNN-DYLDSELQGRLVIGEDGMSLFTYDTK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 14,
+          "database": "TR",
+          "id": "A0ACT0PCX9_9ENTR",
+          "ac": "A0ACT0PCX9",
+          "length": 164,
+          "description": "YrhA family protein OS=Yokenella regensburgei OX=158877 GN=KXR87_06810 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 327,
+                "bits": 130.6,
+                "expectation": 6.5e-36,
+                "identity": 51.6,
+                "positives": 71.0,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 5,
+                  "end": 128,
+                  "text": "TQINKLIKMMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYD"
+                },
+                "pattern": "+ + +L  MM DL+YP E P+  SF++ + +      +++ L ++ NE  +L  NQPDY T +  MDGFE NGL +FSLSIP P VKNLF +NEFYRNN D+++P+LQERLVIG+  IS+FTYD",
+                "matchSeq": {
+                  "start": 7,
+                  "end": 128,
+                  "text": "SMLKQLRTMMTDLEYPIEQPINASFLDDLKK-GCEKTASSILNQIGNETRLLLVNQPDYKTLIETMDGFEYNGLTMFSLSIPGPIVKNLFIMNEFYRNN-DYLDPELQERLVIGEDGISLFTYD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 15,
+          "database": "TR",
+          "id": "A0A0J8VJ39_9ENTR",
+          "ac": "A0A0J8VJ39",
+          "length": 166,
+          "description": "SMI1/KNR4 family protein OS=Franconibacter pulveris OX=435910 GN=ACH50_16275 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 317,
+                "bits": 126.7,
+                "expectation": 2.2e-34,
+                "identity": 48.1,
+                "positives": 65.4,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 4,
+                  "end": 132,
+                  "text": "KTQINKLIKMMNDL----DYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGD"
+                },
+                "pattern": "K  +NK+I  +  L     Y  E P+K+ F +SI+    +S  +  L ++  E   L   QPDY  FL+ MDGFE NGLRLFS+S PEP++KN+F +NE+YRNND + +P LQERLVIG+  +S+FTYD K D",
+                "matchSeq": {
+                  "start": 2,
+                  "end": 134,
+                  "text": "KLDLNKMIIQLKTLMINSAYQIEPPVKKEFFDSILNKSVHSTPSLILNQIAREFYFLLIKQPDYGDFLKHMDGFEYNGLRLFSISNPEPAIKNIFLINEYYRNNDIYRDPVLQERLVIGEDGMSLFTYDAKKD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 16,
+          "database": "TR",
+          "id": "A0AAW3HGC4_9ENTR",
+          "ac": "A0AAW3HGC4",
+          "length": 165,
+          "description": "SMI1/KNR4 family protein OS=Enterobacter chengduensis OX=2494701 GN=SG71_15210 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 248,
+                "bits": 100.1,
+                "expectation": 5.6e-24,
+                "identity": 42.7,
+                "positives": 61.1,
+                "gaps": 7,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 7,
+                  "end": 130,
+                  "text": "INKLIKMMNDLDYPFEAPLKESFIESIIQIEFNSNSTNC---LEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIP----EPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIK"
+                },
+                "pattern": "+N+L K+M D  Y    P+  +F+ES+ +   NS+ST+    LE +  ++    K QPDY  FL  MDGFE +G+ L+S ++        V N+F  N+ +RNND F+N DL ER+VIG  SIS FTYD+K",
+                "matchSeq": {
+                  "start": 3,
+                  "end": 131,
+                  "text": "VNELSKLMEDNGYRIFPPVSINFLESMTKA--NSSSTDLPPVLEDINTDILFFLKTQPDYYYFLTKMDGFEFDGVILYSFALQLEEHNVPVNNIFLYNDNFRNNDIFVNTDLSERVVIGQDSISFFTYDLK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 17,
+          "database": "TR",
+          "id": "A0ABV1PIW8_9ENTR",
+          "ac": "A0ABV1PIW8",
+          "length": 182,
+          "description": "YrhA family protein OS=Franconibacter daqui OX=2047724 GN=ABQG75_03155 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 225,
+                "bits": 91.3,
+                "expectation": 2.4e-20,
+                "identity": 36.7,
+                "positives": 58.6,
+                "gaps": 4,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 7,
+                  "end": 129,
+                  "text": "INKLIKMMNDLDYPFEAPLKESFIESIIQIEFNS-NSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSI----PEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDI"
+                },
+                "pattern": "+N+LI++MN   Y    P+    +E +++       + N    +  +V+   +N+PDY+ FL+ MDGFE +G+ ++  S+     E  V N+F  N+ +RNND +IN DL ER+VIG  S S FTYD+",
+                "matchSeq": {
+                  "start": 20,
+                  "end": 147,
+                  "text": "LNELIELMNINGYVINTPINSGLLEMLMKGSPQGLPADNAFAAIIEDVASFLRNEPDYILFLKVMDGFEFDGVIIYDFSVLPGEGELPVNNIFLNNDNFRNNDIYINSDLAERVVIGQDSTSFFTYDL"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 18,
+          "database": "TR",
+          "id": "A0AA96LZJ2_9ENTR",
+          "ac": "A0AA96LZJ2",
+          "length": 168,
+          "description": "YrhA family protein OS=Enterobacter chuandaensis OX=2497875 GN=ACE3KR_00980 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 174,
+                "bits": 71.6,
+                "expectation": 6.8e-13,
+                "identity": 30.3,
+                "positives": 53.8,
+                "gaps": 5,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 8,
+                  "end": 132,
+                  "text": "NKLIKMMNDL----DYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPS---VKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGD"
+                },
+                "pattern": "NK+I ++N +    +YP   P+    +  +++    +        +  ++  L  N+PDY   L+ MDG E NGL L+SL+  E       NL+  N   R+ND +++P+L +++VIG+  +S+F Y +K D",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 136,
+                  "text": "NKMIGILNTMMISDNYPVAGPVAPDTLTDLMRTPAPAEWDEVKRGVYADIQRLVINRPDYANMLKIMDGVEYNGLTLYSLTQAENGELVCSNLYIQNIETRDNDIYVDPNLTDKVVIGEDGMSLFVYSLKDD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 19,
+          "database": "TR",
+          "id": "A0ABY6JI54_9ENTR",
+          "ac": "A0ABY6JI54",
+          "length": 168,
+          "description": "YrhA family protein OS=Siccibacter colletis OX=1505757 GN=KFZ77_01025 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 174,
+                "bits": 71.6,
+                "expectation": 6.8e-13,
+                "identity": 29.5,
+                "positives": 56.1,
+                "gaps": 5,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 8,
+                  "end": 132,
+                  "text": "NKLIKMMNDL----DYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLS---IPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGD"
+                },
+                "pattern": "N++I ++N L    +YP  +P+    +  ++     +        + +++  L  ++PDY   L+ MDG E NGL L+ ++   I EP+  N++  N   R+ND +++P+L ++LVIG+  +S+F Y +K D",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 136,
+                  "text": "NQIIGILNTLMVSDNYPVASPVTPDTMADLMYKPAPAEWDETKRGVYSDIQRLVISRPDYADMLKIMDGLEYNGLTLYGMTQTEIGEPAWSNIYIRNIDTRDNDIYVDPNLTDKLVIGEDGMSVFVYSLKED"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 20,
+          "database": "TR",
+          "id": "A0A1X1EN68_PANCY",
+          "ac": "A0A1X1EN68",
+          "length": 168,
+          "description": "SMI1/KNR4 family protein OS=Pantoea cypripedii OX=55209 GN=HA50_27110 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 158,
+                "bits": 65.5,
+                "expectation": 1.6e-10,
+                "identity": 27.7,
+                "positives": 54.0,
+                "gaps": 8,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 132,
+                  "text": "TKTQINKLIKMMNDLDYPFEAPLKESFIESIIQI----EFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSL---SIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGD"
+                },
+                "pattern": "TK  I     +M   +YP  +P+ ++ ++ +++     E+ +  T+  E    ++  L  N+ DY    + MDG E NGL L++L      EP   N++  N   R+N+ +++P+L ++++IG+  +S+F Y +K D",
+                "matchSeq": {
+                  "start": 4,
+                  "end": 136,
+                  "text": "TKQLIGDFNTLMVASNYPVASPVDQNVMDDLMRKAPPGEWGAQKTSVYE----DIQSLILNRKDYSDMFKIMDGLEFNGLTLYNLVQSENGEPLWSNIYVRNFETRDNEIYVDPNLTDKVLIGEDGMSLFVYSLKED"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 21,
+          "database": "TR",
+          "id": "A0ABD6LYP5_9ENTR",
+          "ac": "A0ABD6LYP5",
+          "length": 168,
+          "description": "Uncharacterized protein OS=Citrobacter gillenii OX=67828 GN=FCH32_02650 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 158,
+                "bits": 65.5,
+                "expectation": 1.6e-10,
+                "identity": 29.5,
+                "positives": 50.8,
+                "gaps": 5,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 8,
+                  "end": 132,
+                  "text": "NKLIKMMNDL----DYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPE---PSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGD"
+                },
+                "pattern": "NK+I   N L    +YP   P+    +  +I+    +        +  +V  L  N+ DY      MDG E NGL L+S++  E   P   N++  N   R+N+ +++P+L +++VIG+  +S+F Y +K D",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 136,
+                  "text": "NKMIGTFNTLMVSNNYPVSCPVAPDTMTDLIRNSAPAEWDEVKRGVYADVQRLVINRTDYADMFNIMDGLEYNGLTLYSMTQTENGEPVWSNIYIQNIEVRDNEIYVDPNLADKVVIGEDGMSVFVYALKDD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 22,
+          "database": "TR",
+          "id": "A0A317Q646_9ENTR",
+          "ac": "A0A317Q646",
+          "length": 171,
+          "description": "SUKH superfamily protein OS=Mangrovibacter plantisponsor OX=451513 GN=DES37_103148 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 153,
+                "bits": 63.5,
+                "expectation": 8.9e-10,
+                "identity": 27.8,
+                "positives": 51.1,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 132,
+                  "text": "TKTQINKLIKMMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPE---PSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGD"
+                },
+                "pattern": "TK  IN+  K+M    Y    P+    +  ++Q    ++     +K+  ++  +   +P+Y      MDG E NGL ++SL+  E   PS  N++  N   R+ND + +P L ++++IG+  +S+F Y+   D",
+                "matchSeq": {
+                  "start": 7,
+                  "end": 139,
+                  "text": "TKQCINQFKKLMVADKYHVTNPVPAKVMSDLMQSLPPADWDETKQKVFYDIQKVLSIRPEYAQLFNEMDGLEYNGLTIYSLAQAENGIPSWDNIYIQNLDNRDNDIYASPHLTDKIIIGEDGMSVFCYNFTDD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 23,
+          "database": "TR",
+          "id": "A0ACC8SBY1_9ENTR",
+          "ac": "A0ACC8SBY1",
+          "length": 168,
+          "description": "Uncharacterized protein OS=Enterobacter kobei OX=208224 GN=BH713_09905 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 152,
+                "bits": 63.2,
+                "expectation": 1.2e-09,
+                "identity": 28.0,
+                "positives": 49.2,
+                "gaps": 5,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 8,
+                  "end": 132,
+                  "text": "NKLIKMMNDL----DYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPE---PSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGD"
+                },
+                "pattern": "NK+I ++N L    +YP  +P+    +  ++     +        +  ++  L     DY      MDG E NGL L+ ++  E   P   N++  N   R+ND +++P+L +++VIG+  IS+F Y  K D",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 136,
+                  "text": "NKMISILNTLMVSDNYPVASPVAHDTMTDLMCTSAPAEWDEMKRGVYTDIQQLVIKHRDYADMFNIMDGLEYNGLTLYGMTQAENSKPVWSNIYIQNIEARDNDIYVDPNLADKVVIGEDGISVFVYVFKDD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 24,
+          "database": "TR",
+          "id": "A0A0M2KFA9_9GAMM",
+          "ac": "A0A0M2KFA9",
+          "length": 168,
+          "description": "SMI1/KNR4 family protein OS=Erwinia tracheiphila OX=65700 GN=SY86_22975 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 151,
+                "bits": 62.8,
+                "expectation": 1.6e-09,
+                "identity": 27.5,
+                "positives": 50.0,
+                "gaps": 5,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 7,
+                  "end": 137,
+                  "text": "INKLIKMMNDL----DYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPE---PSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGDAANLL"
+                },
+                "pattern": "IN+L+ + + L     YP   P+    + ++I      +     + +  ++  L  N+PDY      MDG E NGL L+S+   E   P   N++  N   R+N  +++P+L + ++IG+  +S+FTY +  D   +L",
+                "matchSeq": {
+                  "start": 4,
+                  "end": 141,
+                  "text": "INQLLAIFSTLMTTDGYPVARPVDPDVLANLINKSSPEDWDELKKTVYADIQRLMINRPDYSEMFSVMDGLEYNGLTLYSVVQAENGQPLWSNIYIRNVEARDNQIYVDPNLADGVLIGEDGMSLFTYHLTEDCFQIL"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 25,
+          "database": "TR",
+          "id": "A0A1I5EHZ5_9GAMM",
+          "ac": "A0A1I5EHZ5",
+          "length": 168,
+          "description": "Uncharacterized protein OS=Candidatus Pantoea varia OX=1881036 GN=SAMN05428971_2946 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 150,
+                "bits": 62.4,
+                "expectation": 2.3e-09,
+                "identity": 29.8,
+                "positives": 51.2,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 13,
+                  "end": 130,
+                  "text": "MMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSV---KNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIK"
+                },
+                "pattern": "M++D  YP  +P+    I  + +             + +++  L  N+ DY   L  MDG E NGL L+SL+  E       N++  N   R+ND +++P+L ++L+IG+  +S+F Y  K",
+                "matchSeq": {
+                  "start": 15,
+                  "end": 134,
+                  "text": "MISD-SYPIASPIAPDVITDLKRNPAPMEWDETKRSVYSDIQKLVMNRQDYADMLEVMDGLEYNGLTLYSLTQAENGELAWSNIYIRNIDTRDNDVYVDPNLTDKLLIGEDGMSVFVYSFK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 26,
+          "database": "TR",
+          "id": "A0A379LQH8_ENTAG",
+          "ac": "A0A379LQH8",
+          "length": 168,
+          "description": "SMI1/KNR4 family protein OS=Enterobacter agglomerans OX=549 GN=NCTC9381_05238 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 143,
+                "bits": 59.7,
+                "expectation": 2.4e-08,
+                "identity": 28.9,
+                "positives": 52.1,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 13,
+                  "end": 130,
+                  "text": "MMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEP---SVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIK"
+                },
+                "pattern": "M++D  YP  +P+    I  + +             + +++  L  N+ DY   L  MDG E NGL L+SL+  E    +  +++  N   R+ND +++P+L ++L+IG+  +S+F Y  K",
+                "matchSeq": {
+                  "start": 15,
+                  "end": 134,
+                  "text": "MISD-SYPIASPIAPDVITDLKRNPAPMEWDETKRGVYSDIQKLVMNRQDYADMLEVMDGLEYNGLTLYSLTQAENGELAWSSIYIRNIDTRDNDVYVDPNLTDKLLIGEDGMSVFVYSFK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 27,
+          "database": "TR",
+          "id": "A9MS31_SALAR",
+          "ac": "A9MS31",
+          "length": 228,
+          "description": "DUF4926 domain-containing protein OS=Salmonella arizonae (strain ATCC BAA-731 / CDC346-86 / RSK2980) OX=41514 GN=SARI_03093 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 141,
+                "bits": 58.9,
+                "expectation": 1.1e-07,
+                "identity": 26.8,
+                "positives": 50.4,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 13,
+                  "end": 132,
+                  "text": "MMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSL---SIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGD"
+                },
+                "pattern": "++ D +YP   P+    +  +++    +       K+  ++  L  ++ DY      MDG E NGL L+SL      EP   N++  N   R+ND +++P+L ++++IG+  +S+F Y    D",
+                "matchSeq": {
+                  "start": 73,
+                  "end": 195,
+                  "text": "LLVDNNYPVANPVDPDVMADLMRKAAPAEWDAQKRKVFEDIQRLMIHRLDYSDMFEIMDGLEYNGLTLYSLVQAENDEPVWSNIYIRNFETRDNDIYVDPNLSDKVLIGEDGMSVFAYSFNDD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 28,
+          "database": "TR",
+          "id": "A0ABY6WRH7_9ENTR",
+          "ac": "A0ABY6WRH7",
+          "length": 227,
+          "description": "DUF4926 domain-containing protein OS=Klebsiella quasivariicola OX=2026240 GN=SAMEA3538468_00327 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 137,
+                "bits": 57.4,
+                "expectation": 3.8e-07,
+                "identity": 27.1,
+                "positives": 48.1,
+                "gaps": 8,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 7,
+                  "end": 132,
+                  "text": "INKLIKMMNDLDYPFEAPLKESFIESIIQ----IEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSL---SIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGD"
+                },
+                "pattern": "I  L  +M + +YP   P+    +  ++     +E+        E    ++  L  ++PDY      MDG E NG+ L+SL      EP+  N+F  N   R N+ +++P+L +++VIG+  +S+  Y    D",
+                "matchSeq": {
+                  "start": 67,
+                  "end": 195,
+                  "text": "IGNLKSLMVEGNYPVADPVDPDVMADLMHKVAPVEWEDKKRRGYE----DIQRLLISRPDYADMFNIMDGGEYNGMTLYSLVQAENGEPAWSNIFVRNFETRINEIYVDPNLNDKVVIGEEGMSVIVYSFTDD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 29,
+          "database": "TR",
+          "id": "A0ABS6GAA3_9ENTR",
+          "ac": "A0ABS6GAA3",
+          "length": 223,
+          "description": "DUF4926 domain-containing protein OS=Enterobacter sichuanensis OX=2071710 GN=KQV47_05940 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 134,
+                "bits": 56.2,
+                "expectation": 9.8e-07,
+                "identity": 28.6,
+                "positives": 49.2,
+                "gaps": 6,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 10,
+                  "end": 132,
+                  "text": "LIKMMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSL---SIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGD"
+                },
+                "pattern": "L K++ + +YP   P+    I  ++     +       K+C ++  L   + DY    + MDGFE NGL L+S+      EP   N++  N   R ND    P+L ++++IG+  +S+F Y+   D",
+                "matchSeq": {
+                  "start": 70,
+                  "end": 191,
+                  "text": "LKKLLVENNYPVVNPVDPDVIADLMHQIAPAEWKEQKRKVCEDIQRLMIKRLDYSDMFKIMDGFEYNGLTLYSVVQAENGEPVWSNIYIRNFETRYND----PNLSDKVLIGEDVLSLFAYNFADD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 30,
+          "database": "TR",
+          "id": "A0ACA8DED5_9ENTR",
+          "ac": "A0ACA8DED5",
+          "length": 168,
+          "description": "Uncharacterized protein OS=Citrobacter farmeri OX=67824 GN=CI104_26065 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 131,
+                "bits": 55.1,
+                "expectation": 1.3e-06,
+                "identity": 26.5,
+                "positives": 48.5,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 132,
+                  "text": "MMTKTQINKLIKMMNDLD-YPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPS---VKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGD"
+                },
+                "pattern": "M   TQ+   +K +   D YP  +P+    ++ +I         +  +    ++  L K + DY     AMDGFE NGL  ++L   E       N++  N   R+N+ +++P+L ++++IG+  +S+F Y    D",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 136,
+                  "text": "MKDLTQLLSSLKRLMVADHYPLASPVAPEVLKDLICNPPPVEWADHKKSAYIDIQKLIKTRLDYAQVFNAMDGFEYNGLTFYNLVQAENENLLWSNIYIRNFEARDNEIYVDPNLTDKVLIGEDGMSLFAYSFADD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 31,
+          "database": "TR",
+          "id": "A0ABV4JLE0_9ENTR",
+          "ac": "A0ABV4JLE0",
+          "length": 168,
+          "description": "YrhA family protein OS=Enterobacter rongchengensis OX=3030999 GN=QVM81_22720 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 131,
+                "bits": 55.1,
+                "expectation": 1.3e-06,
+                "identity": 26.5,
+                "positives": 48.5,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 132,
+                  "text": "MMTKTQINKLIKMMNDLD-YPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPS---VKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGD"
+                },
+                "pattern": "M   TQ+   +K +   D YP  +P+    ++ +I         +  +    ++  L K + DY     AMDGFE NGL  ++L   E       N++  N   R+N+ +++P+L ++++IG+  +S+F Y    D",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 136,
+                  "text": "MKDLTQLLSSLKRLMVADHYPLASPVAPEVLKDLICNPPPVEWADHKKSAYIDIQKLIKTRLDYAQVFNAMDGFEYNGLTFYNLVQAENENLLWSNIYIRNFEARDNEIYVDPNLTDKVLIGEDGMSLFAYSFADD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 32,
+          "database": "TR",
+          "id": "A0A9X4GEP6_9ENTR",
+          "ac": "A0A9X4GEP6",
+          "length": 168,
+          "description": "YrhA family protein OS=Citrobacter portucalensis OX=1639133 GN=RY846_25500 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 131,
+                "bits": 55.1,
+                "expectation": 1.3e-06,
+                "identity": 26.5,
+                "positives": 48.5,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 132,
+                  "text": "MMTKTQINKLIKMMNDLD-YPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPS---VKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGD"
+                },
+                "pattern": "M   TQ+   +K +   D YP  +P+    ++ +I         +  +    ++  L K + DY     AMDGFE NGL  ++L   E       N++  N   R+N+ +++P+L ++++IG+  +S+F Y    D",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 136,
+                  "text": "MKDLTQLLSSLKRLMVADHYPLASPVAPEVLKDLICNPPPVEWADHKKSAYIDIQKLIKTRLDYAQVFNAMDGFEYNGLTFYNLVQAENENLLWSNIYIRNFEARDNEIYVDPNLTDKVLIGEDGMSLFAYSFADD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 33,
+          "database": "TR",
+          "id": "A0ABX9FQ44_9ENTR",
+          "ac": "A0ABX9FQ44",
+          "length": 168,
+          "description": "SMI1/KNR4 family protein OS=Pseudocitrobacter faecalis OX=1398493 GN=DFQ50_11017 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 131,
+                "bits": 55.1,
+                "expectation": 1.3e-06,
+                "identity": 26.5,
+                "positives": 48.5,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 132,
+                  "text": "MMTKTQINKLIKMMNDLD-YPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPS---VKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGD"
+                },
+                "pattern": "M   TQ+   +K +   D YP  +P+    ++ +I         +  +    ++  L K + DY     AMDGFE NGL  ++L   E       N++  N   R+N+ +++P+L ++++IG+  +S+F Y    D",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 136,
+                  "text": "MKDLTQLLSSLKRLMVADHYPLASPVAPEVLKDLICNPPPVEWADHKKSAYIDIQKLIKTRLDYAQVFNAMDGFEYNGLTFYNLVQAENENLLWSNIYIRNFEARDNEIYVDPNLTDKVLIGEDGMSLFAYSFADD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 34,
+          "database": "TR",
+          "id": "A0ACH2UW36_9ENTR",
+          "ac": "A0ACH2UW36",
+          "length": 168,
+          "description": "YrhA family protein OS=Enterobacter adelaidei OX=3142537 GN=AAHF05_23355 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 131,
+                "bits": 55.1,
+                "expectation": 1.3e-06,
+                "identity": 26.5,
+                "positives": 48.5,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 132,
+                  "text": "MMTKTQINKLIKMMNDLD-YPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPS---VKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGD"
+                },
+                "pattern": "M   TQ+   +K +   D YP  +P+    ++ +I         +  +    ++  L K + DY     AMDGFE NGL  ++L   E       N++  N   R+N+ +++P+L ++++IG+  +S+F Y    D",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 136,
+                  "text": "MKDLTQLLSSLKRLMVADHYPLASPVAPEVLKDLICNPPPVEWADHKKSAYIDIQKLIKTRLDYAQVFNAMDGFEYNGLTFYNLVQAENENLLWSNIYIRNFEARDNEIYVDPNLTDKVLIGEDGMSLFAYSFADD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 35,
+          "database": "TR",
+          "id": "A0A2P5GHN1_9ENTR",
+          "ac": "A0A2P5GHN1",
+          "length": 168,
+          "description": "SMI1/KNR4 family protein OS=Superficieibacter electus OX=2022662 GN=CHU33_25675 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 131,
+                "bits": 55.1,
+                "expectation": 1.3e-06,
+                "identity": 26.5,
+                "positives": 48.5,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 132,
+                  "text": "MMTKTQINKLIKMMNDLD-YPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPS---VKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGD"
+                },
+                "pattern": "M   TQ+   +K +   D YP  +P+    ++ +I         +  +    ++  L K + DY     AMDGFE NGL  ++L   E       N++  N   R+N+ +++P+L ++++IG+  +S+F Y    D",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 136,
+                  "text": "MKDLTQLLSSLKRLMVADHYPLASPVAPEVLKDLICNPPPVEWADHKKSAYIDIQKLIKTRLDYAQVFNAMDGFEYNGLTFYNLVQAENENLLWSNIYIRNFEARDNEIYVDPNLTDKVLIGEDGMSLFAYSFADD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 36,
+          "database": "TR",
+          "id": "A0A155HNJ9_9ENTR",
+          "ac": "A0A155HNJ9",
+          "length": 168,
+          "description": "SMI1/KNR4 family protein OS=Enterobacter roggenkampii OX=1812935 GN=SAMEA2273443_04531 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 131,
+                "bits": 55.1,
+                "expectation": 1.3e-06,
+                "identity": 26.5,
+                "positives": 48.5,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 132,
+                  "text": "MMTKTQINKLIKMMNDLD-YPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPS---VKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGD"
+                },
+                "pattern": "M   TQ+   +K +   D YP  +P+    ++ +I         +  +    ++  L K + DY     AMDGFE NGL  ++L   E       N++  N   R+N+ +++P+L ++++IG+  +S+F Y    D",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 136,
+                  "text": "MKDLTQLLSSLKRLMVADHYPLASPVAPEVLKDLICNPPPVEWADHKKSAYIDIQKLIKTRLDYAQVFNAMDGFEYNGLTFYNLVQAENENLLWSNIYIRNFEARDNEIYVDPNLTDKVLIGEDGMSLFAYSFADD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 37,
+          "database": "TR",
+          "id": "A0ACG2ZXS5_9ENTR",
+          "ac": "A0ACG2ZXS5",
+          "length": 168,
+          "description": "YrhA family protein OS=Enterobacter hormaechei OX=158836 GN=QAA82_024945 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 131,
+                "bits": 55.1,
+                "expectation": 1.3e-06,
+                "identity": 26.5,
+                "positives": 48.5,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 132,
+                  "text": "MMTKTQINKLIKMMNDLD-YPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPS---VKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGD"
+                },
+                "pattern": "M   TQ+   +K +   D YP  +P+    ++ +I         +  +    ++  L K + DY     AMDGFE NGL  ++L   E       N++  N   R+N+ +++P+L ++++IG+  +S+F Y    D",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 136,
+                  "text": "MKDLTQLLSSLKRLMVADHYPLASPVAPEVLKDLICNPPPVEWADHKKSAYIDIQKLIKTRLDYAQVFNAMDGFEYNGLTFYNLVQAENENLLWSNIYIRNFEARDNEIYVDPNLTDKVLIGEDGMSLFAYSFADD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 38,
+          "database": "TR",
+          "id": "A0AB35XFV0_9ENTR",
+          "ac": "A0AB35XFV0",
+          "length": 168,
+          "description": "YrhA family protein OS=Kluyvera ascorbata OX=51288 GN=V4836_24150 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 131,
+                "bits": 55.1,
+                "expectation": 1.3e-06,
+                "identity": 26.5,
+                "positives": 48.5,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 132,
+                  "text": "MMTKTQINKLIKMMNDLD-YPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPS---VKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGD"
+                },
+                "pattern": "M   TQ+   +K +   D YP  +P+    ++ +I         +  +    ++  L K + DY     AMDGFE NGL  ++L   E       N++  N   R+N+ +++P+L ++++IG+  +S+F Y    D",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 136,
+                  "text": "MKDLTQLLSSLKRLMVADHYPLASPVAPEVLKDLICNPPPVEWADHKKSAYIDIQKLIKTRLDYAQVFNAMDGFEYNGLTFYNLVQAENENLLWSNIYIRNFEARDNEIYVDPNLTDKVLIGEDGMSLFAYSFADD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 39,
+          "database": "TR",
+          "id": "A0ACD7U302_KLEPN",
+          "ac": "A0ACD7U302",
+          "length": 227,
+          "description": "Uncharacterized protein OS=Klebsiella pneumoniae subsp. pneumoniae NTUH-K2044 OX=484021 GN=KP1_3162 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 133,
+                "bits": 55.8,
+                "expectation": 1.4e-06,
+                "identity": 26.4,
+                "positives": 48.1,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 7,
+                  "end": 132,
+                  "text": "INKLIKMMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSL---SIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGD"
+                },
+                "pattern": "I  L  +M + +YP   P+    +  ++         +   ++  ++  L  ++PDY      MDG E NG+ L+SL      EP+  N+F  N   R N+ +++P+L  ++VIG+  +S+  Y    D",
+                "matchSeq": {
+                  "start": 67,
+                  "end": 195,
+                  "text": "IRNLKSLMVEGNYPVADPVDPDVMADLMHKVAPVEWEDKKRRVYEDIQRLLISRPDYADMFNIMDGGEYNGMTLYSLVQAENGEPAWSNIFVRNFDTRINEIYVDPNLIGKVVIGEEGMSVIVYSFTDD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 40,
+          "database": "TR",
+          "id": "A0ABX9F290_9ENTR",
+          "ac": "A0ABX9F290",
+          "length": 168,
+          "description": "Uncharacterized protein OS=Enterobacter kobei OX=208224 GN=DP181_15700 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 122,
+                "bits": 51.6,
+                "expectation": 2.6e-05,
+                "identity": 25.2,
+                "positives": 48.0,
+                "gaps": 9,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 13,
+                  "end": 132,
+                  "text": "MMNDLDYPFEAPLKESFIESIIQ----IEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPE---PSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGD"
+                },
+                "pattern": "+M   +YP   P+  + +  +++     E+ S      E    ++  L   +PDYL     MDG E NGL L+++   E   P   N++  N   R ++ +++ +L ++++IG+  IS+  Y    D",
+                "matchSeq": {
+                  "start": 14,
+                  "end": 136,
+                  "text": "LMTADNYPIANPVHPAVMADLMRNAPPAEWGSQKRTVYE----DIQRLMVTRPDYLNMFNIMDGLEYNGLTLYNIVQAENGVPLWSNIYIRNVDTRTDEIYLDQNLTDKVLIGEDGISVIVYSFADD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 41,
+          "database": "TR",
+          "id": "H5V741_ATLHE",
+          "ac": "H5V741",
+          "length": 154,
+          "description": "Uncharacterized protein (Fragment) OS=Atlantibacter hermannii NBRC 105704 OX=1115512 GN=yrhA PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 117,
+                "bits": 49.7,
+                "expectation": 0.00011,
+                "identity": 24.2,
+                "positives": 49.2,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 16,
+                  "end": 132,
+                  "text": "DLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSL---SIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGD"
+                },
+                "pattern": "D +YP   P+    +  +++    +        +  ++  L  ++ DY      MDG E NGL L+S+      EP   N++  N   R+N+ +++ +L ++++IG+  +S+F Y  + D",
+                "matchSeq": {
+                  "start": 3,
+                  "end": 122,
+                  "text": "DNNYPVANPVDPDVMADLMRKAAPAEWDAQKRTVFEDIQRLMIHRLDYSDMFEIMDGLEYNGLTLYSMVQAENGEPVWSNIYIRNFETRDNNIYVDLNLSDKVLIGEDGMSVFAYSFRED"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 42,
+          "database": "TR",
+          "id": "A0ABX8KGB4_9ENTR",
+          "ac": "A0ABX8KGB4",
+          "length": 168,
+          "description": "YrhA family protein OS=Enterobacter cancerogenus OX=69218 GN=I6L58_14685 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 112,
+                "bits": 47.8,
+                "expectation": 0.0007,
+                "identity": 22.8,
+                "positives": 47.2,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 13,
+                  "end": 132,
+                  "text": "MMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPE---PSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGD"
+                },
+                "pattern": "+M   +YP   P+  + +  +++    +        +  ++  L   + DYL     MDG E NGL L+++   E   P   N++  N   R ++ +++ +L ++++IG+  IS+  Y    D",
+                "matchSeq": {
+                  "start": 14,
+                  "end": 136,
+                  "text": "LMTADNYPIANPVNPAVMADLMRNAPPAEWGRQKRTVYEDIQRLMVTRSDYLNMFNIMDGLEYNGLTLYNVVQAENGVPLWSNIYIRNVDTRTDEIYLDQNLTDKVLIGEDGISVIVYSFADD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 43,
+          "database": "TR",
+          "id": "V6IXS9_9BACL",
+          "ac": "V6IXS9",
+          "length": 165,
+          "description": "Knr4/Smi1-like domain-containing protein OS=Sporolactobacillus laevolacticus DSM 442 OX=1395513 GN=P343_07850 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 95,
+                "bits": 41.2,
+                "expectation": 0.17,
+                "identity": 33.3,
+                "positives": 50.7,
+                "gaps": 9,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 61,
+                  "end": 129,
+                  "text": "PDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDI"
+                },
+                "pattern": "P+Y  FL+  DG E +GL +F+ S P  + K     NE +R + ++        +  GD  IS F YD+",
+                "matchSeq": {
+                  "start": 69,
+                  "end": 131,
+                  "text": "PEYEEFLKQRDGIEFDGLVIFN-SDPNDATKGFITANEIWRADSNY-----SHYVYFGDTDISWFAYDL"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 44,
+          "database": "TR",
+          "id": "A0A3P3TX52_9BACL",
+          "ac": "A0A3P3TX52",
+          "length": 151,
+          "description": "SMI1/KNR4 family protein OS=Paenibacillus oralis OX=2490856 GN=EHV15_06940 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 94,
+                "bits": 40.8,
+                "expectation": 0.2,
+                "identity": 32.7,
+                "positives": 46.9,
+                "gaps": 4,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 132,
+                  "text": "NSNSTNCLEKLCNEVSILF--KNQPDYLTFLRAMDGFEVNGLRLFSL--SIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGD"
+                },
+                "pattern": "+S ST  LE+   EV+ LF  K   +Y+ FL  ++G E NGL L+ +   I      N         N   + N   +  +  GD +IS + YDIK D",
+                "matchSeq": {
+                  "start": 22,
+                  "end": 119,
+                  "text": "SSCSTTHLERFQEEVTKLFNYKLPKEYIEFLSYINGIEYNGLVLYGVDGKITNDENTNQEVTGYIETNEIWYENEHQKAYMFFGDGNISWYCYDIKRD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 45,
+          "database": "TR",
+          "id": "A0ACT2C4Q7_9FLAO",
+          "ac": "A0ACT2C4Q7",
+          "length": 139,
+          "description": "YrhA family protein OS=Flagellimonas ulvae OX=3410790 GN=ACOKFD_04750 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 91,
+                "bits": 39.7,
+                "expectation": 0.46,
+                "identity": 24.8,
+                "positives": 46.9,
+                "gaps": 11,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 25,
+                  "end": 131,
+                  "text": "LKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQ-----PDYLTFLRAMDGFEVNGLRLFSLSIPEP-SVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKG"
+                },
+                "pattern": "+K+  +E I    +   STN   +  +E++ L +       P+YL FL+ ++GFE+NG   +     E   V ++   N F+        PDL++  ++GD  +  +   + G",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 107,
+                  "text": "MKQEILELIHDNTYYDYSTNVASE--DEINNLVEKSKMELDPEYLNFLKKINGFELNGTNFYGTKEQENIYVLDVLKQNSFWTEE----IPDLKKYFILGDGDMDFYCQSLDG"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 46,
+          "database": "TR",
+          "id": "A0ABM4NFK3_EQUPR",
+          "ac": "A0ABM4NFK3",
+          "length": 500,
+          "description": "LOW QUALITY PROTEIN: NBPF family member NBPF6-like OS=Equus przewalskii OX=9798 GN=LOC103565934 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 93,
+                "bits": 40.4,
+                "expectation": 0.57,
+                "identity": 33.8,
+                "positives": 59.2,
+                "gaps": 6,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 12,
+                  "end": 78,
+                  "text": "KMMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEK--LCNEVSILFKNQPDYLTFL--RAMDGFEVNGL"
+                },
+                "pattern": "K+MND  +P +  + +  IES+++ + +SN  N  EK  L  ++SIL K+Q   LT L  +  +G +++ L",
+                "matchSeq": {
+                  "start": 81,
+                  "end": 151,
+                  "text": "KVMNDHSFPLKCGVCKDIIESVLKEKLHSNEGNLAEKSTLAWKLSILIKDQEQQLTLLWQKLQEGRDISXL"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 47,
+          "database": "TR",
+          "id": "A0A8W8HY76_MAGGI",
+          "ac": "A0A8W8HY76",
+          "length": 1215,
+          "description": "Uncharacterized protein OS=Magallana gigas OX=29159 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 92,
+                "bits": 40.0,
+                "expectation": 0.86,
+                "identity": 29.9,
+                "positives": 48.7,
+                "gaps": 12,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 114,
+                  "text": "QINKLIKMMNDLDYPFEAP-LKESFIESII-------QIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFINPDLQER"
+                },
+                "pattern": "++ +L+KM N     F  P +KE+  E ++       +I+   N  N L    NEV    +N+ DY+ + R  DG    G+RL + S  E + KN   ++ F  N+DDF   +  E+",
+                "matchSeq": {
+                  "start": 288,
+                  "end": 398,
+                  "text": "EVVQLVKMANVRPQCFIQPHVKENLEEDLVIDARNMKEIDNQGNIVNSLSSPGNEV----ENEYDYVKYARVQDGDSYVGMRL-AYSSAEEAKKNGMTLSGF-SNSDDFSRENSPEK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 48,
+          "database": "TR",
+          "id": "A0A8W8HWZ6_MAGGI",
+          "ac": "A0A8W8HWZ6",
+          "length": 1225,
+          "description": "Uncharacterized protein OS=Magallana gigas OX=29159 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 92,
+                "bits": 40.0,
+                "expectation": 0.86,
+                "identity": 29.9,
+                "positives": 48.7,
+                "gaps": 12,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 114,
+                  "text": "QINKLIKMMNDLDYPFEAP-LKESFIESII-------QIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFINPDLQER"
+                },
+                "pattern": "++ +L+KM N     F  P +KE+  E ++       +I+   N  N L    NEV    +N+ DY+ + R  DG    G+RL + S  E + KN   ++ F  N+DDF   +  E+",
+                "matchSeq": {
+                  "start": 288,
+                  "end": 398,
+                  "text": "EVVQLVKMANVRPQCFIQPHVKENLEEDLVIDARNMKEIDNQGNIVNSLSSPGNEV----ENEYDYVKYARVQDGDSYVGMRL-AYSSAEEAKKNGMTLSGF-SNSDDFSRENSPEK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 49,
+          "database": "TR",
+          "id": "A0A1Y3BPX1_EURMA",
+          "ac": "A0A1Y3BPX1",
+          "length": 495,
+          "description": "RING-type E3 ubiquitin transferase (Fragment) OS=Euroglyphus maynei OX=6958 GN=BLA29_004771 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 91,
+                "bits": 39.7,
+                "expectation": 1.1,
+                "identity": 26.2,
+                "positives": 45.9,
+                "gaps": 12,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 120,
+                  "text": "TKTQINKLIKMMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNE--VSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFINPDLQER--LVIGDY"
+                },
+                "pattern": "+ +Q N+L+  +N+ D  F  P+++ FI SI+ ++ N ++ +  E+   E  + IL  N P     L ++   + N   L +L +  P  +  F       N+     P   ER  L I DY",
+                "matchSeq": {
+                  "start": 306,
+                  "end": 416,
+                  "text": "SSSQNNRLLSSLNNNDDAFRNPMRDVFINSIMDVQSNHSNNSGQERFFQECLLGILLSNSP-----LPSLFSLKKNNTNLLNLLLNNPDFEYQFF------NSPSTHTPSEMERTELQIDDY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 50,
+          "database": "TR",
+          "id": "A0A1J4KRF8_9EUKA",
+          "ac": "A0A1J4KRF8",
+          "length": 283,
+          "description": "Protein kinase domain-containing protein OS=Tritrichomonas foetus OX=1144522 GN=TRFO_15897 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 90,
+                "bits": 39.3,
+                "expectation": 1.3,
+                "identity": 28.0,
+                "positives": 48.3,
+                "gaps": 12,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 2,
+                  "end": 107,
+                  "text": "MTKTQINKLIKMMNDLDY-----PFEAPLKESFIESIIQI-EFNSNS----TNCLEKLCNEVSILFKNQPDYL--TFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFI"
+                },
+                "pattern": "MTK +IN  +K MN + Y      F+ P+KE F++ I Q  +F  ++        EKL ++ + +  +   Y+   FL  ++ +E N    F +   E  +K L   NE  R  ++F+",
+                "matchSeq": {
+                  "start": 157,
+                  "end": 272,
+                  "text": "MTKPEINSSLKFMNKVSYQHYRPQFQVPIKEVFMDLIQQCWDFEPSNRPTFAEIYEKLSSDENYILGDVDRYVFSNFLHELEQWEANESN-FVIRNEETDIK-LLIENEILRQKEEFL"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 51,
+          "database": "TR",
+          "id": "A0AAV9H4V0_9PEZI",
+          "ac": "A0AAV9H4V0",
+          "length": 480,
+          "description": "ER-bound oxygenase mpaB/mpaB'/Rubber oxygenase catalytic domain-containing protein OS=Podospora aff. communis PSN243 OX=3040156 GN=QBC34DRAFT_103952 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 87,
+                "bits": 38.1,
+                "expectation": 3.6,
+                "identity": 36.8,
+                "positives": 56.6,
+                "gaps": 11,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 20,
+                  "end": 90,
+                  "text": "PFEAP-LKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPD---YLTFLRAMDGFEVNGLRLFS-LSIPEPSV"
+                },
+                "pattern": "P   P L ++F+ESI+  +   + T+C+  L N +    +NQP      +FLRA + + +NG  L + LSIPEP V",
+                "matchSeq": {
+                  "start": 288,
+                  "end": 360,
+                  "text": "PLSTPSLAKAFMESIVLFDIAPSPTSCI--LANNIIAALQNQPPSYASASFLRA-EAYWLNGKELATKLSIPEPPV"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 52,
+          "database": "TR",
+          "id": "A0A543FS07_9PSEU",
+          "ac": "A0A543FS07",
+          "length": 157,
+          "description": "SUKH superfamily protein OS=Pseudonocardia cypriaca OX=882449 GN=FB388_3789 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 85,
+                "bits": 37.4,
+                "expectation": 3.8,
+                "identity": 36.2,
+                "positives": 51.2,
+                "gaps": 15,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 61,
+                  "end": 133,
+                  "text": "PD-YLTFLRAMDGFEVNGLRLF-SLSIPEPS-----VKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGDA"
+                },
+                "pattern": "PD Y  FLR  DG +V+GL L+ S   PE        + L A NE +R+      P  ++ LV+GD  + + T D+ G A",
+                "matchSeq": {
+                  "start": 53,
+                  "end": 127,
+                  "text": "PDAYAEFLRREDGVDVDGLVLYGSRQSPEARGPGGFWQGLVAANELWRD-----VPGREDYLVLGDSDLYLLTVDLDGGA"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 53,
+          "database": "TR",
+          "id": "A0A509AP72_PLABA",
+          "ac": "A0A509AP72",
+          "length": 1325,
+          "description": "Serine/threonine protein kinase, putative OS=Plasmodium berghei (strain Anka) OX=5823 GN=PBANKA_1306900 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 87,
+                "bits": 38.1,
+                "expectation": 4.0,
+                "identity": 41.8,
+                "positives": 54.5,
+                "gaps": 7,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 7,
+                  "end": 60,
+                  "text": "INKLIKMMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSIL-FKNQ"
+                },
+                "pattern": "+ K+I   ND DYP E P+ E   E +I   FN N   CL K C++  +L  KNQ",
+                "matchSeq": {
+                  "start": 1202,
+                  "end": 1253,
+                  "text": "LKKIIYYSNDDDYPKEDPIDEIEDEPVI---FNKNDFFCLNKKCHQNDLLKIKNQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 54,
+          "database": "TR",
+          "id": "A0A268EDE7_9BACL",
+          "ac": "A0A268EDE7",
+          "length": 151,
+          "description": "SMI1/KNR4 family protein OS=Paenibacillus campinasensis OX=66347 GN=GNP94_23995 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 84,
+                "bits": 37.0,
+                "expectation": 4.9,
+                "identity": 23.4,
+                "positives": 44.5,
+                "gaps": 11,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 2,
+                  "end": 128,
+                  "text": "MTKTQINKLIKMMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFIN-PDLQERLVIGDYSISIFTYD"
+                },
+                "pattern": "M + QI+ + K+    D     P+ E+        E +    + +EK   +V         Y  FL+ ++G E NGLR++ + +     K +  V+ F+  N+ + +  D  E +  GD  I+ + Y+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 115,
+                  "text": "MWREQIDIISKIRGKRDRKLNLPVNEN--------ELSRFRKSVVEKFGKDVL-----PQQYYEFLQTVNGIEFNGLRVYGVDLVYLDSKPINQVDSFFDANETWESIKDEDELIFFGDSDIAWYCYN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 55,
+          "database": "TR",
+          "id": "A0A5C7ACE7_9FLAO",
+          "ac": "A0A5C7ACE7",
+          "length": 595,
+          "description": "HEPN domain-containing protein OS=Seonamhaeicola algicola OX=1719036 GN=FUA26_14110 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 86,
+                "bits": 37.7,
+                "expectation": 5.0,
+                "identity": 25.0,
+                "positives": 51.0,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 21,
+                  "end": 120,
+                  "text": "FEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDY"
+                },
+                "pattern": "FE  +K   +E  ++I+ N +  N ++ + N  S ++K + D+   +R M+    N   L+   +  P ++    +N+ +R+ND F N D   +L+  +Y",
+                "matchSeq": {
+                  "start": 364,
+                  "end": 461,
+                  "text": "FEMAVKSKAVELNVEIK-NKSLFNLIKIISNGHSEIYKQRLDWGRKMRNMNAHP-NAGTLYGSMLKLPLIRLTNIINDIFRDNDFFKNEDTYLKLLQNEY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 56,
+          "database": "TR",
+          "id": "A0ABN8PLC2_9CNID",
+          "ac": "A0ABN8PLC2",
+          "length": 1299,
+          "description": "SSD domain-containing protein (Fragment) OS=Porites lobata OX=104759 GN=PLOB_00044963 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 86,
+                "bits": 37.7,
+                "expectation": 5.4,
+                "identity": 27.3,
+                "positives": 43.6,
+                "gaps": 7,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 2,
+                  "end": 109,
+                  "text": "MTKTQINKLIKMMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPD-YLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNE-FYRNNDDFINP"
+                },
+                "pattern": "+T  + +K   ++N +DY      KE    S   + F  N+   L  LC   +   K  P+  LTF+    G   NG   F+++       NL  +NE  ++ N  FI+P",
+                "matchSeq": {
+                  "start": 111,
+                  "end": 214,
+                  "text": "VTSEEYDKQTNVINGVDYYVSPEFKEGLFNSCKDVTFPGNNAKILSFLCGTSAA--KCTPEKLLTFM----GSTTNGFAPFTINYKAKLAANLTWMNETIFQCNQKFIDP"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 57,
+          "database": "TR",
+          "id": "A0ABP9NS45_9PSEU",
+          "ac": "A0ABP9NS45",
+          "length": 137,
+          "description": "YrhA family protein OS=Pseudonocardia adelaidensis OX=648754 GN=GCM10023320_41260 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 83,
+                "bits": 36.6,
+                "expectation": 5.9,
+                "identity": 34.6,
+                "positives": 48.1,
+                "gaps": 17,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 61,
+                  "end": 133,
+                  "text": "PD-YLTFLRAMDGFEVNGLRLFSLSIPEPSVKN-------LFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDIKGDA"
+                },
+                "pattern": "PD Y   LR  DG +V+GL L+  S   P  +        L A NE +R       P  ++ LV+GD  + +FT D+ G A",
+                "matchSeq": {
+                  "start": 33,
+                  "end": 107,
+                  "text": "PDAYADLLRREDGLDVDGLVLYG-SGQSPEARGPGGFWQGLVAANELWREV-----PGREDYLVLGDNDLYLFTVDLDGGA"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 58,
+          "database": "TR",
+          "id": "A0A0V1IXF4_TRIPS",
+          "ac": "A0A0V1IXF4",
+          "length": 481,
+          "description": "CDK5 and ABL1 enzyme substrate 1 OS=Trichinella pseudospiralis OX=6337 GN=Cables1 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 85,
+                "bits": 37.4,
+                "expectation": 6.6,
+                "identity": 32.4,
+                "positives": 44.6,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 58,
+                  "end": 129,
+                  "text": "KNQPD--YLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDI"
+                },
+                "pattern": "KN P   Y  F R  DG E   LR F       S K L++ +     + D +NPDL+    +  Y  S+F Y +",
+                "matchSeq": {
+                  "start": 215,
+                  "end": 288,
+                  "text": "KNTPQKRYRAFSRNSDGAETTALRPFPEQSQAVSFKELYSSSAGASLSSDQVNPDLEGTNFLCKYDESLFEYQV"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 59,
+          "database": "TR",
+          "id": "A0A4U3FA24_9GAMM",
+          "ac": "A0A4U3FA24",
+          "length": 149,
+          "description": "DUF4385 domain-containing protein OS=Erwinia persicina OX=55211 GN=IFT93_01370 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 83,
+                "bits": 36.6,
+                "expectation": 6.6,
+                "identity": 37.2,
+                "positives": 60.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 79,
+                  "end": 121,
+                  "text": "RLFSLSIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYS"
+                },
+                "pattern": "R  +++I E S K + A+ E YRNNDDF+  D+  + +   Y+",
+                "matchSeq": {
+                  "start": 46,
+                  "end": 88,
+                  "text": "RFKTVAIAETSAKKIMAMFEDYRNNDDFVGMDMARKFIQMGYT"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 60,
+          "database": "TR",
+          "id": "A0ABQ8Z5N8_9EUKA",
+          "ac": "A0ABQ8Z5N8",
+          "length": 1369,
+          "description": "Sin3b-related OS=Anaeramoeba flamelloides OX=1746091 GN=M0813_14362 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 85,
+                "bits": 37.4,
+                "expectation": 7.3,
+                "identity": 29.7,
+                "positives": 44.1,
+                "gaps": 6,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 8,
+                  "end": 113,
+                  "text": "NKLIKMMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPD----YLTFLRAMDGFEVNGLRLFSLSIPE-PSVKNLFAVNEFYRNNDDFINPDLQE"
+                },
+                "pattern": "NK+I  +N +   F    K   +   + I    +  N L+K+CNEVS LFK   D    +L FL   +   +   +L  L   E    KNL   N  Y NN    N ++++",
+                "matchSeq": {
+                  "start": 221,
+                  "end": 329,
+                  "text": "NKMIDYVNKIKQRFSHNSKP--LRDFLNILQRYDKNNSLQKICNEVSELFKEHHDLLEEFLQFLPETNKTVLKDGKLIILEEKEKQEKKNLRKRNYPYENNKKQNNLEIEQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 61,
+          "database": "TR",
+          "id": "A0A916Y3X7_9FLAO",
+          "ac": "A0A916Y3X7",
+          "length": 575,
+          "description": "Phosphoglucomutase OS=Flavobacterium orientale OX=1756020 GN=GCM10011343_19810 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 84,
+                "bits": 37.0,
+                "expectation": 9.1,
+                "identity": 33.7,
+                "positives": 49.5,
+                "gaps": 9,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 8,
+                  "end": 108,
+                  "text": "NKLIKMMNDLDYPFEAPLKESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFIN"
+                },
+                "pattern": "N++ +MMNDL    E PLKE   + ++ +E   NST  L    NE+  L   + D L +    DG ++        S  EP +K  F+VNE   + D+F N",
+                "matchSeq": {
+                  "start": 465,
+                  "end": 556,
+                  "text": "NEIKQMMNDLR---ENPLKEINNQRVVCVEDYQNST-VLNLFTNEIEPLHLPKSDVLIYYLE-DGTKICARP----SGTEPKIKFYFSVNEPLDSVDNFKN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 62,
+          "database": "TR",
+          "id": "A0A1S8TXP8_9CLOT",
+          "ac": "A0A1S8TXP8",
+          "length": 151,
+          "description": "SMI1 / KNR4 family protein OS=Clostridium puniceum OX=29367 GN=CLPUN_02370 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 82,
+                "bits": 36.2,
+                "expectation": 9.3,
+                "identity": 35.3,
+                "positives": 50.0,
+                "gaps": 9,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 62,
+                  "end": 129,
+                  "text": "DYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFINPDLQERLVIGDYSISIFTYDI"
+                },
+                "pattern": "DY  FL+  +GFE +GL  +  S  E    NL + NE +  N +       + L +GD  IS + YDI",
+                "matchSeq": {
+                  "start": 54,
+                  "end": 115,
+                  "text": "DYEEFLKVQNGFEFDGLIFYGASDYE---SNLISENEAWDFNGESFG---HKYLFLGDADISWYVYDI"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 63,
+          "database": "TR",
+          "id": "A0A8H4KRU0_9HYPO",
+          "ac": "A0A8H4KRU0",
+          "length": 1468,
+          "description": "Sister chromatid cohesion protein PDS5 OS=Fusarium austroafricanum OX=2364996 GN=F53441_2911 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 84,
+                "bits": 37.0,
+                "expectation": 9.9,
+                "identity": 24.2,
+                "positives": 49.5,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 27,
+                  "end": 124,
+                  "text": "ESFIESIIQIEFNSNSTNCLEKLCNEVSILFKNQPDYLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYRNNDDFINPDLQERL-VIGDYSISI"
+                },
+                "pattern": "E++++S  ++ F  N TN LE   + +  L  + PDY + +  +  F    +   S    E ++  ++   E  +   D +NPD  ERL ++ D ++++",
+                "matchSeq": {
+                  "start": 1118,
+                  "end": 1215,
+                  "text": "ETWLKSRARL-FAENKTNVLEASISRLIPLLAHHPDYSSDVNDLADFANYFVFYLSTCATEENISLIYKYAERVKQTRDALNPDASERLHILADIAMAV"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 64,
+          "database": "TR",
+          "id": "A0A6M8UAB6_9GAMM",
+          "ac": "A0A6M8UAB6",
+          "length": 160,
+          "description": "SMI1/KNR4 family protein OS=Paramixta manurensis OX=2740817 GN=PMPD1_2719 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 82,
+                "bits": 36.2,
+                "expectation": 9.9,
+                "identity": 29.2,
+                "positives": 47.2,
+                "gaps": 6,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 63,
+                  "end": 130,
+                  "text": "YLTFLRAMDGFEVNGLRLFSLSIPEPSVKNLFAVNEFYR----NNDDFINPDLQERLVIGDYSISIFTYDIK"
+                },
+                "pattern": "Y  F+   DGF +NG  L+ +   +    +LF+ N   R    N    ++ D    + IG  S+  FTYD++",
+                "matchSeq": {
+                  "start": 52,
+                  "end": 123,
+                  "text": "YKAFVELADGFHMNGYYLYGIDNHDYYENDLFSYNTELRRISENASSLMSEDDNYLIQIGASSLDTFTYDVR"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

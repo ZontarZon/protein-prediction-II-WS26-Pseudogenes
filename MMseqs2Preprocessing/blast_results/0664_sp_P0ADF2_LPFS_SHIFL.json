@@ -1,0 +1,475 @@
+{
+  "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "http://www.ebi.ac.uk/Tools/common/schema/ApplicationResult.xsd",
+  "Header": {
+    "program": {
+      "name": "blastp",
+      "version": "BLASTP 2.16.0+"
+    },
+    "commandLine": {
+      "command": "singularity exec $APPBIN/singularity/ncbiblast:2.16.0 /ncbiblast/bin/blastp -db \"uniprotkb\" -query ncbiblast-R20261113-200140-0528-69621205-p2m.sequence  -num_threads 32 -outfmt 11 -out ncbiblast-R20261113-200140-0528-69621205-p2m.archive -seg no -comp_based_stats F"
+    },
+    "parameters": {
+      "sequences": {
+        "total": 1,
+        "sequence": [
+          {
+            "number": 1,
+            "name": "sp|P0ADF2|LPFS_SHIFL",
+            "type": "PROTEIN",
+            "length": 28
+          }
+        ]
+      },
+      "databases": {
+        "total": 1,
+        "sequences": 154263579,
+        "letters": 60059520377,
+        "database": [
+          {
+            "number": 1,
+            "name": "uniprotkb",
+            "type": "PROTEIN",
+            "created": "2026-11-02T10:56:00+00:00"
+          }
+        ]
+      },
+      "expectationUpper": 10.0,
+      "filter": "F",
+      "gapExtension": 1.0,
+      "gapOpen": 11.0,
+      "matrix": "BLOSUM62"
+    },
+    "timeInfo": {
+      "start": "2026-11-13T20:01:40+00:00",
+      "end": "2026-11-13T20:02:28+00:00",
+      "search": "P0Y0M0DT0H0M48.000S"
+    }
+  },
+  "SequenceSimilaritySearchResult": {
+    "hits": {
+      "total": 12,
+      "hit": [
+        {
+          "number": 1,
+          "database": "TR",
+          "id": "Q3Z5T1_SHISS",
+          "ac": "Q3Z5T1",
+          "length": 28,
+          "description": "FruR leader peptide OS=Shigella sonnei (strain Ss046) OX=300269 GN=fruL PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 155,
+                "bits": 64.3,
+                "expectation": 3.2e-13,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MRNLQPNMSRWAFFAKSVGTWNKSSCRS"
+                },
+                "pattern": "MRNLQPNMSRWAFFAKSVGTWNKSSCRS",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MRNLQPNMSRWAFFAKSVGTWNKSSCRS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 2,
+          "database": "TR",
+          "id": "Q32K13_SHIDS",
+          "ac": "Q32K13",
+          "length": 28,
+          "description": "FruR leader peptide OS=Shigella dysenteriae serotype 1 (strain Sd197) OX=300267 GN=fruL PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 155,
+                "bits": 64.3,
+                "expectation": 3.2e-13,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MRNLQPNMSRWAFFAKSVGTWNKSSCRS"
+                },
+                "pattern": "MRNLQPNMSRWAFFAKSVGTWNKSSCRS",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MRNLQPNMSRWAFFAKSVGTWNKSSCRS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 3,
+          "database": "SP",
+          "id": "LPFS_SHIFL",
+          "ac": "P0ADF2",
+          "length": 28,
+          "description": "Putative fruR/shl operon leader peptide OS=Shigella flexneri OX=623 GN=fruL PE=5 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 155,
+                "bits": 64.3,
+                "expectation": 3.2e-13,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MRNLQPNMSRWAFFAKSVGTWNKSSCRS"
+                },
+                "pattern": "MRNLQPNMSRWAFFAKSVGTWNKSSCRS",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MRNLQPNMSRWAFFAKSVGTWNKSSCRS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 4,
+          "database": "SP",
+          "id": "LPFS_ECOLI",
+          "ac": "P0ADF0",
+          "length": 28,
+          "description": "Putative fruR/shl operon leader peptide OS=Escherichia coli (strain K12) OX=83333 GN=fruL PE=5 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 155,
+                "bits": 64.3,
+                "expectation": 3.2e-13,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MRNLQPNMSRWAFFAKSVGTWNKSSCRS"
+                },
+                "pattern": "MRNLQPNMSRWAFFAKSVGTWNKSSCRS",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MRNLQPNMSRWAFFAKSVGTWNKSSCRS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 5,
+          "database": "SP",
+          "id": "LPFS_ECOL6",
+          "ac": "P0ADF1",
+          "length": 28,
+          "description": "Putative fruR/shl operon leader peptide OS=Escherichia coli O6:H1 (strain CFT073 / ATCC 700928 / UPEC) OX=199310 GN=fruL PE=5 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 155,
+                "bits": 64.3,
+                "expectation": 3.2e-13,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MRNLQPNMSRWAFFAKSVGTWNKSSCRS"
+                },
+                "pattern": "MRNLQPNMSRWAFFAKSVGTWNKSSCRS",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MRNLQPNMSRWAFFAKSVGTWNKSSCRS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 6,
+          "database": "SP",
+          "id": "LPFS_ECO57",
+          "ac": "Q8X9Z4",
+          "length": 28,
+          "description": "Putative fruR/shl operon leader peptide OS=Escherichia coli O157:H7 OX=83334 GN=fruL PE=5 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 155,
+                "bits": 64.3,
+                "expectation": 3.2e-13,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MRNLQPNMSRWAFFAKSVGTWNKSSCRS"
+                },
+                "pattern": "MRNLQPNMSRWAFFAKSVGTWNKSSCRS",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MRNLQPNMSRWAFFAKSVGTWNKSSCRS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 7,
+          "database": "TR",
+          "id": "B7UIC9_ECO27",
+          "ac": "B7UIC9",
+          "length": 28,
+          "description": "FruR leader peptide OS=Escherichia coli O127:H6 (strain E2348/69 / EPEC) OX=574521 GN=E2348C_0084 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 150,
+                "bits": 62.4,
+                "expectation": 1.9e-12,
+                "identity": 96.4,
+                "positives": 96.4,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MRNLQPNMSRWAFFAKSVGTWNKSSCRS"
+                },
+                "pattern": "MRNLQPNMSRWAFFA SVGTWNKSSCRS",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MRNLQPNMSRWAFFANSVGTWNKSSCRS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 8,
+          "database": "TR",
+          "id": "A0ACH4E7Z2_SHIBO",
+          "ac": "A0ACH4E7Z2",
+          "length": 28,
+          "description": "FruR/shl operon leader peptide OS=Shigella boydii OX=621 GN=ACNKHP_18235 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 147,
+                "bits": 61.2,
+                "expectation": 5.4e-12,
+                "identity": 96.4,
+                "positives": 96.4,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MRNLQPNMSRWAFFAKSVGTWNKSSCRS"
+                },
+                "pattern": "M NLQPNMSRWAFFAKSVGTWNKSSCRS",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MCNLQPNMSRWAFFAKSVGTWNKSSCRS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 9,
+          "database": "TR",
+          "id": "A0ABR8T713_9ESCH",
+          "ac": "A0ABR8T713",
+          "length": 28,
+          "description": "FruR/shl operon leader peptide OS=Escherichia whittamii OX=2762229 GN=H9644_00635 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 146,
+                "bits": 60.8,
+                "expectation": 7.6e-12,
+                "identity": 92.9,
+                "positives": 96.4,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MRNLQPNMSRWAFFAKSVGTWNKSSCRS"
+                },
+                "pattern": "MRNLQPN+SRWAFFA SVGTWNKSSCRS",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MRNLQPNISRWAFFANSVGTWNKSSCRS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 10,
+          "database": "TR",
+          "id": "A0A7H9KGK9_9ESCH",
+          "ac": "A0A7H9KGK9",
+          "length": 28,
+          "description": "FruR/shl operon leader peptide OS=Escherichia marmotae OX=1499973 GN=KJE03_11010 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 141,
+                "bits": 58.9,
+                "expectation": 4.4e-11,
+                "identity": 92.9,
+                "positives": 92.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MRNLQPNMSRWAFFAKSVGTWNKSSCRS"
+                },
+                "pattern": "MRNLQP MSRWAFFA SVGTWNKSSCRS",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MRNLQPCMSRWAFFANSVGTWNKSSCRS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 11,
+          "database": "TR",
+          "id": "A0ABU1DV77_9ESCH",
+          "ac": "A0ABU1DV77",
+          "length": 28,
+          "description": "FruR/shl operon leader peptide OS=Escherichia ruysiae OX=2608867 GN=RGV86_16395 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 124,
+                "bits": 52.4,
+                "expectation": 1.7e-08,
+                "identity": 82.1,
+                "positives": 82.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MRNLQPNMSRWAFFAKSVGTWNKSSCRS"
+                },
+                "pattern": "M NLQPN SRWAFFA  VG WNKSSCRS",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MCNLQPNKSRWAFFANLVGIWNKSSCRS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 12,
+          "database": "TR",
+          "id": "A8ALL9_CITK8",
+          "ac": "A8ALL9",
+          "length": 45,
+          "description": "Uncharacterized protein OS=Citrobacter koseri (strain ATCC BAA-895 / CDC 4225-83 / SGSC4696) OX=290338 GN=CKO_03298 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 77,
+                "bits": 34.3,
+                "expectation": 0.34,
+                "identity": 75.0,
+                "positives": 80.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 9,
+                  "end": 28,
+                  "text": "SRWAFFAKSVGTWNKSSCRS"
+                },
+                "pattern": "+RW FFAKSV T NKS CRS",
+                "matchSeq": {
+                  "start": 19,
+                  "end": 38,
+                  "text": "TRWLFFAKSVVTRNKSGCRS"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

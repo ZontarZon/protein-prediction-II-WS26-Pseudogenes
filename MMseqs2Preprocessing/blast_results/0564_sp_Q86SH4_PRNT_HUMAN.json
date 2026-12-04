@@ -1,0 +1,965 @@
+{
+  "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "http://www.ebi.ac.uk/Tools/common/schema/ApplicationResult.xsd",
+  "Header": {
+    "program": {
+      "name": "blastp",
+      "version": "BLASTP 2.16.0+"
+    },
+    "commandLine": {
+      "command": "singularity exec $APPBIN/singularity/ncbiblast:2.16.0 /ncbiblast/bin/blastp -db \"uniprotkb\" -query ncbiblast-R20261113-190408-0270-61171014-p1m.sequence  -num_threads 32 -outfmt 11 -out ncbiblast-R20261113-190408-0270-61171014-p1m.archive -seg no -comp_based_stats F"
+    },
+    "parameters": {
+      "sequences": {
+        "total": 1,
+        "sequence": [
+          {
+            "number": 1,
+            "name": "sp|Q86SH4|PRNT_HUMAN",
+            "type": "PROTEIN",
+            "length": 94
+          }
+        ]
+      },
+      "databases": {
+        "total": 1,
+        "sequences": 154263579,
+        "letters": 60059520377,
+        "database": [
+          {
+            "number": 1,
+            "name": "uniprotkb",
+            "type": "PROTEIN",
+            "created": "2026-11-02T10:56:00+00:00"
+          }
+        ]
+      },
+      "expectationUpper": 10.0,
+      "filter": "F",
+      "gapExtension": 1.0,
+      "gapOpen": 11.0,
+      "matrix": "BLOSUM62"
+    },
+    "timeInfo": {
+      "start": "2026-11-13T19:04:08+00:00",
+      "end": "2026-11-13T19:10:58+00:00",
+      "search": "P0Y0M0DT0H0M410.000S"
+    }
+  },
+  "SequenceSimilaritySearchResult": {
+    "hits": {
+      "total": 26,
+      "hit": [
+        {
+          "number": 1,
+          "database": "SP",
+          "id": "PRNT_HUMAN",
+          "ac": "Q86SH4",
+          "length": 94,
+          "description": "Putative testis-specific prion protein OS=Homo sapiens OX=9606 GN=PRNT PE=5 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 506,
+                "bits": 199.5,
+                "expectation": 7.2e-65,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 94,
+                  "text": "MQHSLVFFFAVILHLSHLLHLDASIHPFRLPFSSKPFLLIPMSNTTLPHTAWPLSFLHQTVSTLKAVAVTHSLWHLQIPVDCQACNRKSKKIYC"
+                },
+                "pattern": "MQHSLVFFFAVILHLSHLLHLDASIHPFRLPFSSKPFLLIPMSNTTLPHTAWPLSFLHQTVSTLKAVAVTHSLWHLQIPVDCQACNRKSKKIYC",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 94,
+                  "text": "MQHSLVFFFAVILHLSHLLHLDASIHPFRLPFSSKPFLLIPMSNTTLPHTAWPLSFLHQTVSTLKAVAVTHSLWHLQIPVDCQACNRKSKKIYC"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 2,
+          "database": "TR",
+          "id": "A0A8I3B412_PONAB",
+          "ac": "A0A8I3B412",
+          "length": 94,
+          "description": "PRNT isoform 1 OS=Pongo abelii OX=9601 GN=prnt PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 480,
+                "bits": 189.5,
+                "expectation": 6.7e-61,
+                "identity": 95.7,
+                "positives": 96.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 94,
+                  "text": "MQHSLVFFFAVILHLSHLLHLDASIHPFRLPFSSKPFLLIPMSNTTLPHTAWPLSFLHQTVSTLKAVAVTHSLWHLQIPVDCQACNRKSKKIYC"
+                },
+                "pattern": "M HSLVFFFAVILHLSHLLHLDASIHPFRL FSSKPFLLIPMSNTTL HTAWPLSFLHQT+STLKAVAVTHSLWHLQIPVDCQACNRKSKKIYC",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 94,
+                  "text": "MHHSLVFFFAVILHLSHLLHLDASIHPFRLAFSSKPFLLIPMSNTTLLHTAWPLSFLHQTMSTLKAVAVTHSLWHLQIPVDCQACNRKSKKIYC"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 3,
+          "database": "TR",
+          "id": "A2BDH7_PANTR",
+          "ac": "A2BDH7",
+          "length": 95,
+          "description": "PRNT isoform 2 OS=Pan troglodytes OX=9598 GN=prnt PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 479,
+                "bits": 189.1,
+                "expectation": 9.8e-61,
+                "identity": 97.8,
+                "positives": 98.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 91,
+                  "text": "MQHSLVFFFAVILHLSHLLHLDASIHPFRLPFSSKPFLLIPMSNTTLPHTAWPLSFLHQTVSTLKAVAVTHSLWHLQIPVDCQACNRKSKK"
+                },
+                "pattern": "MQHSLVFFFAVILHLSHLLHLDASIHPFRLPFSSKPFLLIPMSNTTLPHTAWPLSFLHQTVSTLKAVAVTHSLWHLQIPVDCQACNRK K+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 91,
+                  "text": "MQHSLVFFFAVILHLSHLLHLDASIHPFRLPFSSKPFLLIPMSNTTLPHTAWPLSFLHQTVSTLKAVAVTHSLWHLQIPVDCQACNRKQKR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 4,
+          "database": "TR",
+          "id": "A0A2I3GDF5_NOMLE",
+          "ac": "A0A2I3GDF5",
+          "length": 94,
+          "description": "Uncharacterized protein OS=Nomascus leucogenys OX=61853 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 478,
+                "bits": 188.7,
+                "expectation": 1.4e-60,
+                "identity": 95.7,
+                "positives": 95.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 94,
+                  "text": "MQHSLVFFFAVILHLSHLLHLDASIHPFRLPFSSKPFLLIPMSNTTLPHTAWPLSFLHQTVSTLKAVAVTHSLWHLQIPVDCQACNRKSKKIYC"
+                },
+                "pattern": "M HSLVFFFAVILHLSHLLHLDASIHPFRL FSSKPFLLIPMSNTTL HTAWPLSFLHQTVSTLKAVAVTHSLWHLQ PVDCQACNRKSKKIYC",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 94,
+                  "text": "MHHSLVFFFAVILHLSHLLHLDASIHPFRLAFSSKPFLLIPMSNTTLIHTAWPLSFLHQTVSTLKAVAVTHSLWHLQTPVDCQACNRKSKKIYC"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 5,
+          "database": "TR",
+          "id": "A2BDH9_MACMU",
+          "ac": "A2BDH9",
+          "length": 94,
+          "description": "Prion protein, testis-specific protein Prt OS=Macaca mulatta OX=9544 GN=prnt PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 422,
+                "bits": 167.2,
+                "expectation": 4.7e-52,
+                "identity": 87.2,
+                "positives": 88.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 94,
+                  "text": "MQHSLVFFFAVILHLSHLLHLDASIHPFRLPFSSKPFLLIPMSNTTLPHTAWPLSFLHQTVSTLKAVAVTHSLWHLQIPVDCQACNRKSKKIYC"
+                },
+                "pattern": "M HSLVFFFAVILHLSHLLHLDA IHPFRL FSSK FLLIPM NT L H+AW LS LHQTVSTLKAVAVTHSLW L IPVDCQACNRKSKKIYC",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 94,
+                  "text": "MHHSLVFFFAVILHLSHLLHLDAPIHPFRLAFSSKSFLLIPMFNTALFHSAWSLSLLHQTVSTLKAVAVTHSLWLLWIPVDCQACNRKSKKIYC"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 6,
+          "database": "TR",
+          "id": "A0ACF8P376_NASLA",
+          "ac": "A0ACF8P376",
+          "length": 93,
+          "description": "Uncharacterized protein OS=Nasalis larvatus OX=43780 GN=H8958_006803 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 411,
+                "bits": 162.9,
+                "expectation": 2.2e-50,
+                "identity": 86.2,
+                "positives": 89.4,
+                "gaps": 1,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 94,
+                  "text": "MQHSLVFFFAVILHLSHLLHLDASIHPFRLPFSSKPFLLIPMSNTTLPHTAWPLSFLHQTVSTLKAVAVTHSLWHLQIPVDCQACNRKSKKIYC"
+                },
+                "pattern": "M HSLV FFAVIL+LSHL HLDA IHPFRL FSSK FLLIPM NTTL H+AW LSFLHQTVSTLKAVAVTHSLWHL IPVDC+ACNRKSKKIYC",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 93,
+                  "text": "MHHSLVSFFAVILYLSHL-HLDAPIHPFRLAFSSKSFLLIPMFNTTLFHSAWSLSFLHQTVSTLKAVAVTHSLWHLWIPVDCEACNRKSKKIYC"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 7,
+          "database": "TR",
+          "id": "A0A340XXU9_LIPVE",
+          "ac": "A0A340XXU9",
+          "length": 138,
+          "description": "LOW QUALITY PROTEIN: putative testis-specific prion protein OS=Lipotes vexillifer OX=118797 GN=LOC103078868 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 175,
+                "bits": 72.0,
+                "expectation": 5.7e-14,
+                "identity": 48.3,
+                "positives": 57.3,
+                "gaps": 1,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 5,
+                  "end": 93,
+                  "text": "LVFFFAVILHLSHLLHLDASIHPFRLPFSSKPFLLIPMSNTTLPHTAWPLSFLHQTVSTLKAVAVTHSLWHLQIPVDCQACNRKSKKIY"
+                },
+                "pattern": "LV  FA+IL LS+LLHL   IH FRL  S K FLL+P      P          QT  T KA  V HSLW+ Q P D QAC+R+S ++Y",
+                "matchSeq": {
+                  "start": 50,
+                  "end": 137,
+                  "text": "LVLVFAIILPLSYLLHLATLIHLFRLALSXKHFLLVPSVAYHFPTLLSHYPLPRQT-ETWKAAVVIHSLWYPQSPRDGQACDRESIEVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 8,
+          "database": "TR",
+          "id": "A0A8C5V9C9_MICMU",
+          "ac": "A0A8C5V9C9",
+          "length": 79,
+          "description": "Secreted protein OS=Microcebus murinus OX=30608 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 166,
+                "bits": 68.6,
+                "expectation": 3e-13,
+                "identity": 48.9,
+                "positives": 51.1,
+                "gaps": 16,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 94,
+                  "text": "MQHSLVFFFAVILHLSHLLHLDASIHPFRLPFSSKPFLLIPMSNTTLPHTAWPLSFLHQTVSTLKAVAVTHSLWHLQIPVDCQACNRKSKKIYC"
+                },
+                "pattern": "M   LVF FA+IL  SHLLH  A IH FRL     PFLLIPM  T  P              TL+ VAVTHS       V CQ CNRKS  I C",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 79,
+                  "text": "MHRGLVFTFAMILLPSHLLHPPAPIHSFRLALIGNPFLLIPMFGTCSP--------------TLR-VAVTHSCGICGAWVGCQVCNRKSTCICC"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 9,
+          "database": "TR",
+          "id": "A0A5N3VIK9_MUNMU",
+          "ac": "A0A5N3VIK9",
+          "length": 39,
+          "description": "Prion-related protein testis-specific (Fragment) OS=Muntiacus muntjak OX=9888 GN=FD754_013740 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 101,
+                "bits": 43.5,
+                "expectation": 0.00084,
+                "identity": 55.3,
+                "positives": 63.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 57,
+                  "end": 94,
+                  "text": "LHQTVSTLKAVAVTHSLWHLQIPVDCQACNRKSKKIYC"
+                },
+                "pattern": "L Q   T KA     SLW+LQ P D QAC+R+S KIYC",
+                "matchSeq": {
+                  "start": 2,
+                  "end": 39,
+                  "text": "LPQLTETWKAAVAILSLWYLQSPGDGQACDRESVKIYC"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 10,
+          "database": "TR",
+          "id": "A0A5J5MWP5_MUNRE",
+          "ac": "A0A5J5MWP5",
+          "length": 39,
+          "description": "Prion-related protein testis-specific (Fragment) OS=Muntiacus reevesi OX=9886 GN=FD755_006938 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 101,
+                "bits": 43.5,
+                "expectation": 0.00084,
+                "identity": 55.3,
+                "positives": 63.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 57,
+                  "end": 94,
+                  "text": "LHQTVSTLKAVAVTHSLWHLQIPVDCQACNRKSKKIYC"
+                },
+                "pattern": "L Q   T KA     SLW+LQ P D QAC+R+S KIYC",
+                "matchSeq": {
+                  "start": 2,
+                  "end": 39,
+                  "text": "LPQLTETWKAAVAILSLWYLQSPGDGQACDRESVKIYC"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 11,
+          "database": "TR",
+          "id": "A0ACF8G024_9ROSI",
+          "ac": "A0ACF8G024",
+          "length": 415,
+          "description": "Casein kinase II subunit alpha OS=Castanea dentata OX=134033 GN=ACB092_02G180600 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 86,
+                "bits": 37.7,
+                "expectation": 1.5,
+                "identity": 44.0,
+                "positives": 58.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 50,
+                  "text": "MQHSLVFFFAVILHLSHLLHLDASIHPFRLPFSSKPFLLIPMSNTTLPHT"
+                },
+                "pattern": "+QH      AV+L LS LL L  ++  FR+P +  P L  P S+ TLPHT",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 54,
+                  "text": "LQHPNTNNPAVLLLLSRLLLLLCALLAFRVPVAHPPILRTPHSHHTLPHT"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 12,
+          "database": "TR",
+          "id": "A0A9P6DYP5_9AGAM",
+          "ac": "A0A9P6DYP5",
+          "length": 756,
+          "description": "Zn(2)-C6 fungal-type domain-containing protein OS=Hydnum rufescens UP504 OX=1448309 GN=BS47DRAFT_1316385 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 85,
+                "bits": 37.4,
+                "expectation": 2.1,
+                "identity": 32.8,
+                "positives": 52.2,
+                "gaps": 7,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 67,
+                  "text": "MQHSLVFFFAVILHLSHLLHLDASIHPFRLPFSSKPFLLIPMSNTTLPHTAWPLSFLHQTVSTLKAV"
+                },
+                "pattern": "++H +  FF+ + H SHL+H  + +     P SS  F      +T+L H    L+ LH TV  +KA+",
+                "matchSeq": {
+                  "start": 244,
+                  "end": 305,
+                  "text": "LRHLVDVFFSCVPHASHLVHRPSFLASLLEPPSSTNF-----PSTSLLHAMCALASLHTTVPVIKAI"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 13,
+          "database": "TR",
+          "id": "A0AAE1U2Y6_9STOM",
+          "ac": "A0AAE1U2Y6",
+          "length": 244,
+          "description": "Uncharacterized protein OS=Petrolisthes manimaculis OX=1843537 GN=Pmani_021611 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 84,
+                "bits": 37.0,
+                "expectation": 2.5,
+                "identity": 40.3,
+                "positives": 53.2,
+                "gaps": 18,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 15,
+                  "end": 80,
+                  "text": "LSHLLHLDASIHPFRLPFSSKPFLLIPMSN----TTLPHTAWPLSFLHQTVSTLK---AVAVTHSLW----HLQIPV"
+                },
+                "pattern": "LSHL  L +S H F +P  S P+LL P S+     +LPH   PL F H  + +L     ++ THSL     HL IP+",
+                "matchSeq": {
+                  "start": 76,
+                  "end": 149,
+                  "text": "LSHLHPLTSSSHHFLIP--SPPYLLTPTSHYPLIYSLPHPITPL-FNHSLIPSLSHFLILSFTHSLIPSLPHLLIPL"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 14,
+          "database": "TR",
+          "id": "A0ABM4ELA5_9AVES",
+          "ac": "A0ABM4ELA5",
+          "length": 329,
+          "description": "Uncharacterized protein OS=Apteryx mantelli OX=2696672 GN=LOC106494841 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 84,
+                "bits": 37.0,
+                "expectation": 2.6,
+                "identity": 43.2,
+                "positives": 59.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 4,
+                  "end": 47,
+                  "text": "SLVFFFAVILHLSHLLHLDASIHPFRLPFSSKPFLLIPMSNTTL"
+                },
+                "pattern": "SL+ F +++L L   +HL +   PF LPF S P LL P S + L",
+                "matchSeq": {
+                  "start": 138,
+                  "end": 181,
+                  "text": "SLLLFLSLLLSLPASVHLPSLFLPFSLPFLSLPLLLSPFSPSLL"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 15,
+          "database": "TR",
+          "id": "A0A0F8B5S2_CERFI",
+          "ac": "A0A0F8B5S2",
+          "length": 774,
+          "description": "DNA replication checkpoint protein tel2 OS=Ceratocystis fimbriata f. sp. platani OX=88771 GN=tel2 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 84,
+                "bits": 37.0,
+                "expectation": 2.9,
+                "identity": 37.1,
+                "positives": 45.7,
+                "gaps": 23,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 7,
+                  "end": 74,
+                  "text": "FFFAVILHLSHLLHLDASIHPFRLPFSSKPFLLIPMSNT--TLPHTAWPLSFLHQTVSTLKAVAVTHSLW"
+                },
+                "pattern": "FFF +  HL H +H+ AS+      FS  PFLL   + T   L H A P        STL    +T  LW",
+                "matchSeq": {
+                  "start": 618,
+                  "end": 673,
+                  "text": "FFFPLTAHLQHAIHIRASV------FSQHPFLLATAAKTLAILLHAAGP--------STLALPQMTTELW"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 16,
+          "database": "TR",
+          "id": "A0A2C5WZ33_9PEZI",
+          "ac": "A0A2C5WZ33",
+          "length": 998,
+          "description": "DNA replication checkpoint protein tel2 OS=Ceratocystis fimbriata CBS 114723 OX=1035309 GN=tel2 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 84,
+                "bits": 37.0,
+                "expectation": 2.9,
+                "identity": 37.1,
+                "positives": 45.7,
+                "gaps": 23,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 7,
+                  "end": 74,
+                  "text": "FFFAVILHLSHLLHLDASIHPFRLPFSSKPFLLIPMSNT--TLPHTAWPLSFLHQTVSTLKAVAVTHSLW"
+                },
+                "pattern": "FFF +  HL H +H+ AS+      FS  PFLL   + T   L H A P        STL    +T  LW",
+                "matchSeq": {
+                  "start": 842,
+                  "end": 897,
+                  "text": "FFFPLTAHLQHAIHIRASV------FSQHPFLLATAAKTLAILLHAAGP--------STLALPQMTTELW"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 17,
+          "database": "TR",
+          "id": "A0ABR3Z2M3_9PEZI",
+          "ac": "A0ABR3Z2M3",
+          "length": 998,
+          "description": "Telomere binding protein OS=Ceratocystis pirilliformis OX=259994 GN=TEL2 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 84,
+                "bits": 37.0,
+                "expectation": 2.9,
+                "identity": 37.1,
+                "positives": 45.7,
+                "gaps": 23,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 7,
+                  "end": 74,
+                  "text": "FFFAVILHLSHLLHLDASIHPFRLPFSSKPFLLIPMSNT--TLPHTAWPLSFLHQTVSTLKAVAVTHSLW"
+                },
+                "pattern": "FFF +  HL H +H+ AS+      FS  PFLL   + T   L H A P        STL    +T  LW",
+                "matchSeq": {
+                  "start": 842,
+                  "end": 897,
+                  "text": "FFFPLTAHLQHAIHIRASV------FSQHPFLLATAAKTLAILLHAAGP--------STLALPQMTAELW"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 18,
+          "database": "TR",
+          "id": "A0ABR4MB05_9PEZI",
+          "ac": "A0ABR4MB05",
+          "length": 998,
+          "description": "Telomere length regulation protein OS=Ceratocystis lukuohia OX=2019550 GN=HOO65_080400 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 84,
+                "bits": 37.0,
+                "expectation": 2.9,
+                "identity": 37.1,
+                "positives": 45.7,
+                "gaps": 23,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 7,
+                  "end": 74,
+                  "text": "FFFAVILHLSHLLHLDASIHPFRLPFSSKPFLLIPMSNT--TLPHTAWPLSFLHQTVSTLKAVAVTHSLW"
+                },
+                "pattern": "FFF +  HL H +H+ AS+      FS  PFLL   + T   L H A P        STL    +T  LW",
+                "matchSeq": {
+                  "start": 842,
+                  "end": 897,
+                  "text": "FFFPLTAHLQHAIHIRASV------FSQHPFLLATAAKTLAILLHAAGP--------STLALPQMTTELW"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 19,
+          "database": "TR",
+          "id": "A0A151T602_CAJCA",
+          "ac": "A0A151T602",
+          "length": 335,
+          "description": "HMA domain-containing protein OS=Cajanus cajan OX=3821 GN=KK1_016993 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 83,
+                "bits": 36.6,
+                "expectation": 3.6,
+                "identity": 25.9,
+                "positives": 43.2,
+                "gaps": 14,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 17,
+                  "end": 92,
+                  "text": "HLLHLDASIHPFRLPFSSKPFLLIPMSNTTLPH-----TAWPLSFLHQTVSTLKAVAVTHSLWHLQIPVDCQACNRKSKKI"
+                },
+                "pattern": "H  H    ++P   P S       P SN+ +P      T+  LS +      L +  + +  W L++ + C+ C RK KK+",
+                "matchSeq": {
+                  "start": 33,
+                  "end": 107,
+                  "text": "HSWHFPFFLYPTHTPSS------FPPSNSPIPSIFHSTTSTSLSLMDAKPPQLASQPLNYQTWFLKVSIHCEGCRRKVKKV"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 20,
+          "database": "TR",
+          "id": "A0ACG4MMZ2_9ASTR",
+          "ac": "A0ACG4MMZ2",
+          "length": 169,
+          "description": "GTP binding domain, P-loop containing nucleoside triphosphate hydrolase OS=Helianthus anomalus OX=73274 GN=Hanom_Chr02g00141671 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 82,
+                "bits": 36.2,
+                "expectation": 3.8,
+                "identity": 31.3,
+                "positives": 49.4,
+                "gaps": 10,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 17,
+                  "end": 92,
+                  "text": "HLLHLDASIHPFRLPFSSKPFLLIPMSNTTLPHTAWPLSFLHQTVSTLKAVAVTHSLWHLQ-------IPVDCQACNRKSKKI"
+                },
+                "pattern": "H +H  +S    RL FSSKP  L+ +S  + P T+        ++ TL+ +++T    HLQ       IP D + C+ K  +I",
+                "matchSeq": {
+                  "start": 10,
+                  "end": 91,
+                  "text": "HPIHHHSSYLFTRLLFSSKPKTLLILSALSSPQTSLSHFSTTSSLETLQDISITEQT-HLQIAQEKLFIPPDTEICSEKGPRI"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 21,
+          "database": "TR",
+          "id": "A0A0L0NGF9_TOLOC",
+          "ac": "A0A0L0NGF9",
+          "length": 680,
+          "description": "Uncharacterized protein OS=Tolypocladium ophioglossoides (strain CBS 100239) OX=1163406 GN=TOPH_02474 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 83,
+                "bits": 36.6,
+                "expectation": 3.9,
+                "identity": 39.0,
+                "positives": 61.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 9,
+                  "end": 49,
+                  "text": "FAVILHLSHLLHLDASIHPFRLPFSSKPFLLIPMSNTTLPH"
+                },
+                "pattern": "+A I+++SHL    ++  P R P  S P +L P+S+T  PH",
+                "matchSeq": {
+                  "start": 579,
+                  "end": 619,
+                  "text": "YATIINMSHLSARRSATRPARAPAVSSPVVLAPLSSTNQPH"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 22,
+          "database": "TR",
+          "id": "A0ACS2P036_9PEZI",
+          "ac": "A0ACS2P036",
+          "length": 826,
+          "description": "Uncharacterized protein OS=Berkeleyomyces rouxiae OX=2035830 GN=BROUX41_006392 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 83,
+                "bits": 36.6,
+                "expectation": 3.9,
+                "identity": 37.5,
+                "positives": 45.8,
+                "gaps": 22,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 7,
+                  "end": 76,
+                  "text": "FFFAVILHLSHLLHLDASIHPFRLPFSSKPFLLIP--MSNTTLPHTAWPLSFLHQTVSTLKAVAVTHSLWHL"
+                },
+                "pattern": "FFF +  HL H +H+ AS+      FS  PFLL     + T L H A P        STL    +T  LW L",
+                "matchSeq": {
+                  "start": 670,
+                  "end": 727,
+                  "text": "FFFPLTAHLQHAVHIRASV------FSQHPFLLATALKTLTILLHAAGP--------STLALPQMTAELWDL"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 23,
+          "database": "TR",
+          "id": "A0AAE1BQ44_PETCI",
+          "ac": "A0AAE1BQ44",
+          "length": 203,
+          "description": "Uncharacterized protein (Fragment) OS=Petrolisthes cinctipes OX=88211 GN=Pcinc_039091 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 82,
+                "bits": 36.2,
+                "expectation": 4.4,
+                "identity": 36.8,
+                "positives": 47.1,
+                "gaps": 4,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 9,
+                  "end": 73,
+                  "text": "FAVILHLSHLLHLDASI--HPFRLPFSSKPFLL-IPMSNTTLPHTAWPLSFLHQTVSTLKAVAVTHSL"
+                },
+                "pattern": "F+  LHL HL H+  S    P  +  SS P LL  P S+T LPH    L  L  ++  L    + H L",
+                "matchSeq": {
+                  "start": 122,
+                  "end": 189,
+                  "text": "FSTSLHLPHLTHIPTSFPTSPHHISTSSLPHLLTFPTSSTPLPHLPPRLPHLSTSLLHLSPTFLPHLL"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 24,
+          "database": "TR",
+          "id": "A0A0C2XBC4_AMAMK",
+          "ac": "A0A0C2XBC4",
+          "length": 430,
+          "description": "RRM domain-containing protein OS=Amanita muscaria (strain Koide BX008) OX=946122 GN=M378DRAFT_155318 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 81,
+                "bits": 35.8,
+                "expectation": 7.0,
+                "identity": 42.3,
+                "positives": 55.8,
+                "gaps": 4,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 14,
+                  "end": 65,
+                  "text": "HLSHLLHLDASIHPFRLPFSSKPFLLIPMSNTTLPHTAWPLSFLHQTVSTLK"
+                },
+                "pattern": "H+S LLH   SI  F LPFSS      P+ ++  P T+  LSFL ++  T K",
+                "matchSeq": {
+                  "start": 88,
+                  "end": 137,
+                  "text": "HVSTLLHRATSIRNFNLPFSSPHLPTTPVKDS--PRTSSRLSFLSKSSRTSK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 25,
+          "database": "TR",
+          "id": "A0A251VHK3_HELAN",
+          "ac": "A0A251VHK3",
+          "length": 311,
+          "description": "GTP-binding protein, ribosome biogenesis, YsxC OS=Helianthus annuus OX=4232 GN=HannXRQ_Chr02g0048051 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 80,
+                "bits": 35.4,
+                "expectation": 9.1,
+                "identity": 31.3,
+                "positives": 49.4,
+                "gaps": 10,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 17,
+                  "end": 92,
+                  "text": "HLLHLDASIHPFRLPFSSKPFLLIPMSNTTLPHTAWPLSFLHQTVSTLKAVAVTHSLWHLQ-------IPVDCQACNRKSKKI"
+                },
+                "pattern": "H +H  +S    RL FSSKP  L+ +S  + P T+        ++ TL+ +++T    HLQ       IP D + C+ K  +I",
+                "matchSeq": {
+                  "start": 10,
+                  "end": 91,
+                  "text": "HPIHHHSSSLFTRLLFSSKPKTLLIISALSSPQTSLSHFSTTSSLETLQDISITEQT-HLQIAQEKLFIPPDTEICSEKGPRI"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 26,
+          "database": "TR",
+          "id": "A0A8J4RFN6_9ROSI",
+          "ac": "A0A8J4RFN6",
+          "length": 415,
+          "description": "Casein kinase II subunit alpha OS=Castanea mollissima OX=60419 GN=CMV_004344 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 80,
+                "bits": 35.4,
+                "expectation": 9.5,
+                "identity": 42.0,
+                "positives": 56.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 50,
+                  "text": "MQHSLVFFFAVILHLSHLLHLDASIHPFRLPFSSKPFLLIPMSNTTLPHT"
+                },
+                "pattern": "+QH      AV+L LS LL L  ++  FR+P +  P L  P S+  LPHT",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 54,
+                  "text": "LQHPNTNNPAVLLLLSRLLLLLCALLAFRVPVAHPPILRTPHSHHLLPHT"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

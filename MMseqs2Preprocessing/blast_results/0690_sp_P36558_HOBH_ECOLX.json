@@ -1,0 +1,90 @@
+{
+  "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "http://www.ebi.ac.uk/Tools/common/schema/ApplicationResult.xsd",
+  "Header": {
+    "program": {
+      "name": "blastp",
+      "version": "BLASTP 2.16.0+"
+    },
+    "commandLine": {
+      "command": "singularity exec $APPBIN/singularity/ncbiblast:2.16.0 /ncbiblast/bin/blastp -db \"uniprotkb\" -query ncbiblast-R20261113-200955-0626-88099437-p1m.sequence  -num_threads 32 -outfmt 11 -out ncbiblast-R20261113-200955-0626-88099437-p1m.archive -seg no -comp_based_stats F"
+    },
+    "parameters": {
+      "sequences": {
+        "total": 1,
+        "sequence": [
+          {
+            "number": 1,
+            "name": "sp|P36558|HOBH_ECOLX",
+            "type": "PROTEIN",
+            "length": 175
+          }
+        ]
+      },
+      "databases": {
+        "total": 1,
+        "sequences": 154263579,
+        "letters": 60059520377,
+        "database": [
+          {
+            "number": 1,
+            "name": "uniprotkb",
+            "type": "PROTEIN",
+            "created": "2026-11-02T10:56:00+00:00"
+          }
+        ]
+      },
+      "expectationUpper": 10.0,
+      "filter": "F",
+      "gapExtension": 1.0,
+      "gapOpen": 11.0,
+      "matrix": "BLOSUM62"
+    },
+    "timeInfo": {
+      "start": "2026-11-13T20:09:55+00:00",
+      "end": "2026-11-13T20:13:46+00:00",
+      "search": "P0Y0M0DT0H0M231.000S"
+    }
+  },
+  "SequenceSimilaritySearchResult": {
+    "hits": {
+      "total": 1,
+      "hit": [
+        {
+          "number": 1,
+          "database": "SP",
+          "id": "HOBH_ECOLX",
+          "ac": "P36558",
+          "length": 175,
+          "description": "Putative uncharacterized protein HobH OS=Escherichia coli OX=562 GN=hobH PE=5 SV=2",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 971,
+                "bits": 378.6,
+                "expectation": 3.6e-133,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 175,
+                  "text": "MRIPTSADIACGGNIIIRIAIKNSDIFILQPLRFCILPWFIARKRSPDSCWWQEYENYPPAFLKPFLFSSGYDQSQRRSRHRAYMHINQLASDLFWNAEFIPAIVHFFPEHRIFQIIFAFWREGFFAAPEARTGKKYRVIDIKPHRHCGTALRGYFQFVRPKPNEWVPVQQAWQR"
+                },
+                "pattern": "MRIPTSADIACGGNIIIRIAIKNSDIFILQPLRFCILPWFIARKRSPDSCWWQEYENYPPAFLKPFLFSSGYDQSQRRSRHRAYMHINQLASDLFWNAEFIPAIVHFFPEHRIFQIIFAFWREGFFAAPEARTGKKYRVIDIKPHRHCGTALRGYFQFVRPKPNEWVPVQQAWQR",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 175,
+                  "text": "MRIPTSADIACGGNIIIRIAIKNSDIFILQPLRFCILPWFIARKRSPDSCWWQEYENYPPAFLKPFLFSSGYDQSQRRSRHRAYMHINQLASDLFWNAEFIPAIVHFFPEHRIFQIIFAFWREGFFAAPEARTGKKYRVIDIKPHRHCGTALRGYFQFVRPKPNEWVPVQQAWQR"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

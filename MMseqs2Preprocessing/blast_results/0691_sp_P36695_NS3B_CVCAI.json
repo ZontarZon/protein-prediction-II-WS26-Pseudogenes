@@ -1,0 +1,4745 @@
+{
+  "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "http://www.ebi.ac.uk/Tools/common/schema/ApplicationResult.xsd",
+  "Header": {
+    "program": {
+      "name": "blastp",
+      "version": "BLASTP 2.16.0+"
+    },
+    "commandLine": {
+      "command": "singularity exec $APPBIN/singularity/ncbiblast:2.16.0 /ncbiblast/bin/blastp -db \"uniprotkb\" -query ncbiblast-R20261113-201007-0950-54599561-p1m.sequence  -num_threads 32 -outfmt 11 -out ncbiblast-R20261113-201007-0950-54599561-p1m.archive -seg no -comp_based_stats F"
+    },
+    "parameters": {
+      "sequences": {
+        "total": 1,
+        "sequence": [
+          {
+            "number": 1,
+            "name": "sp|P36695|NS3B_CVCAI",
+            "type": "PROTEIN",
+            "length": 31
+          }
+        ]
+      },
+      "databases": {
+        "total": 1,
+        "sequences": 154263579,
+        "letters": 60059520377,
+        "database": [
+          {
+            "number": 1,
+            "name": "uniprotkb",
+            "type": "PROTEIN",
+            "created": "2026-11-02T10:56:00+00:00"
+          }
+        ]
+      },
+      "expectationUpper": 10.0,
+      "filter": "F",
+      "gapExtension": 1.0,
+      "gapOpen": 11.0,
+      "matrix": "BLOSUM62"
+    },
+    "timeInfo": {
+      "start": "2026-11-13T20:10:07+00:00",
+      "end": "2026-11-13T20:11:21+00:00",
+      "search": "P0Y0M0DT0H0M74.000S"
+    }
+  },
+  "SequenceSimilaritySearchResult": {
+    "hits": {
+      "total": 134,
+      "hit": [
+        {
+          "number": 1,
+          "database": "SP",
+          "id": "NS3B_CVCAI",
+          "ac": "P36695",
+          "length": 31,
+          "description": "Putative truncated non-structural protein 3b OS=Canine coronavirus (strain Insavc-1) OX=36391 GN=3b PE=5 SV=2",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 159,
+                "bits": 65.9,
+                "expectation": 9.4e-14,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 2,
+          "database": "TR",
+          "id": "S6BFJ8_9ALPC",
+          "ac": "S6BFJ8",
+          "length": 144,
+          "description": "Nonstructural protein 3c OS=Canine coronavirus OX=11153 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 153,
+                "bits": 63.5,
+                "expectation": 1e-11,
+                "identity": 96.8,
+                "positives": 96.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNHVIVNNTANVHH Q",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHIQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 3,
+          "database": "TR",
+          "id": "Q89695_TGEV",
+          "ac": "Q89695",
+          "length": 63,
+          "description": "ORF 3-1 OS=Porcine respiratory coronavirus OX=11146 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 147,
+                "bits": 61.2,
+                "expectation": 1.2e-11,
+                "identity": 93.5,
+                "positives": 93.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLS VIVSNH IVNNTANVHHTQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSLVIVSNHSIVNNTANVHHTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 4,
+          "database": "TR",
+          "id": "Q9QEV7_TGEV",
+          "ac": "Q9QEV7",
+          "length": 178,
+          "description": "Non-structural protein 3b OS=Porcine respiratory coronavirus OX=11146 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 153,
+                "bits": 63.5,
+                "expectation": 1.9e-11,
+                "identity": 96.8,
+                "positives": 96.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNH IVNNTANVHHTQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHSIVNNTANVHHTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 5,
+          "database": "TR",
+          "id": "S6B8Y2_9ALPC",
+          "ac": "S6B8Y2",
+          "length": 110,
+          "description": "Nonstructural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 148,
+                "bits": 61.6,
+                "expectation": 2.7e-11,
+                "identity": 93.5,
+                "positives": 93.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNHVIVNNT NVHH Q",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTENVHHIQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 6,
+          "database": "TR",
+          "id": "Q84959_TGEV",
+          "ac": "Q84959",
+          "length": 205,
+          "description": "ORF 3-1 gene OS=Porcine respiratory coronavirus OX=11146 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 153,
+                "bits": 63.5,
+                "expectation": 2.9e-11,
+                "identity": 96.8,
+                "positives": 96.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNH IVNNTANVHHTQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHSIVNNTANVHHTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 7,
+          "database": "TR",
+          "id": "Q0PL11_TGEV",
+          "ac": "Q0PL11",
+          "length": 205,
+          "description": "Non-structural protein 3b OS=Porcine respiratory coronavirus ISU-1 OX=398815 GN=138.4 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 153,
+                "bits": 63.5,
+                "expectation": 2.9e-11,
+                "identity": 96.8,
+                "positives": 96.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNH IVNNTANVHHTQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHSIVNNTANVHHTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 8,
+          "database": "SP",
+          "id": "NS3B_FIPV",
+          "ac": "P0C545",
+          "length": 40,
+          "description": "Putative truncated non-structural protein 3b OS=Feline coronavirus (strain FIPV WSU-79/1146) OX=33734 GN=3b PE=5 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 143,
+                "bits": 59.7,
+                "expectation": 3e-11,
+                "identity": 93.5,
+                "positives": 93.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIV NHVIVNNTANVH TQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVINHVIVNNTANVHTTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 9,
+          "database": "TR",
+          "id": "A1DS42_9ALPC",
+          "ac": "A1DS42",
+          "length": 136,
+          "description": "Non-structural protein 3b OS=Canine coronavirus OX=11153 GN=3b PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 149,
+                "bits": 62.0,
+                "expectation": 3.4e-11,
+                "identity": 93.5,
+                "positives": 93.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNHV VNNTANVHH Q",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVFVNNTANVHHIQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 10,
+          "database": "TR",
+          "id": "Q9QEV6_TGEV",
+          "ac": "Q9QEV6",
+          "length": 239,
+          "description": "Non-structural protein 3b OS=Porcine respiratory coronavirus OX=11146 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 153,
+                "bits": 63.5,
+                "expectation": 4.4e-11,
+                "identity": 96.8,
+                "positives": 96.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNH IVNNTANVHHTQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHSIVNNTANVHHTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 11,
+          "database": "TR",
+          "id": "Q9QEV8_TGEV",
+          "ac": "Q9QEV8",
+          "length": 244,
+          "description": "Non-structural protein 3b OS=Transmissible gastroenteritis virus OX=11149 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 153,
+                "bits": 63.5,
+                "expectation": 4.6e-11,
+                "identity": 96.8,
+                "positives": 96.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNH IVNNTANVHHTQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHSIVNNTANVHHTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 12,
+          "database": "TR",
+          "id": "Q84958_TGEV",
+          "ac": "Q84958",
+          "length": 244,
+          "description": "ORF 3b gene OS=Porcine respiratory coronavirus OX=11146 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 153,
+                "bits": 63.5,
+                "expectation": 4.6e-11,
+                "identity": 96.8,
+                "positives": 96.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNH IVNNTANVHHTQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHSIVNNTANVHHTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 13,
+          "database": "TR",
+          "id": "A0A0K1RLL8_TGEV",
+          "ac": "A0A0K1RLL8",
+          "length": 251,
+          "description": "Non-structural protein 3b OS=Porcine respiratory coronavirus OX=11146 GN=ORF3b PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 153,
+                "bits": 63.5,
+                "expectation": 4.9e-11,
+                "identity": 96.8,
+                "positives": 96.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNH IVNNTANVHHTQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHSIVNNTANVHHTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 14,
+          "database": "TR",
+          "id": "A0A6M3YC45_9ALPC",
+          "ac": "A0A6M3YC45",
+          "length": 244,
+          "description": "3c protein OS=Canine coronavirus OX=11153 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 150,
+                "bits": 62.4,
+                "expectation": 1.2e-10,
+                "identity": 96.8,
+                "positives": 96.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNHVIVNNTANVH TQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHSTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 15,
+          "database": "TR",
+          "id": "A0A6M3YAY5_9ALPC",
+          "ac": "A0A6M3YAY5",
+          "length": 244,
+          "description": "3c protein OS=Canine coronavirus OX=11153 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 150,
+                "bits": 62.4,
+                "expectation": 1.2e-10,
+                "identity": 96.8,
+                "positives": 96.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNHVIVNNTANVH TQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHSTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 16,
+          "database": "TR",
+          "id": "A0A1D8ELQ9_9ALPC",
+          "ac": "A0A1D8ELQ9",
+          "length": 244,
+          "description": "Non-structural protein 3b OS=Swine enteric coronavirus OX=1766554 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 150,
+                "bits": 62.4,
+                "expectation": 1.2e-10,
+                "identity": 93.5,
+                "positives": 96.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSF+IVSNH IVNNTANVHHTQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFLIVSNHSIVNNTANVHHTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 17,
+          "database": "TR",
+          "id": "G8J7G7_9ALPC",
+          "ac": "G8J7G7",
+          "length": 244,
+          "description": "Non-structural protein 3c OS=Canine coronavirus OX=11153 GN=NS3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 150,
+                "bits": 62.4,
+                "expectation": 1.2e-10,
+                "identity": 96.8,
+                "positives": 96.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNHVIVNNTANVH TQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHFTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 18,
+          "database": "TR",
+          "id": "F6M1R2_9ALPC",
+          "ac": "F6M1R2",
+          "length": 244,
+          "description": "Nsp3c OS=Canine coronavirus OX=11153 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 150,
+                "bits": 62.4,
+                "expectation": 1.2e-10,
+                "identity": 96.8,
+                "positives": 96.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNHVIVNNTANVH TQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHSTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 19,
+          "database": "TR",
+          "id": "E7E038_9ALPC",
+          "ac": "E7E038",
+          "length": 244,
+          "description": "Nonstructural protein 3c OS=Canine coronavirus OX=11153 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 150,
+                "bits": 62.4,
+                "expectation": 1.2e-10,
+                "identity": 96.8,
+                "positives": 96.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNHVIVNNTANVH TQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHSTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 20,
+          "database": "TR",
+          "id": "E7E029_9ALPC",
+          "ac": "E7E029",
+          "length": 244,
+          "description": "Nonstructural protein 3c OS=Canine coronavirus OX=11153 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 150,
+                "bits": 62.4,
+                "expectation": 1.2e-10,
+                "identity": 96.8,
+                "positives": 96.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNHVIVNNTANVH TQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHSTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 21,
+          "database": "TR",
+          "id": "B7T4C0_9ALPC",
+          "ac": "B7T4C0",
+          "length": 244,
+          "description": "Nonstructural protein 3c OS=Canine coronavirus OX=11153 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 150,
+                "bits": 62.4,
+                "expectation": 1.2e-10,
+                "identity": 96.8,
+                "positives": 96.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNHVIVNNTANVH TQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHSTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 22,
+          "database": "TR",
+          "id": "B7T4B1_9ALPC",
+          "ac": "B7T4B1",
+          "length": 244,
+          "description": "Nonstructural protein 3c OS=Canine coronavirus OX=11153 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 150,
+                "bits": 62.4,
+                "expectation": 1.2e-10,
+                "identity": 96.8,
+                "positives": 96.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNHVIVNNTANVH TQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHSTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 23,
+          "database": "TR",
+          "id": "A0A0U2U3A1_9ALPC",
+          "ac": "A0A0U2U3A1",
+          "length": 244,
+          "description": "Non-structural protein 3b OS=Swine enteric coronavirus OX=1766554 GN=gp5 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 150,
+                "bits": 62.4,
+                "expectation": 1.2e-10,
+                "identity": 93.5,
+                "positives": 96.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSF+IVSNH IVNNTANVHHTQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFLIVSNHSIVNNTANVHHTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 24,
+          "database": "TR",
+          "id": "Q9YRA6_TGEV",
+          "ac": "Q9YRA6",
+          "length": 244,
+          "description": "Non-structural protein 3b OS=Transmissible gastroenteritis virus OX=11149 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 148,
+                "bits": 61.6,
+                "expectation": 2.4e-10,
+                "identity": 93.5,
+                "positives": 96.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNH IV+NTANVHHTQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHSIVSNTANVHHTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 25,
+          "database": "TR",
+          "id": "Q76WT3_TGEV",
+          "ac": "Q76WT3",
+          "length": 244,
+          "description": "ORF-3 OS=Porcine respiratory coronavirus OX=11146 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 147,
+                "bits": 61.2,
+                "expectation": 3.4e-10,
+                "identity": 93.5,
+                "positives": 93.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNH IVNNTANVHH Q",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHPIVNNTANVHHIQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 26,
+          "database": "TR",
+          "id": "Q0PKZ3_CVPPU",
+          "ac": "Q0PKZ3",
+          "length": 244,
+          "description": "Non-structural protein 3c OS=TGEV virulent Purdue OX=398812 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 147,
+                "bits": 61.2,
+                "expectation": 3.4e-10,
+                "identity": 93.5,
+                "positives": 93.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNH IVNNTANVHH Q",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHSIVNNTANVHHIQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 27,
+          "database": "SP",
+          "id": "NS3B_CVPRM",
+          "ac": "P24414",
+          "length": 244,
+          "description": "Non-structural protein 3b OS=Porcine respiratory coronavirus (strain RM4) OX=11148 GN=3b PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 147,
+                "bits": 61.2,
+                "expectation": 3.4e-10,
+                "identity": 93.5,
+                "positives": 93.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNH IVNNTANVHH Q",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHPIVNNTANVHHIQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 28,
+          "database": "SP",
+          "id": "NS3B_CVPFS",
+          "ac": "P22656",
+          "length": 244,
+          "description": "Non-structural protein 3b OS=Porcine transmissible gastroenteritis coronavirus (strain FS772/70) OX=11150 GN=3b PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 147,
+                "bits": 61.2,
+                "expectation": 3.4e-10,
+                "identity": 93.5,
+                "positives": 93.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNH IVNNTANVHH Q",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHSIVNNTANVHHIQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 29,
+          "database": "TR",
+          "id": "A0A6M3YB12_9ALPC",
+          "ac": "A0A6M3YB12",
+          "length": 244,
+          "description": "3c protein OS=Canine coronavirus OX=11153 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 146,
+                "bits": 60.8,
+                "expectation": 4.7e-10,
+                "identity": 93.5,
+                "positives": 93.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNHVI NNTANVH TQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIANNTANVHSTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 30,
+          "database": "TR",
+          "id": "A0A6M3YAQ2_9ALPC",
+          "ac": "A0A6M3YAQ2",
+          "length": 244,
+          "description": "3c protein OS=Canine coronavirus OX=11153 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 146,
+                "bits": 60.8,
+                "expectation": 4.7e-10,
+                "identity": 93.5,
+                "positives": 93.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNHVI NNTANVH TQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIANNTANVHSTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 31,
+          "database": "TR",
+          "id": "S6BUL5_9ALPC",
+          "ac": "S6BUL5",
+          "length": 244,
+          "description": "Nonstructural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 144,
+                "bits": 60.1,
+                "expectation": 9e-10,
+                "identity": 90.3,
+                "positives": 90.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNT SFVIVSNHVIVNNT NVHH Q",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTFSFVIVSNHVIVNNTENVHHIQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 32,
+          "database": "TR",
+          "id": "Q88512_TGEV",
+          "ac": "Q88512",
+          "length": 244,
+          "description": "ORF-3b OS=Transmissible gastroenteritis virus OX=11149 GN=ORF-3b PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 144,
+                "bits": 60.1,
+                "expectation": 9e-10,
+                "identity": 90.3,
+                "positives": 93.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIV+NH IVNNTANVHH Q",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVTNHSIVNNTANVHHIQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 33,
+          "database": "TR",
+          "id": "Q0ZVX3_9ALPC",
+          "ac": "Q0ZVX3",
+          "length": 244,
+          "description": "Non-structural protein 3c OS=Canine coronavirus OX=11153 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 144,
+                "bits": 60.1,
+                "expectation": 9e-10,
+                "identity": 93.5,
+                "positives": 93.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNHVIVNNTANVH  Q",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHSIQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 34,
+          "database": "TR",
+          "id": "B7T064_9ALPC",
+          "ac": "B7T064",
+          "length": 244,
+          "description": "Nsp 3c OS=Canine coronavirus OX=11153 GN=ORF3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 144,
+                "bits": 60.1,
+                "expectation": 9e-10,
+                "identity": 93.5,
+                "positives": 93.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNHVIVNNTANVH  Q",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHSIQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 35,
+          "database": "TR",
+          "id": "Q85084_TGEV",
+          "ac": "Q85084",
+          "length": 244,
+          "description": "ORF 3-1 OS=Transmissible gastroenteritis virus OX=11149 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 143,
+                "bits": 59.7,
+                "expectation": 1.3e-09,
+                "identity": 96.6,
+                "positives": 96.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 29,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHH"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNH IVNNTANVHH",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 29,
+                  "text": "MIGGLFLNTLSFVIVSNHSIVNNTANVHH"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 36,
+          "database": "TR",
+          "id": "Q0PL28_CVPMI",
+          "ac": "Q0PL28",
+          "length": 244,
+          "description": "Non-structural protein 3b OS=TGEV Miller M6 OX=398809 GN=151.5 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 143,
+                "bits": 59.7,
+                "expectation": 1.3e-09,
+                "identity": 96.6,
+                "positives": 96.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 29,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHH"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNH IVNNTANVHH",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 29,
+                  "text": "MIGGLFLNTLSFVIVSNHSIVNNTANVHH"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 37,
+          "database": "TR",
+          "id": "C0LLN8_TGEV",
+          "ac": "C0LLN8",
+          "length": 244,
+          "description": "Non-structural protein 3b OS=Transmissible gastroenteritis virus OX=11149 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 143,
+                "bits": 59.7,
+                "expectation": 1.3e-09,
+                "identity": 96.6,
+                "positives": 96.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 29,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHH"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNH IVNNTANVHH",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 29,
+                  "text": "MIGGLFLNTLSFVIVSNHSIVNNTANVHH"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 38,
+          "database": "TR",
+          "id": "Q0PL02_CVPPU",
+          "ac": "Q0PL02",
+          "length": 244,
+          "description": "Non-structural protein 3b OS=TGEV Purdue P115 OX=398811 GN=148.5 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 142,
+                "bits": 59.3,
+                "expectation": 1.7e-09,
+                "identity": 90.3,
+                "positives": 93.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFL+TLSFVIVSNH IVNNTANVHH Q",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLSTLSFVIVSNHSIVNNTANVHHIQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 39,
+          "database": "TR",
+          "id": "G3CI06_TGEV",
+          "ac": "G3CI06",
+          "length": 244,
+          "description": "Non-structural protein 3 OS=Transmissible gastroenteritis virus OX=11149 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 142,
+                "bits": 59.3,
+                "expectation": 1.7e-09,
+                "identity": 90.3,
+                "positives": 93.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFL+TLSFVIVSNH IVNNTANVHH Q",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLSTLSFVIVSNHSIVNNTANVHHIQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 40,
+          "database": "TR",
+          "id": "B7T074_9ALPC",
+          "ac": "B7T074",
+          "length": 244,
+          "description": "Nsp 3c OS=Canine coronavirus OX=11153 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 142,
+                "bits": 59.3,
+                "expectation": 1.7e-09,
+                "identity": 93.5,
+                "positives": 93.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNHVIVNNTANV  TQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVRSTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 41,
+          "database": "SP",
+          "id": "NS3B_CVPPU",
+          "ac": "P09047",
+          "length": 244,
+          "description": "Putative non-structural protein 3b OS=Porcine transmissible gastroenteritis coronavirus (strain Purdue) OX=11151 GN=3b PE=5 SV=2",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 142,
+                "bits": 59.3,
+                "expectation": 1.7e-09,
+                "identity": 90.3,
+                "positives": 93.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFL+TLSFVIVSNH IVNNTANVHH Q",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLSTLSFVIVSNHSIVNNTANVHHIQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 42,
+          "database": "TR",
+          "id": "I0B0R3_9ALPC",
+          "ac": "I0B0R3",
+          "length": 251,
+          "description": "Putative 3c protein OS=Feline coronavirus OX=12663 GN=ORF3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 142,
+                "bits": 59.3,
+                "expectation": 1.8e-09,
+                "identity": 87.1,
+                "positives": 90.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSF+I S HVIVNNTANVHH Q",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFIITSQHVIVNNTANVHHIQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 43,
+          "database": "SP",
+          "id": "NS3B_CVCBG",
+          "ac": "Q7T6T1",
+          "length": 250,
+          "description": "Non-structural protein 3b OS=Canine coronavirus (strain BGF10) OX=441619 GN=3b PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 137,
+                "bits": 57.4,
+                "expectation": 9.4e-09,
+                "identity": 93.5,
+                "positives": 93.5,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSFVIVSNHV VNNTANVHH Q",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 30,
+                  "text": "MIGGLFLNTLSFVIVSNHV-VNNTANVHHIQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 44,
+          "database": "TR",
+          "id": "A0A0K2BMQ8_9ALPC",
+          "ac": "A0A0K2BMQ8",
+          "length": 251,
+          "description": "Nonstructural protein OS=Alphacoronavirus 1 OX=693997 GN=ORF3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 136,
+                "bits": 57.0,
+                "expectation": 1.3e-08,
+                "identity": 83.9,
+                "positives": 87.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHTQ"
+                },
+                "pattern": "MIGGLFLNTLSF+I S HVIVN TANVHH Q",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MIGGLFLNTLSFIITSQHVIVNTTANVHHIQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 45,
+          "database": "TR",
+          "id": "A0A2Z6FAB8_9ALPC",
+          "ac": "A0A2Z6FAB8",
+          "length": 36,
+          "description": "Truncated non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 108,
+                "bits": 46.2,
+                "expectation": 6.2e-06,
+                "identity": 67.9,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HV+VNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVVVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 46,
+          "database": "TR",
+          "id": "A0A2Z6FAA9_9ALPC",
+          "ac": "A0A2Z6FAA9",
+          "length": 83,
+          "description": "Truncated non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 1.2e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 47,
+          "database": "TR",
+          "id": "A0A2Z6FAF7_9ALPC",
+          "ac": "A0A2Z6FAF7",
+          "length": 118,
+          "description": "Truncated non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 110,
+                "bits": 47.0,
+                "expectation": 1.7e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++   HVIVNNT++V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTKQHVIVNNTSHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 48,
+          "database": "TR",
+          "id": "A0A2Z6FAF9_9ALPC",
+          "ac": "A0A2Z6FAF9",
+          "length": 33,
+          "description": "Truncated non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 104,
+                "bits": 44.7,
+                "expectation": 2.4e-05,
+                "identity": 79.2,
+                "positives": 91.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 24,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNT"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 24,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNT"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 49,
+          "database": "TR",
+          "id": "A0A2Z6FAE8_9ALPC",
+          "ac": "A0A2Z6FAE8",
+          "length": 107,
+          "description": "Truncated non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 108,
+                "bits": 46.2,
+                "expectation": 2.7e-05,
+                "identity": 67.9,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HV+VNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVVVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 50,
+          "database": "TR",
+          "id": "A0A2Z6FAK1_9ALPC",
+          "ac": "A0A2Z6FAK1",
+          "length": 45,
+          "description": "Truncated non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 104,
+                "bits": 44.7,
+                "expectation": 3e-05,
+                "identity": 67.9,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVN+T +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNSTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 51,
+          "database": "TR",
+          "id": "A0A2Z6FAE4_9ALPC",
+          "ac": "A0A2Z6FAE4",
+          "length": 133,
+          "description": "Truncated non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 3.1e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 52,
+          "database": "TR",
+          "id": "D1LT89_9ALPC",
+          "ac": "D1LT89",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 111,
+                "bits": 47.4,
+                "expectation": 4e-05,
+                "identity": 67.9,
+                "positives": 85.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HV+ NNT +VH",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVVANNTPHVH"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 53,
+          "database": "TR",
+          "id": "D1LT82_9ALPC",
+          "ac": "D1LT82",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 111,
+                "bits": 47.4,
+                "expectation": 4e-05,
+                "identity": 71.4,
+                "positives": 92.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT++V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTSHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 54,
+          "database": "TR",
+          "id": "D1LT70_9ALPC",
+          "ac": "D1LT70",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 111,
+                "bits": 47.4,
+                "expectation": 4e-05,
+                "identity": 71.4,
+                "positives": 92.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT++V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTSHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 55,
+          "database": "TR",
+          "id": "A0A2Z6FAE0_9ALPC",
+          "ac": "A0A2Z6FAE0",
+          "length": 161,
+          "description": "Truncated non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 4.5e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 56,
+          "database": "TR",
+          "id": "A0A2Z6FAC0_9ALPC",
+          "ac": "A0A2Z6FAC0",
+          "length": 172,
+          "description": "Truncated non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 5e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 57,
+          "database": "TR",
+          "id": "A0A077JNF6_9ALPC",
+          "ac": "A0A077JNF6",
+          "length": 172,
+          "description": "Nonstructural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 5e-05,
+                "identity": 70.0,
+                "positives": 83.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 30,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHT"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V  T",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 30,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVVST"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 58,
+          "database": "TR",
+          "id": "D1LT48_9ALPC",
+          "ac": "D1LT48",
+          "length": 236,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 110,
+                "bits": 47.0,
+                "expectation": 5.5e-05,
+                "identity": 67.9,
+                "positives": 92.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HV+VNNT++V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVVVNNTSHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 59,
+          "database": "TR",
+          "id": "D1LT66_9ALPC",
+          "ac": "D1LT66",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 110,
+                "bits": 47.0,
+                "expectation": 5.5e-05,
+                "identity": 71.4,
+                "positives": 92.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ ++HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNHHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 60,
+          "database": "TR",
+          "id": "D1LT58_9ALPC",
+          "ac": "D1LT58",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 110,
+                "bits": 47.0,
+                "expectation": 5.5e-05,
+                "identity": 74.1,
+                "positives": 92.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 27,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANV"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT++V",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 27,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTSHV"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 61,
+          "database": "TR",
+          "id": "D1LT49_9ALPC",
+          "ac": "D1LT49",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 110,
+                "bits": 47.0,
+                "expectation": 5.5e-05,
+                "identity": 74.1,
+                "positives": 92.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 27,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANV"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT++V",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 27,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTSHV"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 62,
+          "database": "TR",
+          "id": "A0A2Z6FAA7_9ALPC",
+          "ac": "A0A2Z6FAA7",
+          "length": 111,
+          "description": "Truncated non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 106,
+                "bits": 45.4,
+                "expectation": 5.9e-05,
+                "identity": 71.4,
+                "positives": 85.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT  V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPYVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 63,
+          "database": "TR",
+          "id": "A0A2Z6FAB7_9ALPC",
+          "ac": "A0A2Z6FAB7",
+          "length": 93,
+          "description": "Truncated non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 105,
+                "bits": 45.1,
+                "expectation": 5.9e-05,
+                "identity": 67.9,
+                "positives": 85.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTL F++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLGFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 64,
+          "database": "TR",
+          "id": "A0A2Z6FAD8_9ALPC",
+          "ac": "A0A2Z6FAD8",
+          "length": 204,
+          "description": "Truncated non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 6.5e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 65,
+          "database": "TR",
+          "id": "A0A2Z6FAM9_9ALPC",
+          "ac": "A0A2Z6FAM9",
+          "length": 209,
+          "description": "Truncated non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 6.7e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 66,
+          "database": "TR",
+          "id": "A0A2Z6FAE2_9ALPC",
+          "ac": "A0A2Z6FAE2",
+          "length": 209,
+          "description": "Truncated non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 6.7e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 67,
+          "database": "TR",
+          "id": "D1LT87_9ALPC",
+          "ac": "D1LT87",
+          "length": 233,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 7.5e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 68,
+          "database": "TR",
+          "id": "A0A2Z6FAM1_9ALPC",
+          "ac": "A0A2Z6FAM1",
+          "length": 235,
+          "description": "Truncated non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 7.6e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 69,
+          "database": "TR",
+          "id": "A0A2Z6FAN7_9ALPC",
+          "ac": "A0A2Z6FAN7",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 7.6e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 70,
+          "database": "TR",
+          "id": "A0A2Z6FAL1_9ALPC",
+          "ac": "A0A2Z6FAL1",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 7.6e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 71,
+          "database": "TR",
+          "id": "A0A2Z6FAG0_9ALPC",
+          "ac": "A0A2Z6FAG0",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 7.6e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 72,
+          "database": "TR",
+          "id": "A0A2Z6FAF6_9ALPC",
+          "ac": "A0A2Z6FAF6",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 7.6e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 73,
+          "database": "TR",
+          "id": "A0A2Z6FAD2_9ALPC",
+          "ac": "A0A2Z6FAD2",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 7.6e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 74,
+          "database": "TR",
+          "id": "A0A2Z6FAC8_9ALPC",
+          "ac": "A0A2Z6FAC8",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 7.6e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 75,
+          "database": "TR",
+          "id": "A0A2Z6FAB4_9ALPC",
+          "ac": "A0A2Z6FAB4",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 7.6e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 76,
+          "database": "TR",
+          "id": "A0A2Z6FA98_9ALPC",
+          "ac": "A0A2Z6FA98",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 7.6e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 77,
+          "database": "TR",
+          "id": "A0A2Z6FA57_9ALPC",
+          "ac": "A0A2Z6FA57",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 7.6e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 78,
+          "database": "TR",
+          "id": "A0A2Z6FA42_9ALPC",
+          "ac": "A0A2Z6FA42",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 7.6e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 79,
+          "database": "TR",
+          "id": "A0A2Z6FA41_9ALPC",
+          "ac": "A0A2Z6FA41",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 7.6e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 80,
+          "database": "TR",
+          "id": "D1LT90_9ALPC",
+          "ac": "D1LT90",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 7.6e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 81,
+          "database": "TR",
+          "id": "D1LT86_9ALPC",
+          "ac": "D1LT86",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 7.6e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 82,
+          "database": "TR",
+          "id": "D1LT77_9ALPC",
+          "ac": "D1LT77",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 7.6e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 83,
+          "database": "TR",
+          "id": "D1LT76_9ALPC",
+          "ac": "D1LT76",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 7.6e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 84,
+          "database": "TR",
+          "id": "D1LT71_9ALPC",
+          "ac": "D1LT71",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 7.6e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 85,
+          "database": "TR",
+          "id": "D1LT69_9ALPC",
+          "ac": "D1LT69",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 7.6e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 86,
+          "database": "TR",
+          "id": "D1LT68_9ALPC",
+          "ac": "D1LT68",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 7.6e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 87,
+          "database": "TR",
+          "id": "D1LT64_9ALPC",
+          "ac": "D1LT64",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 7.6e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 88,
+          "database": "TR",
+          "id": "D1LT63_9ALPC",
+          "ac": "D1LT63",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 7.6e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 89,
+          "database": "TR",
+          "id": "D1LT59_9ALPC",
+          "ac": "D1LT59",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 7.6e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 90,
+          "database": "TR",
+          "id": "D1LT56_9ALPC",
+          "ac": "D1LT56",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 7.6e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 91,
+          "database": "TR",
+          "id": "D1LT54_9ALPC",
+          "ac": "D1LT54",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 7.6e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 92,
+          "database": "TR",
+          "id": "D1LT52_9ALPC",
+          "ac": "D1LT52",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 7.6e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 93,
+          "database": "TR",
+          "id": "D1LT51_9ALPC",
+          "ac": "D1LT51",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 7.6e-05,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 94,
+          "database": "TR",
+          "id": "A0A2Z6FAB9_9ALPC",
+          "ac": "A0A2Z6FAB9",
+          "length": 211,
+          "description": "Truncated non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 108,
+                "bits": 46.2,
+                "expectation": 9.4e-05,
+                "identity": 67.9,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HV+VNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVVVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 95,
+          "database": "TR",
+          "id": "A0A2Z6FAB2_9ALPC",
+          "ac": "A0A2Z6FAB2",
+          "length": 120,
+          "description": "Truncated non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 105,
+                "bits": 45.1,
+                "expectation": 9.7e-05,
+                "identity": 67.9,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVN T++V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNKTSHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 96,
+          "database": "TR",
+          "id": "D1LT88_9ALPC",
+          "ac": "D1LT88",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 108,
+                "bits": 46.2,
+                "expectation": 0.0001,
+                "identity": 74.1,
+                "positives": 88.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 27,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANV"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 27,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPHV"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 97,
+          "database": "TR",
+          "id": "D1LT80_9ALPC",
+          "ac": "D1LT80",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 108,
+                "bits": 46.2,
+                "expectation": 0.0001,
+                "identity": 67.9,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HV+VNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTTQHVVVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 98,
+          "database": "TR",
+          "id": "D1LT50_9ALPC",
+          "ac": "D1LT50",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 108,
+                "bits": 46.2,
+                "expectation": 0.0001,
+                "identity": 67.9,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HV+VNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVVVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 99,
+          "database": "TR",
+          "id": "A0A2Z6FAA8_9ALPC",
+          "ac": "A0A2Z6FAA8",
+          "length": 161,
+          "description": "Truncated non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 106,
+                "bits": 45.4,
+                "expectation": 0.00012,
+                "identity": 71.4,
+                "positives": 85.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT  V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPYVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 100,
+          "database": "TR",
+          "id": "A0A2Z6FAG1_9ALPC",
+          "ac": "A0A2Z6FAG1",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 107,
+                "bits": 45.8,
+                "expectation": 0.00014,
+                "identity": 67.9,
+                "positives": 85.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HV VN T++VH",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVTVNKTSHVH"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 101,
+          "database": "TR",
+          "id": "A0A2Z6FAD0_9ALPC",
+          "ac": "A0A2Z6FAD0",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 107,
+                "bits": 45.8,
+                "expectation": 0.00014,
+                "identity": 66.7,
+                "positives": 83.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 30,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVHHT"
+                },
+                "pattern": "MIGGLF+NTLSF++ + HVIVNNT +V  T",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 30,
+                  "text": "MIGGLFINTLSFIVTNQHVIVNNTPHVVST"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 102,
+          "database": "TR",
+          "id": "A0A2Z6FAB6_9ALPC",
+          "ac": "A0A2Z6FAB6",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 107,
+                "bits": 45.8,
+                "expectation": 0.00014,
+                "identity": 67.9,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVI NNT++V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIANNTSHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 103,
+          "database": "TR",
+          "id": "A0A2Z6FAD3_9ALPC",
+          "ac": "A0A2Z6FAD3",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 106,
+                "bits": 45.4,
+                "expectation": 0.0002,
+                "identity": 67.9,
+                "positives": 85.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT + +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTTHAN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 104,
+          "database": "TR",
+          "id": "A0A2Z6FAB0_9ALPC",
+          "ac": "A0A2Z6FAB0",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 106,
+                "bits": 45.4,
+                "expectation": 0.0002,
+                "identity": 71.4,
+                "positives": 85.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT  V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNTPYVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 105,
+          "database": "TR",
+          "id": "D1LT67_9ALPC",
+          "ac": "D1LT67",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 106,
+                "bits": 45.4,
+                "expectation": 0.0002,
+                "identity": 71.4,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVNNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 106,
+          "database": "TR",
+          "id": "D1LT55_9ALPC",
+          "ac": "D1LT55",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 106,
+                "bits": 45.4,
+                "expectation": 0.0002,
+                "identity": 64.3,
+                "positives": 82.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HV+ NNT + H",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVVANNTPHFH"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 107,
+          "database": "TR",
+          "id": "A0A2Z6FAC7_9ALPC",
+          "ac": "A0A2Z6FAC7",
+          "length": 133,
+          "description": "Truncated non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 103,
+                "bits": 44.3,
+                "expectation": 0.00024,
+                "identity": 64.3,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HV+VN+T +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNKHVVVNSTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 108,
+          "database": "TR",
+          "id": "A0A2Z6FAC3_9ALPC",
+          "ac": "A0A2Z6FAC3",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 105,
+                "bits": 45.1,
+                "expectation": 0.00027,
+                "identity": 67.9,
+                "positives": 85.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTL F++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLGFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 109,
+          "database": "TR",
+          "id": "D1LT91_9ALPC",
+          "ac": "D1LT91",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 105,
+                "bits": 45.1,
+                "expectation": 0.00027,
+                "identity": 67.9,
+                "positives": 85.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + H IVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHAIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 110,
+          "database": "TR",
+          "id": "D1LT83_9ALPC",
+          "ac": "D1LT83",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 105,
+                "bits": 45.1,
+                "expectation": 0.00027,
+                "identity": 67.9,
+                "positives": 85.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVI NNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIANNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 111,
+          "database": "TR",
+          "id": "D1LT79_9ALPC",
+          "ac": "D1LT79",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 105,
+                "bits": 45.1,
+                "expectation": 0.00027,
+                "identity": 67.9,
+                "positives": 85.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HV VNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNKHVFVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 112,
+          "database": "TR",
+          "id": "D1LT78_9ALPC",
+          "ac": "D1LT78",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 105,
+                "bits": 45.1,
+                "expectation": 0.00027,
+                "identity": 64.3,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNT+SF++++ HV VNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTVSFIVINKHVFVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 113,
+          "database": "TR",
+          "id": "D1LT62_9ALPC",
+          "ac": "D1LT62",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 105,
+                "bits": 45.1,
+                "expectation": 0.00027,
+                "identity": 67.9,
+                "positives": 85.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTL F++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLGFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 114,
+          "database": "TR",
+          "id": "D1LT60_9ALPC",
+          "ac": "D1LT60",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 105,
+                "bits": 45.1,
+                "expectation": 0.00027,
+                "identity": 67.9,
+                "positives": 85.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTL F++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLGFIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 115,
+          "database": "TR",
+          "id": "D1LT53_9ALPC",
+          "ac": "D1LT53",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 105,
+                "bits": 45.1,
+                "expectation": 0.00027,
+                "identity": 67.9,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HV+VNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVNNQHVVVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 116,
+          "database": "TR",
+          "id": "A0A2Z6FAC2_9ALPC",
+          "ac": "A0A2Z6FAC2",
+          "length": 239,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 105,
+                "bits": 45.1,
+                "expectation": 0.00028,
+                "identity": 64.3,
+                "positives": 85.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLF+NTLSF++   HV+VNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFINTLSFIVAKQHVVVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 117,
+          "database": "TR",
+          "id": "A0A2Z6FAB3_9ALPC",
+          "ac": "A0A2Z6FAB3",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 104,
+                "bits": 44.7,
+                "expectation": 0.00038,
+                "identity": 67.9,
+                "positives": 89.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVN+T +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNSTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 118,
+          "database": "TR",
+          "id": "D1LT85_9ALPC",
+          "ac": "D1LT85",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 104,
+                "bits": 44.7,
+                "expectation": 0.00038,
+                "identity": 79.2,
+                "positives": 91.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 24,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNT"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIVNNT",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 24,
+                  "text": "MIGGLFLNTLSFIVTNQHVIVNNT"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 119,
+          "database": "TR",
+          "id": "D1LT57_9ALPC",
+          "ac": "D1LT57",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 104,
+                "bits": 44.7,
+                "expectation": 0.00038,
+                "identity": 67.9,
+                "positives": 85.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HV VNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVTVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 120,
+          "database": "TR",
+          "id": "A0A0C5CJI3_9ALPC",
+          "ac": "A0A0C5CJI3",
+          "length": 217,
+          "description": "ORF 3c protein OS=Feline coronavirus OX=12663 GN=ORF 3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 103,
+                "bits": 44.3,
+                "expectation": 0.00049,
+                "identity": 75.0,
+                "positives": 91.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 24,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNT"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HV+VNNT",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 24,
+                  "text": "MIGGLFLNTLSFIVTTQHVVVNNT"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 121,
+          "database": "TR",
+          "id": "A0A0C5CJG0_9ALPC",
+          "ac": "A0A0C5CJG0",
+          "length": 237,
+          "description": "ORF 3c protein OS=Feline coronavirus OX=12663 GN=ORF 3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 103,
+                "bits": 44.3,
+                "expectation": 0.00052,
+                "identity": 75.0,
+                "positives": 91.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 24,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNT"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HV+VNNT",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 24,
+                  "text": "MIGGLFLNTLSFIVTTQHVVVNNT"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 122,
+          "database": "TR",
+          "id": "A0A0C5CJD7_9ALPC",
+          "ac": "A0A0C5CJD7",
+          "length": 237,
+          "description": "ORF 3c protein OS=Feline coronavirus OX=12663 GN=ORF 3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 103,
+                "bits": 44.3,
+                "expectation": 0.00052,
+                "identity": 75.0,
+                "positives": 91.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 24,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNT"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HV+VNNT",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 24,
+                  "text": "MIGGLFLNTLSFIVTTQHVVVNNT"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 123,
+          "database": "TR",
+          "id": "A0A2Z6FAD1_9ALPC",
+          "ac": "A0A2Z6FAD1",
+          "length": 205,
+          "description": "Truncated non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 101,
+                "bits": 43.5,
+                "expectation": 0.00089,
+                "identity": 64.3,
+                "positives": 85.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGL LNTLSF++ + HV+VNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLLLNTLSFIVTNQHVLVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 124,
+          "database": "TR",
+          "id": "A0A2Z6FAJ2_9ALPC",
+          "ac": "A0A2Z6FAJ2",
+          "length": 223,
+          "description": "Truncated non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 101,
+                "bits": 43.5,
+                "expectation": 0.00095,
+                "identity": 64.3,
+                "positives": 82.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTL F++ + HVI NNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLGFIVTNQHVIANNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 125,
+          "database": "TR",
+          "id": "A0A2Z6FAB1_9ALPC",
+          "ac": "A0A2Z6FAB1",
+          "length": 104,
+          "description": "Truncated non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 97,
+                "bits": 42.0,
+                "expectation": 0.0012,
+                "identity": 77.8,
+                "positives": 88.9,
+                "gaps": 4,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 27,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANV"
+                },
+                "pattern": "MIGGLFLNTLSF IV+ HV+VNNT +V",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 26,
+                  "text": "MIGGLFLNTLSF-IVNQHVVVNNTPHV"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 126,
+          "database": "TR",
+          "id": "D1LT74_9ALPC",
+          "ac": "D1LT74",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 100,
+                "bits": 43.1,
+                "expectation": 0.0014,
+                "identity": 60.7,
+                "positives": 85.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HV+VNN ++ +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIVTNQHVVVNNISHAN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 127,
+          "database": "TR",
+          "id": "D1LT84_9ALPC",
+          "ac": "D1LT84",
+          "length": 239,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 99,
+                "bits": 42.7,
+                "expectation": 0.0019,
+                "identity": 64.3,
+                "positives": 82.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLSF+  + H +VNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFIATNQHXVVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 128,
+          "database": "TR",
+          "id": "D1LT73_9ALPC",
+          "ac": "D1LT73",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 98,
+                "bits": 42.4,
+                "expectation": 0.0026,
+                "identity": 64.3,
+                "positives": 82.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTL  ++ + HVIVNNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLRIIVTNQHVIVNNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 129,
+          "database": "TR",
+          "id": "D6RTP2_9ALPC",
+          "ac": "D6RTP2",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 97,
+                "bits": 42.0,
+                "expectation": 0.0035,
+                "identity": 70.8,
+                "positives": 87.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 24,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNT"
+                },
+                "pattern": "MIGGLFLNT SF++ + HV+VNNT",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 24,
+                  "text": "MIGGLFLNTXSFIVTNQHVLVNNT"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 130,
+          "database": "TR",
+          "id": "A0A2Z6FAA5_9ALPC",
+          "ac": "A0A2Z6FAA5",
+          "length": 237,
+          "description": "Non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 96,
+                "bits": 41.6,
+                "expectation": 0.0048,
+                "identity": 64.3,
+                "positives": 85.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIGGLFLNTLS ++  +HV VNNT++V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSSIVTIHHVTVNNTSHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 131,
+          "database": "TR",
+          "id": "A0A2Z6FAD4_9ALPC",
+          "ac": "A0A2Z6FAD4",
+          "length": 29,
+          "description": "Truncated non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 87,
+                "bits": 38.1,
+                "expectation": 0.009,
+                "identity": 76.2,
+                "positives": 90.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 21,
+                  "text": "MIGGLFLNTLSFVIVSNHVIV"
+                },
+                "pattern": "MIGGLFLNTLSF++ + HVIV",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 21,
+                  "text": "MIGGLFLNTLSFIVTNQHVIV"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 132,
+          "database": "TR",
+          "id": "A0A2Z6FAC9_9ALPC",
+          "ac": "A0A2Z6FAC9",
+          "length": 60,
+          "description": "Truncated non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 81,
+                "bits": 35.8,
+                "expectation": 0.13,
+                "identity": 64.3,
+                "positives": 78.6,
+                "gaps": 4,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 28,
+                  "text": "MIGGLFLNTLSFVIVSNHVIVNNTANVH"
+                },
+                "pattern": "MIG LFLNTLSF++ S HV  NNT +V+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 27,
+                  "text": "MIGVLFLNTLSFIVSSQHV-ANNTPHVN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 133,
+          "database": "TR",
+          "id": "A0A2Z6FAI4_9ALPC",
+          "ac": "A0A2Z6FAI4",
+          "length": 236,
+          "description": "Truncated non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 85,
+                "bits": 37.4,
+                "expectation": 0.16,
+                "identity": 52.9,
+                "positives": 67.6,
+                "gaps": 15,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 29,
+                  "text": "MIGGLFLNTLSFVIVSNHVI-----VNNTANVHH"
+                },
+                "pattern": "MIGGLFLNTLSF++ + +VI     VN+    HH",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 34,
+                  "text": "MIGGLFLNTLSFIVTNQYVIANTSHVNSIVQQHH"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 134,
+          "database": "TR",
+          "id": "A0A2Z6FAC1_9ALPC",
+          "ac": "A0A2Z6FAC1",
+          "length": 16,
+          "description": "Truncated non-structural protein 3c OS=Feline coronavirus OX=12663 GN=3c PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 70,
+                "bits": 31.6,
+                "expectation": 3.4,
+                "identity": 86.7,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 15,
+                  "text": "MIGGLFLNTLSFVIV"
+                },
+                "pattern": "MIGGLFLNTLSF++V",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 15,
+                  "text": "MIGGLFLNTLSFIVV"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

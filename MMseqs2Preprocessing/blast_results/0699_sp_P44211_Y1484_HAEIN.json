@@ -1,0 +1,335 @@
+{
+  "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "http://www.ebi.ac.uk/Tools/common/schema/ApplicationResult.xsd",
+  "Header": {
+    "program": {
+      "name": "blastp",
+      "version": "BLASTP 2.16.0+"
+    },
+    "commandLine": {
+      "command": "singularity exec $APPBIN/singularity/ncbiblast:2.16.0 /ncbiblast/bin/blastp -db \"uniprotkb\" -query ncbiblast-R20261113-201415-0415-51050050-p1m.sequence  -num_threads 32 -outfmt 11 -out ncbiblast-R20261113-201415-0415-51050050-p1m.archive -seg no -comp_based_stats F"
+    },
+    "parameters": {
+      "sequences": {
+        "total": 1,
+        "sequence": [
+          {
+            "number": 1,
+            "name": "sp|P44211|Y1484_HAEIN",
+            "type": "PROTEIN",
+            "length": 53
+          }
+        ]
+      },
+      "databases": {
+        "total": 1,
+        "sequences": 154263579,
+        "letters": 60059520377,
+        "database": [
+          {
+            "number": 1,
+            "name": "uniprotkb",
+            "type": "PROTEIN",
+            "created": "2026-11-02T10:56:00+00:00"
+          }
+        ]
+      },
+      "expectationUpper": 10.0,
+      "filter": "F",
+      "gapExtension": 1.0,
+      "gapOpen": 11.0,
+      "matrix": "BLOSUM62"
+    },
+    "timeInfo": {
+      "start": "2026-11-13T20:14:15+00:00",
+      "end": "2026-11-13T20:16:07+00:00",
+      "search": "P0Y0M0DT0H0M112.000S"
+    }
+  },
+  "SequenceSimilaritySearchResult": {
+    "hits": {
+      "total": 8,
+      "hit": [
+        {
+          "number": 1,
+          "database": "SP",
+          "id": "Y1484_HAEIN",
+          "ac": "P44211",
+          "length": 53,
+          "description": "Putative uncharacterized protein HI_1484 in Mu-like prophage FluMu region OS=Haemophilus influenzae (strain ATCC 51907 / DSM 11121 / KW20 / Rd) OX=71421 GN=HI_1484 PE=5 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 281,
+                "bits": 112.8,
+                "expectation": 8.9e-32,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MMDDLQDVSRLREAYQFYQKAKQDEDSIVCGCLNDAYEWLFSELKALFDEEEE"
+                },
+                "pattern": "MMDDLQDVSRLREAYQFYQKAKQDEDSIVCGCLNDAYEWLFSELKALFDEEEE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 53,
+                  "text": "MMDDLQDVSRLREAYQFYQKAKQDEDSIVCGCLNDAYEWLFSELKALFDEEEE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 2,
+          "database": "TR",
+          "id": "A0ACD8DHB0_9ROSA",
+          "ac": "A0ACD8DHB0",
+          "length": 150,
+          "description": "Uncharacterized protein OS=Prunus speciosa OX=378228 GN=CerSpe_061240 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 81,
+                "bits": 35.8,
+                "expectation": 1.2,
+                "identity": 36.1,
+                "positives": 63.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 8,
+                  "end": 43,
+                  "text": "VSRLREAYQFYQKAKQDEDSIVCGCLNDAYEWLFSE"
+                },
+                "pattern": "VSR RE+  +Y+ +++  +S+ CGCL   + W+  E",
+                "matchSeq": {
+                  "start": 30,
+                  "end": 65,
+                  "text": "VSRYRESLAYYESSREWRESVGCGCLVHVHMWVMKE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 3,
+          "database": "TR",
+          "id": "A0A314YP47_PRUYE",
+          "ac": "A0A314YP47",
+          "length": 172,
+          "description": "F-box/kelch-repeat protein OS=Prunus yedoensis var. nudiflora OX=2094558 GN=Pyn_03448 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 80,
+                "bits": 35.4,
+                "expectation": 1.8,
+                "identity": 36.1,
+                "positives": 63.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 8,
+                  "end": 43,
+                  "text": "VSRLREAYQFYQKAKQDEDSIVCGCLNDAYEWLFSE"
+                },
+                "pattern": "VSR RE+  +Y+ +++  +S+ CGCL   + W+  E",
+                "matchSeq": {
+                  "start": 52,
+                  "end": 87,
+                  "text": "VSRYRESLAYYESSREWRESVGCGCLLHVHMWVVEE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 4,
+          "database": "TR",
+          "id": "A0ABU9V0I0_9ENTR",
+          "ac": "A0ABU9V0I0",
+          "length": 865,
+          "description": "Cellulose synthase catalytic subunit [UDP-forming] OS=Phytobacter palmae OX=1855371 GN=bcsA PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 80,
+                "bits": 35.4,
+                "expectation": 2.1,
+                "identity": 43.2,
+                "positives": 56.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 9,
+                  "end": 45,
+                  "text": "SRLREAYQFYQKAKQDEDSIVCGCLNDAYEWLFSELK"
+                },
+                "pattern": "+RL E Y+FY++ K    S  CGC   A  WLF  L+",
+                "matchSeq": {
+                  "start": 15,
+                  "end": 51,
+                  "text": "ARLSERYRFYRRNKASGFSAACGCFWAALAWLFLPLE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 5,
+          "database": "TR",
+          "id": "A0ABM7VP10_9ENTR",
+          "ac": "A0ABM7VP10",
+          "length": 865,
+          "description": "Cellulose synthase catalytic subunit [UDP-forming] OS=Phytobacter diazotrophicus OX=395631 GN=PDTA9734_02360 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 79,
+                "bits": 35.0,
+                "expectation": 2.9,
+                "identity": 43.2,
+                "positives": 56.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 9,
+                  "end": 45,
+                  "text": "SRLREAYQFYQKAKQDEDSIVCGCLNDAYEWLFSELK"
+                },
+                "pattern": "+RL E Y+FY++ K    S  CGC   A  WLF  L+",
+                "matchSeq": {
+                  "start": 15,
+                  "end": 51,
+                  "text": "ARLSERYRFYRRNKASGFSAACGCFWVALAWLFLPLE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 6,
+          "database": "TR",
+          "id": "A0ABW1Q6I8_9ENTR",
+          "ac": "A0ABW1Q6I8",
+          "length": 865,
+          "description": "Cellulose synthase catalytic subunit [UDP-forming] OS=Citrobacter bitternis OX=1585982 GN=bcsA PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 79,
+                "bits": 35.0,
+                "expectation": 2.9,
+                "identity": 43.2,
+                "positives": 56.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 9,
+                  "end": 45,
+                  "text": "SRLREAYQFYQKAKQDEDSIVCGCLNDAYEWLFSELK"
+                },
+                "pattern": "+RL E Y+FY++ K    S  CGC   A  WLF  L+",
+                "matchSeq": {
+                  "start": 15,
+                  "end": 51,
+                  "text": "TRLSERYRFYRRNKASGFSAACGCFWVALAWLFLPLE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 7,
+          "database": "TR",
+          "id": "A0A1E7QL25_WOLPI",
+          "ac": "A0A1E7QL25",
+          "length": 102,
+          "description": "Tetratricopeptide repeat protein OS=Wolbachia pipientis OX=955 GN=BIY23_01540 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 74,
+                "bits": 33.1,
+                "expectation": 7.7,
+                "identity": 38.5,
+                "positives": 53.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 14,
+                  "end": 52,
+                  "text": "AYQFYQKAKQDEDSIVCGCLNDAYEWLFSELKALFDEEE"
+                },
+                "pattern": "A+Q+Y KA  D   +    L DAY W    L+ L+ E+E",
+                "matchSeq": {
+                  "start": 15,
+                  "end": 53,
+                  "text": "AFQYYNKAISDSCGLGMELLTDAYTWKICTLQGLYREKE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 8,
+          "database": "TR",
+          "id": "A0ACE1UBZ4_9ROSA",
+          "ac": "A0ACE1UBZ4",
+          "length": 150,
+          "description": "Uncharacterized protein OS=Prunus brigantina OX=151428 GN=PRUBRI_1G867200 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 75,
+                "bits": 33.5,
+                "expectation": 8.4,
+                "identity": 33.3,
+                "positives": 61.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 8,
+                  "end": 43,
+                  "text": "VSRLREAYQFYQKAKQDEDSIVCGCLNDAYEWLFSE"
+                },
+                "pattern": "VSR RE+  +Y+ +++  +S+ CGC    + W+  E",
+                "matchSeq": {
+                  "start": 30,
+                  "end": 65,
+                  "text": "VSRYRESLAYYESSREWRESVGCGCRVHVHMWVMEE"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

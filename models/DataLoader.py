@@ -8,7 +8,7 @@ CLASS_NAMES = ("regular", "pseudogene")
 LABELS = {tag: index for index, tag in enumerate(CLASS_NAMES)}
 
 
-def load_splits(path, val_fraction, test_fraction, seed):
+def load_splits(path, val_fraction, test_fraction, seed, augment=False, generated_amount=1):
     """Shuffle whole clusters, then flatten the items inside each split."""
     if not (0 < val_fraction and 0 < test_fraction and val_fraction + test_fraction < 1):
         raise ValueError("Validation and test fractions must be positive and sum to less than 1.")
@@ -32,5 +32,6 @@ def load_splits(path, val_fraction, test_fraction, seed):
         embeddings = torch.tensor([item["embedding"] for item in items], dtype=torch.float32)
         labels = torch.tensor([LABELS[item["tag"]] for item in items], dtype=torch.long)
         splits.append(TensorDataset(embeddings, labels))
+
 
     return tuple(splits)

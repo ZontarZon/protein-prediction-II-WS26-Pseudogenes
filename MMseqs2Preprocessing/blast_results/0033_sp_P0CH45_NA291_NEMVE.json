@@ -1,0 +1,5235 @@
+{
+  "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "http://www.ebi.ac.uk/Tools/common/schema/ApplicationResult.xsd",
+  "Header": {
+    "program": {
+      "name": "blastp",
+      "version": "BLASTP 2.16.0+"
+    },
+    "commandLine": {
+      "command": "singularity exec $APPBIN/singularity/ncbiblast:2.16.0 /ncbiblast/bin/blastp -db \"uniprotkb\" -query ncbiblast-R20261113-144536-0868-42830904-p1m.sequence  -num_threads 32 -outfmt 11 -out ncbiblast-R20261113-144536-0868-42830904-p1m.archive -seg no -comp_based_stats F"
+    },
+    "parameters": {
+      "sequences": {
+        "total": 1,
+        "sequence": [
+          {
+            "number": 1,
+            "name": "sp|P0CH45|NA291_NEMVE",
+            "type": "PROTEIN",
+            "length": 85
+          }
+        ]
+      },
+      "databases": {
+        "total": 1,
+        "sequences": 154263579,
+        "letters": 60059520377,
+        "database": [
+          {
+            "number": 1,
+            "name": "uniprotkb",
+            "type": "PROTEIN",
+            "created": "2026-11-02T10:56:00+00:00"
+          }
+        ]
+      },
+      "expectationUpper": 10.0,
+      "filter": "F",
+      "gapExtension": 1.0,
+      "gapOpen": 11.0,
+      "matrix": "BLOSUM62"
+    },
+    "timeInfo": {
+      "start": "2026-11-13T14:45:36+00:00",
+      "end": "2026-11-13T14:48:16+00:00",
+      "search": "P0Y0M0DT0H0M160.000S"
+    }
+  },
+  "SequenceSimilaritySearchResult": {
+    "hits": {
+      "total": 148,
+      "hit": [
+        {
+          "number": 1,
+          "database": "SP",
+          "id": "NA291_NEMVE",
+          "ac": "P0CH45",
+          "length": 85,
+          "description": "Putative N.vectensis toxin 1 9 OS=Nematostella vectensis OX=45351 GN=v1g150294 PE=5 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 459,
+                "bits": 181.4,
+                "expectation": 5.6e-58,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 85,
+                  "text": "MASFKIVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "MASFKIVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 85,
+                  "text": "MASFKIVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 2,
+          "database": "SP",
+          "id": "NA227_NEMVE",
+          "ac": "B1NWS1",
+          "length": 85,
+          "description": "N.vectensis toxin 1 2 OS=Nematostella vectensis OX=45351 GN=v1g113065 PE=1 SV=2",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 459,
+                "bits": 181.4,
+                "expectation": 5.6e-58,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 85,
+                  "text": "MASFKIVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "MASFKIVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 85,
+                  "text": "MASFKIVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 3,
+          "database": "SP",
+          "id": "NA237_NEMVE",
+          "ac": "P0CH90",
+          "length": 85,
+          "description": "N.vectensis toxin 1 4 OS=Nematostella vectensis OX=45351 GN=v1g113210 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 456,
+                "bits": 180.3,
+                "expectation": 1.6e-57,
+                "identity": 98.8,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 85,
+                  "text": "MASFKIVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "MASFKIVIVCLALLVAVASARRRDMMSDDELDYH+SKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 85,
+                  "text": "MASFKIVIVCLALLVAVASARRRDMMSDDELDYHYSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 4,
+          "database": "SP",
+          "id": "NA240_NEMVE",
+          "ac": "B1NWS8",
+          "length": 85,
+          "description": "N.vectensis toxin 1 6 OS=Nematostella vectensis OX=45351 GN=v1g113221 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 451,
+                "bits": 178.3,
+                "expectation": 9.3e-57,
+                "identity": 97.6,
+                "positives": 98.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 85,
+                  "text": "MASFKIVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "MASFKIVIVCLALLVAVA ARRRDMMSDDELDYH+SKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 85,
+                  "text": "MASFKIVIVCLALLVAVACARRRDMMSDDELDYHYSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 5,
+          "database": "SP",
+          "id": "NA245_NEMVE",
+          "ac": "B1NWR7",
+          "length": 85,
+          "description": "N.vectensis toxin 1 8 OS=Nematostella vectensis OX=45351 GN=v1g113209 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 444,
+                "bits": 175.6,
+                "expectation": 1.1e-55,
+                "identity": 96.5,
+                "positives": 97.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 85,
+                  "text": "MASFKIVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "MASFKIVIVCLALLVAVA ARRRDMMSDDELD+H SKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 85,
+                  "text": "MASFKIVIVCLALLVAVACARRRDMMSDDELDFHLSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 6,
+          "database": "SP",
+          "id": "NA239_NEMVE",
+          "ac": "P0CH46",
+          "length": 85,
+          "description": "N.vectensis toxin 1 5 OS=Nematostella vectensis OX=45351 GN=v1g113166 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 444,
+                "bits": 175.6,
+                "expectation": 1.1e-55,
+                "identity": 96.5,
+                "positives": 97.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 85,
+                  "text": "MASFKIVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "MASFKIVIVCLALLVAVA ARRRDMMSDDELD+H SKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 85,
+                  "text": "MASFKIVIVCLALLVAVACARRRDMMSDDELDFHLSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 7,
+          "database": "SP",
+          "id": "NA228_NEMVE",
+          "ac": "B1NWR6",
+          "length": 85,
+          "description": "N.vectensis toxin 1 3 OS=Nematostella vectensis OX=45351 GN=v1g113139 PE=1 SV=2",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 444,
+                "bits": 175.6,
+                "expectation": 1.1e-55,
+                "identity": 96.5,
+                "positives": 97.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 85,
+                  "text": "MASFKIVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "MASFKIVIVCLALLVAVA ARRRDMMSDDELD+H SKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 85,
+                  "text": "MASFKIVIVCLALLVAVACARRRDMMSDDELDFHLSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 8,
+          "database": "SP",
+          "id": "NA225_NEMVE",
+          "ac": "B1NWS4",
+          "length": 85,
+          "description": "N.vectensis toxin 1 1 OS=Nematostella vectensis OX=45351 GN=v1g113108 PE=1 SV=2",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 444,
+                "bits": 175.6,
+                "expectation": 1.1e-55,
+                "identity": 96.5,
+                "positives": 97.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 85,
+                  "text": "MASFKIVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "MASFKIVIVCLALLVAVA ARRRDMMSDDELD+H SKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 85,
+                  "text": "MASFKIVIVCLALLVAVACARRRDMMSDDELDFHLSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 9,
+          "database": "SP",
+          "id": "NA241_NEMVE",
+          "ac": "A7SCE5",
+          "length": 85,
+          "description": "N.vectensis toxin 1 7 OS=Nematostella vectensis OX=45351 GN=v1g113105 PE=1 SV=2",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 443,
+                "bits": 175.3,
+                "expectation": 1.5e-55,
+                "identity": 96.5,
+                "positives": 96.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 85,
+                  "text": "MASFKIVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "M SFKIVIVCLALLVAVASAR RDMMSDDE DYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 85,
+                  "text": "MTSFKIVIVCLALLVAVASARSRDMMSDDERDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 10,
+          "database": "SP",
+          "id": "NA21_THAAS",
+          "ac": "D2KX92",
+          "length": 84,
+          "description": "Delta-thalatoxin-Tas1a OS=Thalassianthus aster OX=659516 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 229,
+                "bits": 92.8,
+                "expectation": 6.5e-23,
+                "identity": 51.8,
+                "positives": 69.4,
+                "gaps": 5,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 85,
+                  "text": "MASFKIVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "MA  KIV+V L L++AV++ RR D    D      +KR + C CD DGPDIRSA+L+G V +GSC  GW+KC SYY+++ADCC +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 81,
+                  "text": "MAYLKIVLVALMLVLAVSAMRRPDQQDQD---ISVAKR-VACKCDDDGPDIRSATLTGTVDLGSCDEGWEKCASYYTVIADCCRR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 11,
+          "database": "SP",
+          "id": "NA21_CRYAD",
+          "ac": "D2KX90",
+          "length": 84,
+          "description": "Delta-thalatoxin-Cad1a OS=Cryptodendrum adhaesivum OX=659513 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 227,
+                "bits": 92.0,
+                "expectation": 1.3e-22,
+                "identity": 50.6,
+                "positives": 69.4,
+                "gaps": 5,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 85,
+                  "text": "MASFKIVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "MA  KIV+V L L++AV++ RR D    D      +KR + C CD DGPD+RSA+ +G V +GSC SGW+KC SYY+++ADCC +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 81,
+                  "text": "MAYLKIVLVALMLVLAVSAMRRPDQQDQD---ISVAKR-VACKCDDDGPDVRSATFTGTVDLGSCNSGWEKCASYYTVIADCCRK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 12,
+          "database": "SP",
+          "id": "NA2G3_STIGI",
+          "ac": "Q76CA0",
+          "length": 84,
+          "description": "Delta-stichotoxin-Sgt3a OS=Stichodactyla gigantea OX=230562 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 219,
+                "bits": 89.0,
+                "expectation": 2.2e-21,
+                "identity": 51.8,
+                "positives": 69.4,
+                "gaps": 5,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 85,
+                  "text": "MASFKIVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "MA  KIV+V L L+VAV++ R  D    ++ D   +KR   C CD DGPDIRSA+L+G V +GSC  GW+KC S+Y+I+ADCC +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 81,
+                  "text": "MAYLKIVLVALMLVVAVSAMRLSDQ---EDQDISVAKRAA-CKCDDDGPDIRSATLTGTVDLGSCNEGWEKCASFYTILADCCRR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 13,
+          "database": "SP",
+          "id": "NA2X_HETHE",
+          "ac": "D2KX91",
+          "length": 84,
+          "description": "Delta-thalatoxin-Hhe1a OS=Heterodactyla hemprichii OX=659514 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 217,
+                "bits": 88.2,
+                "expectation": 4.4e-21,
+                "identity": 51.8,
+                "positives": 67.1,
+                "gaps": 5,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 85,
+                  "text": "MASFKIVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "MA  KIV V L L++AV++ R  D    D      +KR + C CD DGPDIRSA+L+G V +GSC  GW+KC SYY++VADCC +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 81,
+                  "text": "MAYQKIVFVALMLVLAVSAMRLPDQQDQD---ISVAKR-VACKCDDDGPDIRSATLTGTVDLGSCNEGWEKCASYYTVVADCCRR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 14,
+          "database": "SP",
+          "id": "NV6_NEMVE",
+          "ac": "P0DQR2",
+          "length": 85,
+          "description": "N.vectensis toxin 6 OS=Nematostella vectensis OX=45351 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 192,
+                "bits": 78.6,
+                "expectation": 2.8e-17,
+                "identity": 48.9,
+                "positives": 55.6,
+                "gaps": 11,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 85,
+                  "text": "MASFKIVIVCLALLVAVASARRRDMMSDDEL--DYH--FSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKC-KSYYSIVADCCNQ"
+                },
+                "pattern": "M SFK VIVCL L V +  AR R +  DDE+  DYH         C CD DG     A  SG VW G+CPSGW  C  S+YS  A+CC Q",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 85,
+                  "text": "MISFKTVIVCLFLWVVIIGARHRPVKLDDEIFRDYHIDIDPSKSSCRCDDDG-----AEGSGTVWYGNCPSGWAMCTSSHYSAFAECCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 15,
+          "database": "SP",
+          "id": "NA126_ANEVI",
+          "ac": "P0DL54",
+          "length": 80,
+          "description": "Delta-actitoxin-Avd1e 3 OS=Anemonia viridis OX=51769 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 189,
+                "bits": 77.4,
+                "expectation": 7.1e-17,
+                "identity": 50.0,
+                "positives": 65.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 28,
+                  "end": 85,
+                  "text": "DDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "D + +   +KRGIPC CDSDGP +R  +LSGI+W+  CPSGW  CK +   +  CC Q",
+                "matchSeq": {
+                  "start": 23,
+                  "end": 80,
+                  "text": "DQDANEDINKRGIPCLCDSDGPSVRGNTLSGIIWLAGCPSGWHNCKKHGPTIGWCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 16,
+          "database": "SP",
+          "id": "NA125_ANEVI",
+          "ac": "P0DL53",
+          "length": 80,
+          "description": "Delta-actitoxin-Avd1e 2 OS=Anemonia viridis OX=51769 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 189,
+                "bits": 77.4,
+                "expectation": 7.1e-17,
+                "identity": 50.0,
+                "positives": 65.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 28,
+                  "end": 85,
+                  "text": "DDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "D + +   +KRGIPC CDSDGP +R  +LSGI+W+  CPSGW  CK +   +  CC Q",
+                "matchSeq": {
+                  "start": 23,
+                  "end": 80,
+                  "text": "DQDANEDINKRGIPCLCDSDGPSVRGNTLSGIIWLAGCPSGWHNCKKHGPTIGWCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 17,
+          "database": "SP",
+          "id": "NA124_ANEVI",
+          "ac": "P0DL52",
+          "length": 80,
+          "description": "Delta-actitoxin-Avd1e 1 OS=Anemonia viridis OX=51769 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 189,
+                "bits": 77.4,
+                "expectation": 7.1e-17,
+                "identity": 50.0,
+                "positives": 65.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 28,
+                  "end": 85,
+                  "text": "DDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "D + +   +KRGIPC CDSDGP +R  +LSGI+W+  CPSGW  CK +   +  CC Q",
+                "matchSeq": {
+                  "start": 23,
+                  "end": 80,
+                  "text": "DQDANEDINKRGIPCLCDSDGPSVRGNTLSGIIWLAGCPSGWHNCKKHGPTIGWCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 18,
+          "database": "TR",
+          "id": "A0A0S1M143_ANESU",
+          "ac": "A0A0S1M143",
+          "length": 80,
+          "description": "Sodium channel toxin protein (Fragment) OS=Anemonia sulcata OX=6108 GN=NaTx PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 188,
+                "bits": 77.0,
+                "expectation": 1e-16,
+                "identity": 45.9,
+                "positives": 58.1,
+                "gaps": 8,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 12,
+                  "end": 85,
+                  "text": "ALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "A  + V SA  +D   D       +KRGIPC CDSDGP +R  +LSGI+W+  CPSGW  CK +   +  CC Q",
+                "matchSeq": {
+                  "start": 13,
+                  "end": 80,
+                  "text": "AAFMLVVSAIDQDAYED------INKRGIPCLCDSDGPSVRGNTLSGIIWLAGCPSGWHNCKKHGPTIGWCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 19,
+          "database": "SP",
+          "id": "NA12_ANEVI",
+          "ac": "P0DL49",
+          "length": 80,
+          "description": "Delta-actitoxin-Avd1c 1 OS=Anemonia viridis OX=51769 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 188,
+                "bits": 77.0,
+                "expectation": 1e-16,
+                "identity": 48.3,
+                "positives": 65.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 28,
+                  "end": 85,
+                  "text": "DDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "D + +   +KRG+PC CDSDGP +R  +LSGI+W+  CPSGW  CK +   +  CC Q",
+                "matchSeq": {
+                  "start": 23,
+                  "end": 80,
+                  "text": "DQDANEDINKRGVPCLCDSDGPSVRGNTLSGIIWLAGCPSGWHNCKKHGPTIGWCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 20,
+          "database": "SP",
+          "id": "NA123_ANEVI",
+          "ac": "P0DL51",
+          "length": 80,
+          "description": "Delta-actitoxin-Avd1c 3 OS=Anemonia viridis OX=51769 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 188,
+                "bits": 77.0,
+                "expectation": 1e-16,
+                "identity": 48.3,
+                "positives": 65.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 28,
+                  "end": 85,
+                  "text": "DDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "D + +   +KRG+PC CDSDGP +R  +LSGI+W+  CPSGW  CK +   +  CC Q",
+                "matchSeq": {
+                  "start": 23,
+                  "end": 80,
+                  "text": "DQDANEDINKRGVPCLCDSDGPSVRGNTLSGIIWLAGCPSGWHNCKKHGPTIGWCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 21,
+          "database": "SP",
+          "id": "NA122_ANEVI",
+          "ac": "P0DL50",
+          "length": 80,
+          "description": "Delta-actitoxin-Avd1c 2 OS=Anemonia viridis OX=51769 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 188,
+                "bits": 77.0,
+                "expectation": 1e-16,
+                "identity": 48.3,
+                "positives": 65.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 28,
+                  "end": 85,
+                  "text": "DDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "D + +   +KRG+PC CDSDGP +R  +LSGI+W+  CPSGW  CK +   +  CC Q",
+                "matchSeq": {
+                  "start": 23,
+                  "end": 80,
+                  "text": "DQDANEDINKRGVPCLCDSDGPSVRGNTLSGIIWLAGCPSGWHNCKKHGPTIGWCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 22,
+          "database": "TR",
+          "id": "A0A977R5J6_HETMG",
+          "ac": "A0A977R5J6",
+          "length": 81,
+          "description": "RpIII OS=Heteractis magnifica OX=38281 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 185,
+                "bits": 75.9,
+                "expectation": 3e-16,
+                "identity": 45.9,
+                "positives": 62.4,
+                "gaps": 8,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 85,
+                  "text": "MASFKIVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "MA  KIV+V L L+ AV++ R  D       D    KRG  C CD +GP++R+A L+G V +G C  GW+KC SYYS +A+CC +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 78,
+                  "text": "MAYLKIVLVVLMLVFAVSAMRLPDQ------DISAVKRG-NCKCDDEGPNVRTAPLTGYVDLGYCNEGWEKCASYYSPIAECCRK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 23,
+          "database": "TR",
+          "id": "A0A0S1M148_ANESU",
+          "ac": "A0A0S1M148",
+          "length": 79,
+          "description": "Sodium channel toxin protein (Fragment) OS=Anemonia sulcata OX=6108 GN=NaTx PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 184,
+                "bits": 75.5,
+                "expectation": 4e-16,
+                "identity": 49.1,
+                "positives": 66.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 29,
+                  "end": 85,
+                  "text": "DELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "D+  Y  +KRG+PC CDSDGP +R  +LSGI+W+  CPSGW  CK +   +  CC +",
+                "matchSeq": {
+                  "start": 23,
+                  "end": 79,
+                  "text": "DQDAYDVNKRGVPCLCDSDGPSVRGNTLSGILWLAGCPSGWHNCKKHGPTIGWCCKK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 24,
+          "database": "SP",
+          "id": "NA12D_ANEVI",
+          "ac": "B1NWT7",
+          "length": 79,
+          "description": "Delta-actitoxin-Avd1c 4 OS=Anemonia viridis OX=51769 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 183,
+                "bits": 75.1,
+                "expectation": 5.7e-16,
+                "identity": 54.0,
+                "positives": 70.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 36,
+                  "end": 85,
+                  "text": "SKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "+KRG+PC CDSDGP +R  +LSGI+W+  CPSGW  CK +   +  CC Q",
+                "matchSeq": {
+                  "start": 30,
+                  "end": 79,
+                  "text": "NKRGVPCLCDSDGPSVRGNTLSGIIWLAGCPSGWHNCKKHGPTIGWCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 25,
+          "database": "TR",
+          "id": "A0A0S1M161_ANESU",
+          "ac": "A0A0S1M161",
+          "length": 82,
+          "description": "Sodium channel toxin protein (Fragment) OS=Anemonia sulcata OX=6108 GN=NaTx PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 183,
+                "bits": 75.1,
+                "expectation": 6.1e-16,
+                "identity": 43.8,
+                "positives": 60.3,
+                "gaps": 8,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 13,
+                  "end": 85,
+                  "text": "LLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "+LV  A+A  +D   D       +KRG+PC CDSDGP +R  +LSGI+W+  CPSGW  CK +   +  CC +",
+                "matchSeq": {
+                  "start": 16,
+                  "end": 82,
+                  "text": "MLVVSAAAIDQDSYED------INKRGVPCLCDSDGPSVRGNTLSGILWLAGCPSGWHNCKKHGPTIGWCCKK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 26,
+          "database": "SP",
+          "id": "NA24_STIHA",
+          "ac": "B1B5I9",
+          "length": 84,
+          "description": "Delta-stichotoxin-Shd3a OS=Stichodactyla haddoni OX=475174 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 181,
+                "bits": 74.3,
+                "expectation": 1.3e-15,
+                "identity": 44.7,
+                "positives": 61.2,
+                "gaps": 5,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 85,
+                  "text": "MASFKIVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "MA  KIV+V L L++ V++ R  D    ++ D    KR   C CD DGPDIRSA+L+G V   +C  GW+KC + Y+ VA CC +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 81,
+                  "text": "MAYLKIVLVALMLVLGVSAMRLSDQ---EDQDVSVVKRAA-CKCDDDGPDIRSATLTGTVDFWNCNEGWEKCTAVYTAVASCCRK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 27,
+          "database": "TR",
+          "id": "A0A4D8XK37_OULSP",
+          "ac": "A0A4D8XK37",
+          "length": 75,
+          "description": "mRNA (Fragment) OS=Oulactis sp. OX=2093647 GN=U-AITX-Oulsp4 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 180,
+                "bits": 73.9,
+                "expectation": 1.5e-15,
+                "identity": 41.2,
+                "positives": 60.0,
+                "gaps": 11,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 85,
+                  "text": "IVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "I++V  A+++++ASA         E D   +KRG+ C CDSDGP +   +L+G +WM  CPSGW  CK++   V  CC Q",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 75,
+                  "text": "IILVIAAVVLSLASA---------EEDEGMAKRGVACLCDSDGPSVHGNTLTGTIWMFGCPSGWHNCKAHGPTVGWCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 28,
+          "database": "TR",
+          "id": "A0A0S1M139_ANESU",
+          "ac": "A0A0S1M139",
+          "length": 80,
+          "description": "Sodium channel toxin protein (Fragment) OS=Anemonia sulcata OX=6108 GN=NaTx PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 180,
+                "bits": 73.9,
+                "expectation": 1.7e-15,
+                "identity": 43.2,
+                "positives": 58.1,
+                "gaps": 8,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 12,
+                  "end": 85,
+                  "text": "ALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "A  + V SA  +D   D       +KRG+PC CDSDGP +R  +LSGI+W+  CPSGW  CK +   +  CC +",
+                "matchSeq": {
+                  "start": 13,
+                  "end": 80,
+                  "text": "AAFMLVVSAIDQDAYED------VNKRGVPCLCDSDGPSVRGNTLSGILWLAGCPSGWHNCKKHGPTIGWCCKK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 29,
+          "database": "TR",
+          "id": "A0A4D8XMY6_9CNID",
+          "ac": "A0A4D8XMY6",
+          "length": 74,
+          "description": "mRNA (Fragment) OS=Rhodactis sp. MM-2018 OX=2283100 GN=U-DCTX-Rhosp1 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 179,
+                "bits": 73.6,
+                "expectation": 2e-15,
+                "identity": 42.5,
+                "positives": 58.8,
+                "gaps": 12,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 85,
+                  "text": "IVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "I+ V  A+ +++ASA   DMM +         RG PC C+SDGP +R  +LSGI+W+  CPSGW  CK++      CC Q",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 74,
+                  "text": "IIFVIAAVFLSLASAEE-DMMEN---------RGAPCLCNSDGPSVRGNTLSGILWIAGCPSGWHNCKAHRPTTGYCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 30,
+          "database": "TR",
+          "id": "A0A4D8XKT5_OULSP",
+          "ac": "A0A4D8XKT5",
+          "length": 76,
+          "description": "mRNA OS=Oulactis sp. OX=2093647 GN=U-AITX-Oulsp19 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 178,
+                "bits": 73.2,
+                "expectation": 3e-15,
+                "identity": 42.0,
+                "positives": 60.5,
+                "gaps": 12,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 85,
+                  "text": "IVIVCLALLVAVASARRRDMMSDDELDYHFSKRG-IPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "I++V  A+ +++ASA         E D   +KRG IPC CDSDGP +   +L+GI+W+  CPSGW  CK++   +  CC Q",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 76,
+                  "text": "IILVIAAVFLSLASA---------EEDAGMAKRGGIPCLCDSDGPSVHGNTLTGIIWLTGCPSGWHNCKAHGPTIGWCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 31,
+          "database": "TR",
+          "id": "D0VLT9_URTCR",
+          "ac": "D0VLT9",
+          "length": 82,
+          "description": "Sodium channel neurotoxin OS=Urticina crassicornis OX=45621 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 178,
+                "bits": 73.2,
+                "expectation": 3.5e-15,
+                "identity": 53.0,
+                "positives": 63.9,
+                "gaps": 7,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 83,
+                  "text": "MASFKIVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCC"
+                },
+                "pattern": "MAS KIV+V L LL  V SARR   +S  E +    KR IPC CD DGP +R  +LSG V   +C +GWKKC S+Y+ VA CC",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 77,
+                  "text": "MASLKIVLVALMLLYTV-SARR---LSAPEEEKVIEKR-IPCRCDIDGPSVRG-TLSGSVDPWNCNTGWKKCTSFYTAVASCC"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 32,
+          "database": "SP",
+          "id": "NA1A_CONGI",
+          "ac": "P0C280",
+          "length": 47,
+          "description": "Delta-actitoxin-Cgg1a OS=Condylactis gigantea OX=47073 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 175,
+                "bits": 72.0,
+                "expectation": 4.2e-15,
+                "identity": 55.3,
+                "positives": 70.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "G+PC CDSDGP +   +LSG VW+GSC SGW KC   Y+I  +CC +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 47,
+                  "text": "GVPCRCDSDGPSVHGNTLSGTVWVGSCASGWHKCNDEYNIAYECCKE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 33,
+          "database": "SP",
+          "id": "NA1G2_STIGI",
+          "ac": "Q76CA3",
+          "length": 74,
+          "description": "Delta-stichotoxin-Sgt2a OS=Stichodactyla gigantea OX=230562 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 175,
+                "bits": 72.0,
+                "expectation": 8.2e-15,
+                "identity": 42.5,
+                "positives": 60.0,
+                "gaps": 12,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 85,
+                  "text": "IVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "I++V  A+ + +ASA   +       D + +KRG+PC CDSDGP +R  +L+G VW+  CPSGW KC+   S    CC Q",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 74,
+                  "text": "IILVFAAVFLTLASAEVSE-------DVNMAKRGVPCRCDSDGPHVRGNTLTGTVWVFGCPSGWHKCQKGSS---TCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 34,
+          "database": "SP",
+          "id": "NA21_STIHL",
+          "ac": "P19651",
+          "length": 48,
+          "description": "Delta-stichotoxin-She1a OS=Stichodactyla helianthus OX=6123 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 173,
+                "bits": 71.2,
+                "expectation": 8.8e-15,
+                "identity": 61.4,
+                "positives": 81.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 42,
+                  "end": 85,
+                  "text": "CACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "C CD +GPDIR+A L+G V +GSC +GW+KC SYY+I+ADCC +",
+                "matchSeq": {
+                  "start": 3,
+                  "end": 46,
+                  "text": "CKCDDEGPDIRTAPLTGTVDLGSCNAGWEKCASYYTIIADCCRK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 35,
+          "database": "SP",
+          "id": "NA12_ANTFU",
+          "ac": "P10454",
+          "length": 48,
+          "description": "Delta-actitoxin-Afv1b OS=Anthopleura fuscoviridis OX=6111 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 173,
+                "bits": 71.2,
+                "expectation": 8.8e-15,
+                "identity": 53.2,
+                "positives": 70.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "G+PC CDSDGP +R  +LSGI+W+  CPSGW  CK++   +  CC Q",
+                "matchSeq": {
+                  "start": 2,
+                  "end": 48,
+                  "text": "GVPCLCDSDGPSVRGNTLSGIIWLAGCPSGWHNCKAHGPTIGWCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 36,
+          "database": "SP",
+          "id": "NA12_ANESU",
+          "ac": "P01528",
+          "length": 47,
+          "description": "Delta-actitoxin-Avd1c OS=Anemonia sulcata OX=6108 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 172,
+                "bits": 70.9,
+                "expectation": 1.2e-14,
+                "identity": 53.2,
+                "positives": 68.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "G+PC CDSDGP +R  +LSGI+W+  CPSGW  CK +   +  CC Q",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 47,
+                  "text": "GVPCLCDSDGPSVRGNTLSGIIWLAGCPSGWHNCKKHGPTIGWCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 37,
+          "database": "SP",
+          "id": "NA122_ANTEL",
+          "ac": "P0C1F3",
+          "length": 47,
+          "description": "Delta-actitoxin-Ael1d OS=Anthopleura elegantissima OX=6110 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 172,
+                "bits": 70.9,
+                "expectation": 1.2e-14,
+                "identity": 53.2,
+                "positives": 72.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "G+PC CDSDGP++R  +LSGI+W+  CPSGW  CK++   +  CC Q",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 47,
+                  "text": "GVPCLCDSDGPNVRGNTLSGILWLAGCPSGWHNCKAHGPTIGWCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 38,
+          "database": "SP",
+          "id": "NA1C_ANTEL",
+          "ac": "P01532",
+          "length": 47,
+          "description": "Delta-actitoxin-Ael1a OS=Anthopleura elegantissima OX=6110 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 171,
+                "bits": 70.5,
+                "expectation": 1.7e-14,
+                "identity": 53.2,
+                "positives": 70.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "G+PC CDSDGP +R  +LSGI+W+  CPSGW  CK++   +  CC Q",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 47,
+                  "text": "GVPCLCDSDGPSVRGNTLSGILWLAGCPSGWHNCKAHGPTIGWCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 39,
+          "database": "SP",
+          "id": "NA1B_CONGI",
+          "ac": "P0CH42",
+          "length": 47,
+          "description": "Delta-actitoxin-Cgg1b OS=Condylactis gigantea OX=47073 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 170,
+                "bits": 70.1,
+                "expectation": 2.5e-14,
+                "identity": 53.2,
+                "positives": 72.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "G+PC CDSDGP +   +LSG VW+GSC SGW KC + ++I  +CC +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 47,
+                  "text": "GVPCRCDSDGPSVHGNTLSGTVWVGSCASGWHKCNTEHNIFHECCKE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 40,
+          "database": "SP",
+          "id": "NA13_ANTEL",
+          "ac": "P0C1F1",
+          "length": 47,
+          "description": "Delta-actitoxin-Ael1c OS=Anthopleura elegantissima OX=6110 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 169,
+                "bits": 69.7,
+                "expectation": 3.5e-14,
+                "identity": 53.2,
+                "positives": 68.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "G+PC CDSDGP++R  +LSG  W+  CPSGW  CKS   ++  CC Q",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 47,
+                  "text": "GVPCLCDSDGPNVRGNTLSGTYWLAGCPSGWHNCKSSGPLIGACCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 41,
+          "database": "SP",
+          "id": "NA13_ANTMC",
+          "ac": "P69928",
+          "length": 74,
+          "description": "Delta-actitoxin-Amc3a OS=Antheopsis maculata OX=280228 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 169,
+                "bits": 69.7,
+                "expectation": 6.7e-14,
+                "identity": 41.2,
+                "positives": 56.2,
+                "gaps": 14,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 85,
+                  "text": "IVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "I++V  A+ + +ASA       +D L     KRG PC CDSDGP +    LSG +W+ SC +GW KC S   +  +CC Q",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 73,
+                  "text": "IILVVAAVFLGMASAE------EDVL-----KRGFPCRCDSDGPSVHGNPLSGTIWVTSCATGWHKCNSENELFHECCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 42,
+          "database": "SP",
+          "id": "NA11_RADCR",
+          "ac": "P0C5G5",
+          "length": 47,
+          "description": "Delta-stichotoxin-Hcr3a OS=Radianthus crispa OX=3122430 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 167,
+                "bits": 68.9,
+                "expectation": 7e-14,
+                "identity": 48.9,
+                "positives": 72.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "G+PC CDSDGP +   +LSG +W+GSC +GW KC + +++  +CC Q",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 47,
+                  "text": "GVPCRCDSDGPSVHGNTLSGTIWVGSCETGWHKCNTEHNLFHECCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 43,
+          "database": "SP",
+          "id": "NA15_ANESU",
+          "ac": "P01529",
+          "length": 46,
+          "description": "Delta-actitoxin-Avd1d OS=Anemonia sulcata OX=6108 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 166,
+                "bits": 68.6,
+                "expectation": 9.8e-14,
+                "identity": 53.3,
+                "positives": 68.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 83,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCC"
+                },
+                "pattern": "G+PC CDSDGP +R  +LSGI+W+  CPSGW  CK +   +  CC",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 45,
+                  "text": "GVPCLCDSDGPSVRGNTLSGILWLAGCPSGWHNCKKHKPTIGWCC"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 44,
+          "database": "SP",
+          "id": "NA14_ANTXA",
+          "ac": "P0C5G1",
+          "length": 47,
+          "description": "Delta-actitoxin-Axm1f OS=Anthopleura xanthogrammica OX=6112 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 165,
+                "bits": 68.2,
+                "expectation": 1.4e-13,
+                "identity": 51.1,
+                "positives": 68.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "G+PC CDSDGP +R  SLSGI+W+  CPSGW  C+ +   +  CC +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 47,
+                  "text": "GVPCLCDSDGPSVRGNSLSGIIWLFGCPSGWHNCRDHGPTIGWCCKK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 45,
+          "database": "TR",
+          "id": "A0A0S1M168_ANESU",
+          "ac": "A0A0S1M168",
+          "length": 83,
+          "description": "Type III potassium channel toxin protein OS=Anemonia sulcata OX=6108 GN=KTx PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 165,
+                "bits": 68.2,
+                "expectation": 3.4e-13,
+                "identity": 37.9,
+                "positives": 54.0,
+                "gaps": 17,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 85,
+                  "text": "IVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWM-------GSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "++++  A+ +AVASA        DE D   ++RGI C C SDGP +R  +LSG +WM         CP GW  C     +++DCC Q",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 83,
+                  "text": "MILLFAAVFLAVASA--------DEYDVDIARRGISCLCVSDGPSVRGNTLSGTIWMKTGGYSANGCPKGWHFCGKSRGLLSDCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 46,
+          "database": "SP",
+          "id": "NA12A_ANTS7",
+          "ac": "P0C5F4",
+          "length": 47,
+          "description": "Delta-actitoxin-Aspp1a OS=Anthopleura sp. (strain 'Zhanjiang') OX=462333 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 162,
+                "bits": 67.0,
+                "expectation": 4e-13,
+                "identity": 48.9,
+                "positives": 68.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "G+PC CDSDGP +R  +LSG +W+  CPSGW  CK++   +  CC +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 47,
+                  "text": "GVPCLCDSDGPSVRGNTLSGTLWLAGCPSGWHNCKAHGPTIGWCCKK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 47,
+          "database": "SP",
+          "id": "NA11_ANTEL",
+          "ac": "P0C1F0",
+          "length": 47,
+          "description": "Delta-actitoxin-Ael1b OS=Anthopleura elegantissima OX=6110 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 162,
+                "bits": 67.0,
+                "expectation": 4e-13,
+                "identity": 53.2,
+                "positives": 63.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "GI C CDSDGP +R  +LSG  W+  CPSGW  CKS   ++  CC Q",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 47,
+                  "text": "GIACLCDSDGPSVRGNTLSGTYWLAGCPSGWHNCKSSGQLIGACCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 48,
+          "database": "TR",
+          "id": "A0A0S1M175_ANESU",
+          "ac": "A0A0S1M175",
+          "length": 51,
+          "description": "Sodium channel toxin protein (Fragment) OS=Anemonia sulcata OX=6108 GN=NaTx PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 162,
+                "bits": 67.0,
+                "expectation": 4.4e-13,
+                "identity": 52.0,
+                "positives": 66.0,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 37,
+                  "end": 85,
+                  "text": "KRGIPCACDSDGPDIRSASLSGIVWM-GSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "KRG+PC CDSDGP +R  SLSG +W+ G CPSGW  C+     +  CC +",
+                "matchSeq": {
+                  "start": 2,
+                  "end": 51,
+                  "text": "KRGVPCRCDSDGPTVRGNSLSGTLWLTGGCPSGWHNCRGSGPFIGYCCKK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 49,
+          "database": "SP",
+          "id": "NA11_ANTFU",
+          "ac": "P10453",
+          "length": 47,
+          "description": "Delta-actitoxin-Afv1a OS=Anthopleura fuscoviridis OX=6111 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 161,
+                "bits": 66.6,
+                "expectation": 5.7e-13,
+                "identity": 48.9,
+                "positives": 68.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "G+ C CDSDGP++R  +LSG +W+  CPSGW  CK++   +  CC Q",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 47,
+                  "text": "GVACLCDSDGPNVRGNTLSGTIWLAGCPSGWHNCKAHGPTIGWCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 50,
+          "database": "SP",
+          "id": "NA11_ACTEQ",
+          "ac": "Q9NJQ2",
+          "length": 82,
+          "description": "Delta-actitoxin-Aeq2a OS=Actinia equina OX=6106 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 162,
+                "bits": 67.0,
+                "expectation": 9.5e-13,
+                "identity": 39.1,
+                "positives": 55.2,
+                "gaps": 18,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 85,
+                  "text": "IVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWM-------GSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "+++V  A+ +A+ASA       D+++D   +KRGIPC C SDGP  R   LSG +WM         CP GW  C     +++DCC Q",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 82,
+                  "text": "MILVFAAVFLALASA-------DEDVD--IAKRGIPCLCVSDGPSTRGNKLSGTIWMKTGGYGGNGCPKGWHFCGKSRGLLSDCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 51,
+          "database": "SP",
+          "id": "NA17A_ANTS7",
+          "ac": "P0C5F5",
+          "length": 47,
+          "description": "Delta-actitoxin-Aspp1b OS=Anthopleura sp. (strain 'Zhanjiang') OX=462333 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 159,
+                "bits": 65.9,
+                "expectation": 1.2e-12,
+                "identity": 46.8,
+                "positives": 66.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "G+PC CDSDGP +   +LSG +W+  CPSGW  CK++   +  CC +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 47,
+                  "text": "GVPCLCDSDGPSVHGNTLSGTIWLAGCPSGWHNCKAHGPTIGWCCKK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 52,
+          "database": "SP",
+          "id": "NA116_ANTS7",
+          "ac": "P0C5F7",
+          "length": 47,
+          "description": "Delta-actitoxin-Aspp1d OS=Anthopleura sp. (strain 'Zhanjiang') OX=462333 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 159,
+                "bits": 65.9,
+                "expectation": 1.2e-12,
+                "identity": 48.9,
+                "positives": 68.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "G+PC CDSDGP +R  +LSG +W+  CPSGW  CK++   +  CC +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 47,
+                  "text": "GVPCLCDSDGPSVRGNTLSGTLWLFGCPSGWHNCKAHGPTIGWCCKK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 53,
+          "database": "TR",
+          "id": "A0A6P8H9T6_ACTTE",
+          "ac": "A0A6P8H9T6",
+          "length": 96,
+          "description": "Delta-actitoxin-Aeq2a-like OS=Actinia tenebrosa OX=6105 GN=LOC116287014 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 162,
+                "bits": 67.0,
+                "expectation": 1.4e-12,
+                "identity": 40.0,
+                "positives": 51.6,
+                "gaps": 19,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 85,
+                  "text": "IVIVCLALLVAVASARRR--------DMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWM-------GSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "I++V  A+L  VA+A R         D +S DE     +KRG+ C C SDGP+ R  +LSG VWM         CP+GWK C       +DCC Q",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 96,
+                  "text": "IILVFAAVLFTVATADRYFDDYNQEYDDLSGDE---SMAKRGVSCLCTSDGPNTRGNTLSGTVWMKAPGYSNNGCPTGWKFCGKSRGFFSDCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 54,
+          "database": "TR",
+          "id": "A0A4D8Y629_9CNID",
+          "ac": "A0A4D8Y629",
+          "length": 74,
+          "description": "mRNA OS=Oulactis muscosa OX=1742620 GN=U-AITX-Oulspp1 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 160,
+                "bits": 66.2,
+                "expectation": 1.6e-12,
+                "identity": 42.5,
+                "positives": 57.5,
+                "gaps": 14,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 85,
+                  "text": "IVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "I++V  A+L+++ASA       DD +     KRG PC CDSDGP  R  +LSG VW+  CPSGW  C   +  +  CC +",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 73,
+                  "text": "ILLVLAAVLLSLASA------DDDSI---MEKRGAPCLCDSDGPSGRGNTLSGTVWVFGCPSGWHGCAKKF--IGACCKR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 55,
+          "database": "TR",
+          "id": "A0A4D8XKU4_OULSP",
+          "ac": "A0A4D8XKU4",
+          "length": 74,
+          "description": "mRNA OS=Oulactis sp. OX=2093647 GN=U-AITX-Oulspp1 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 160,
+                "bits": 66.2,
+                "expectation": 1.6e-12,
+                "identity": 42.5,
+                "positives": 57.5,
+                "gaps": 14,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 85,
+                  "text": "IVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "I++V  A+L+++ASA       DD +     KRG PC CDSDGP  R  +LSG VW+  CPSGW  C   +  +  CC +",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 73,
+                  "text": "ILLVLAAVLLSLASA------DDDSI---MEKRGAPCLCDSDGPSGRGNTLSGTVWVFGCPSGWHGCAKKF--IGACCKR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 56,
+          "database": "SP",
+          "id": "NA11_ANTXA",
+          "ac": "P0C5F8",
+          "length": 47,
+          "description": "Delta-actitoxin-Axm1c OS=Anthopleura xanthogrammica OX=6112 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 158,
+                "bits": 65.5,
+                "expectation": 1.6e-12,
+                "identity": 51.1,
+                "positives": 66.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "G+PC CDSDGP++R  +LSG  W+  CPSGW  CKS    +  CC +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 47,
+                  "text": "GVPCLCDSDGPNVRGNTLSGTYWLAGCPSGWHNCKSSGPNIGWCCKK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 57,
+          "database": "TR",
+          "id": "A0A0S1M166_ANESU",
+          "ac": "A0A0S1M166",
+          "length": 58,
+          "description": "Sodium channel toxin protein (Fragment) OS=Anemonia sulcata OX=6108 GN=NaTx PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 157,
+                "bits": 65.1,
+                "expectation": 3e-12,
+                "identity": 47.4,
+                "positives": 61.4,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 29,
+                  "end": 85,
+                  "text": "DELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "D  D +  KRG PC C SDGP+ R  S+SG +W+  CPSGW  C+   +I+  CC Q",
+                "matchSeq": {
+                  "start": 2,
+                  "end": 57,
+                  "text": "DANDVNMVKRGAPCLCKSDGPNTRGNSMSGTIWVFGCPSGWNDCEG-RAIIGYCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 58,
+          "database": "TR",
+          "id": "A0A0S1M165_ANESU",
+          "ac": "A0A0S1M165",
+          "length": 80,
+          "description": "Sodium channel toxin protein (Fragment) OS=Anemonia sulcata OX=6108 GN=NaTx PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 158,
+                "bits": 65.5,
+                "expectation": 3.7e-12,
+                "identity": 45.0,
+                "positives": 60.0,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 26,
+                  "end": 85,
+                  "text": "MSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "+  D  D +  KRG PC C SDGP+ R  S+SG +W+  CPSGW  C+   +I+  CC Q",
+                "matchSeq": {
+                  "start": 22,
+                  "end": 80,
+                  "text": "IDQDANDVNMVKRGAPCLCKSDGPNTRGNSMSGTIWVFGCPSGWNDCEG-RAIIGYCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 59,
+          "database": "TR",
+          "id": "A0A0S1M158_ANESU",
+          "ac": "A0A0S1M158",
+          "length": 80,
+          "description": "Sodium channel toxin protein (Fragment) OS=Anemonia sulcata OX=6108 GN=NaTx PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 158,
+                "bits": 65.5,
+                "expectation": 3.7e-12,
+                "identity": 45.0,
+                "positives": 60.0,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 26,
+                  "end": 85,
+                  "text": "MSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "+  D  D +  KRG PC C SDGP+ R  S+SG +W+  CPSGW  C+   +I+  CC Q",
+                "matchSeq": {
+                  "start": 22,
+                  "end": 80,
+                  "text": "IDQDANDVNMVKRGAPCLCKSDGPNTRGNSMSGTIWVFGCPSGWNDCEG-RAIIGYCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 60,
+          "database": "TR",
+          "id": "A0A0S1M132_ANESU",
+          "ac": "A0A0S1M132",
+          "length": 81,
+          "description": "Sodium channel toxin protein (Fragment) OS=Anemonia sulcata OX=6108 GN=NaTx PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 158,
+                "bits": 65.5,
+                "expectation": 3.7e-12,
+                "identity": 46.6,
+                "positives": 60.3,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 28,
+                  "end": 85,
+                  "text": "DDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "D   D +  KRG PC C SDGP+ R  S+SG +W+  CPSGW  C+   +I+  CC Q",
+                "matchSeq": {
+                  "start": 25,
+                  "end": 81,
+                  "text": "DANEDVNMVKRGAPCLCKSDGPNTRGNSMSGTIWVFGCPSGWNDCEG-RAIIGXCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 61,
+          "database": "SP",
+          "id": "NA131_ACTEQ",
+          "ac": "B1NWU5",
+          "length": 82,
+          "description": "Delta-actitoxin-Aeq2c OS=Actinia equina OX=6106 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 158,
+                "bits": 65.5,
+                "expectation": 3.8e-12,
+                "identity": 39.1,
+                "positives": 55.2,
+                "gaps": 18,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 85,
+                  "text": "IVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWM-------GSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "+++V  A+ +A+ASA       D+++D   +KRGIPC C SDGP  R  +LSGI+WM         CP GW  C       +DCC +",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 82,
+                  "text": "MILVFAAVFLALASA-------DEDVD--IAKRGIPCLCVSDGPSTRGNNLSGIMWMKTGGYGGNGCPKGWHFCGKSRGFFSDCCKR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 62,
+          "database": "TR",
+          "id": "A0A4D8XN15_OULSP",
+          "ac": "A0A4D8XN15",
+          "length": 70,
+          "description": "mRNA OS=Oulactis sp. OX=2093647 GN=U-AITX-Oulspp1 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 157,
+                "bits": 65.1,
+                "expectation": 4e-12,
+                "identity": 41.2,
+                "positives": 57.5,
+                "gaps": 14,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 85,
+                  "text": "IVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "+++V  A+L+++ASA       DD +     KRG PC CDSDGP  R  +LSG VW+  CPSGW  C   +  +  CC +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 69,
+                  "text": "MLLVLAAVLLSLASA------DDDSI---MEKRGAPCLCDSDGPSGRGNTLSGTVWVFGCPSGWHGCAKKF--IGACCKR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 63,
+          "database": "SP",
+          "id": "NA18A_ANTS7",
+          "ac": "P0C5F6",
+          "length": 47,
+          "description": "Delta-actitoxin-Aspp1c OS=Anthopleura sp. (strain 'Zhanjiang') OX=462333 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 155,
+                "bits": 64.3,
+                "expectation": 4.7e-12,
+                "identity": 48.9,
+                "positives": 66.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "G+PC CDSDGP +R  +LSG +W+  CPSGW  CK+    +  CC +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 47,
+                  "text": "GVPCLCDSDGPSVRGNTLSGTLWLFGCPSGWHNCKARGPTIGWCCKK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 64,
+          "database": "SP",
+          "id": "NA141_ACTEQ",
+          "ac": "B1NWU6",
+          "length": 81,
+          "description": "Delta-actitoxin-Aeq2d OS=Actinia equina OX=6106 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 157,
+                "bits": 65.1,
+                "expectation": 5.3e-12,
+                "identity": 37.9,
+                "positives": 56.3,
+                "gaps": 20,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 85,
+                  "text": "IVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWM-------GSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "+++V  A+++A+ASA        D++D   +KRG+PC C SDGP  R  +LSG +WM         CP GW  C     +++DCC Q",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 81,
+                  "text": "MILVFAAVILALASA--------DDVD--IAKRGVPCLCVSDGPRPRGNNLSGTIWMKTGGYGGNGCPKGWHFCGKSRGLLSDCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 65,
+          "database": "SP",
+          "id": "NA1D_BUNCN",
+          "ac": "P86459",
+          "length": 47,
+          "description": "Delta-actitoxin-Bcg1d OS=Bunodosoma cangicum OX=138296 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 154,
+                "bits": 63.9,
+                "expectation": 6.7e-12,
+                "identity": 51.1,
+                "positives": 63.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "G+PC CDSDGP +R  +LSG VW+  CPSGW  C S    +  CC +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 47,
+                  "text": "GVPCLCDSDGPSVRGNTLSGTVWVFGCPSGWHICTSDGPTIGSCCKK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 66,
+          "database": "TR",
+          "id": "A0A0S1M155_ANESU",
+          "ac": "A0A0S1M155",
+          "length": 81,
+          "description": "Sodium channel toxin protein (Fragment) OS=Anemonia sulcata OX=6108 GN=NaTx PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 156,
+                "bits": 64.7,
+                "expectation": 7.5e-12,
+                "identity": 46.6,
+                "positives": 60.3,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 28,
+                  "end": 85,
+                  "text": "DDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "D   D +  KRG PC C SDGP+ R  S+SG +W+  CPSGW  C+   +I+  CC Q",
+                "matchSeq": {
+                  "start": 25,
+                  "end": 81,
+                  "text": "DANEDVNMVKRGAPCLCKSDGPNTRGNSMSGTIWVFGCPSGWNDCEG-RAIIGYCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 67,
+          "database": "SP",
+          "id": "NA111_ANEVI",
+          "ac": "P0DMZ1",
+          "length": 81,
+          "description": "Delta-actitoxin-Avd1h OS=Anemonia viridis OX=51769 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 156,
+                "bits": 64.7,
+                "expectation": 7.5e-12,
+                "identity": 46.6,
+                "positives": 60.3,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 28,
+                  "end": 85,
+                  "text": "DDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "D   D +  KRG PC C SDGP+ R  S+SG +W+  CPSGW  C+   +I+  CC Q",
+                "matchSeq": {
+                  "start": 25,
+                  "end": 81,
+                  "text": "DANEDVNMVKRGAPCLCKSDGPNTRGNSMSGTIWVFGCPSGWNDCEG-RAIIGYCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 68,
+          "database": "SP",
+          "id": "NA15_ANTXA",
+          "ac": "P0C5G2",
+          "length": 47,
+          "description": "Delta-actitoxin-Axm1g OS=Anthopleura xanthogrammica OX=6112 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 153,
+                "bits": 63.5,
+                "expectation": 9.5e-12,
+                "identity": 46.8,
+                "positives": 66.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "G+ C CDSDGP +   +LSGI+W+  CPSGW  CK++   +  CC +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 47,
+                  "text": "GVSCLCDSDGPSVSGNTLSGIIWLAGCPSGWHNCKAHGPNIGWCCKK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 69,
+          "database": "SP",
+          "id": "NA123_ACTEQ",
+          "ac": "B1NWU4",
+          "length": 82,
+          "description": "Delta-actitoxin-Aeq2b 3 OS=Actinia equina OX=6106 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 155,
+                "bits": 64.3,
+                "expectation": 1.1e-11,
+                "identity": 37.9,
+                "positives": 56.3,
+                "gaps": 18,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 85,
+                  "text": "IVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWM-------GSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "+++V  A+++A+ASA       D+++D   +KRG+PC C SDGP  R  +LSGI+WM         CP GW  C       +DCC +",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 82,
+                  "text": "MILVFAAVILALASA-------DEDVD--ITKRGVPCLCVSDGPRPRGNNLSGIMWMKTGGYGGNGCPKGWHFCGKSRGFFSDCCKR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 70,
+          "database": "SP",
+          "id": "NA121_ACTEQ",
+          "ac": "B1NWU2",
+          "length": 82,
+          "description": "Delta-actitoxin-Aeq2b 1 OS=Actinia equina OX=6106 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 155,
+                "bits": 64.3,
+                "expectation": 1.1e-11,
+                "identity": 37.9,
+                "positives": 56.3,
+                "gaps": 18,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 85,
+                  "text": "IVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWM-------GSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "+++V  A+++A+ASA       D+++D   +KRG+PC C SDGP  R  +LSGI+WM         CP GW  C       +DCC +",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 82,
+                  "text": "MILVFAAVILALASA-------DEDVD--IAKRGVPCLCVSDGPRPRGNNLSGIMWMKTGGYGGNGCPKGWHFCGKSRGFFSDCCKR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 71,
+          "database": "SP",
+          "id": "NA25_RADCR",
+          "ac": "P30785",
+          "length": 47,
+          "description": "Delta-stichotoxin-Hcr1d OS=Radianthus crispa OX=3122430 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 152,
+                "bits": 63.2,
+                "expectation": 1.3e-11,
+                "identity": 52.3,
+                "positives": 75.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 42,
+                  "end": 85,
+                  "text": "CACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "C CD +GP++R+A L+G V +G C  GW+KC SYYS +A+CC +",
+                "matchSeq": {
+                  "start": 3,
+                  "end": 46,
+                  "text": "CKCDDEGPNVRTAPLTGYVDLGYCNEGWEKCASYYSPIAECCRK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 72,
+          "database": "SP",
+          "id": "4BD_HETMG",
+          "ac": "P08380",
+          "length": 48,
+          "description": "Delta-stichotoxin-Hmg4b OS=Heteractis magnifica OX=38281 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 152,
+                "bits": 63.2,
+                "expectation": 1.4e-11,
+                "identity": 52.3,
+                "positives": 75.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 42,
+                  "end": 85,
+                  "text": "CACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "C CD +GP++R+A L+G V +G C  GW+KC SYYS +A+CC +",
+                "matchSeq": {
+                  "start": 3,
+                  "end": 46,
+                  "text": "CKCDDEGPNVRTAPLTGYVDLGYCNEGWEKCASYYSPIAECCRK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 73,
+          "database": "TR",
+          "id": "A0A0S1M157_ANESU",
+          "ac": "A0A0S1M157",
+          "length": 67,
+          "description": "Sodium channel toxin protein (Fragment) OS=Anemonia sulcata OX=6108 GN=NaTx PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 152,
+                "bits": 63.2,
+                "expectation": 2.2e-11,
+                "identity": 46.6,
+                "positives": 58.6,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 28,
+                  "end": 85,
+                  "text": "DDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "D   D +  KRG  C C SDGP+ R  S+SG +W+  CPSGW  CK   +I+  CC Q",
+                "matchSeq": {
+                  "start": 11,
+                  "end": 67,
+                  "text": "DANEDVNMVKRGAACLCKSDGPNTRGNSMSGTIWVFGCPSGWNDCKG-RAIIGYCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 74,
+          "database": "SP",
+          "id": "NA122_ACTEQ",
+          "ac": "B1NWU3",
+          "length": 82,
+          "description": "Delta-actitoxin-Aeq2b 2 OS=Actinia equina OX=6106 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 153,
+                "bits": 63.5,
+                "expectation": 2.2e-11,
+                "identity": 37.9,
+                "positives": 55.2,
+                "gaps": 18,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 85,
+                  "text": "IVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWM-------GSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "+++V  A+ +A+ASA       D+++D   +KRG+PC C SDGP  R  +LSGI+WM         CP GW  C       +DCC +",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 82,
+                  "text": "MILVFAAVFLALASA-------DEDVD--IAKRGVPCLCVSDGPRPRGNNLSGIMWMKTGGYGGNGCPKGWHFCGKSRGFFSDCCKR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 75,
+          "database": "SP",
+          "id": "NA12_ANTXA",
+          "ac": "P0C5F9",
+          "length": 47,
+          "description": "Delta-actitoxin-Axm1e OS=Anthopleura xanthogrammica OX=6112 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 150,
+                "bits": 62.4,
+                "expectation": 2.7e-11,
+                "identity": 44.7,
+                "positives": 66.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "G+ C CD+DGP +   +LSGI+W+  CPSGW  CK++   +  CC +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 47,
+                  "text": "GVACLCDADGPSVSGNTLSGILWLAGCPSGWHNCKAHGPTIGWCCKK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 76,
+          "database": "SP",
+          "id": "NA24_RADCR",
+          "ac": "P30784",
+          "length": 48,
+          "description": "Delta-stichotoxin-Hcr1c OS=Radianthus crispa OX=3122430 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 150,
+                "bits": 62.4,
+                "expectation": 2.8e-11,
+                "identity": 52.3,
+                "positives": 72.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 42,
+                  "end": 85,
+                  "text": "CACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "C CD +GP++R+A L+G V +G C  GW KC SYYS +A+CC +",
+                "matchSeq": {
+                  "start": 3,
+                  "end": 46,
+                  "text": "CKCDDEGPNVRTAPLTGYVDLGYCNEGWDKCASYYSPIAECCRK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 77,
+          "database": "TR",
+          "id": "A0A0S1M141_ANESU",
+          "ac": "A0A0S1M141",
+          "length": 78,
+          "description": "Sodium channel toxin protein (Fragment) OS=Anemonia sulcata OX=6108 GN=NaTx PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 151,
+                "bits": 62.8,
+                "expectation": 4e-11,
+                "identity": 47.4,
+                "positives": 57.9,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 29,
+                  "end": 85,
+                  "text": "DELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "D  D    KRG  C C SDGP+ R  S+SG +W+  CPSGW  CK   +I+  CC Q",
+                "matchSeq": {
+                  "start": 23,
+                  "end": 78,
+                  "text": "DANDVKMVKRGAACLCKSDGPNTRGNSMSGTIWVFGCPSGWNDCKG-RAIIGYCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 78,
+          "database": "SP",
+          "id": "NA23_RADCR",
+          "ac": "P30832",
+          "length": 48,
+          "description": "Delta-stichotoxin-Hcr1a OS=Radianthus crispa OX=3122430 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 148,
+                "bits": 61.6,
+                "expectation": 5.6e-11,
+                "identity": 52.3,
+                "positives": 72.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 42,
+                  "end": 85,
+                  "text": "CACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "C CD +GP +R+A L+G V +G C  GW+KC SYYS +A+CC +",
+                "matchSeq": {
+                  "start": 3,
+                  "end": 46,
+                  "text": "CKCDDEGPYVRTAPLTGYVDLGYCNEGWEKCASYYSPIAECCRK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 79,
+          "database": "SP",
+          "id": "NA16_ANTXA",
+          "ac": "P0C5G3",
+          "length": 49,
+          "description": "Delta-actitoxin-Axm1h OS=Anthopleura xanthogrammica OX=6112 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 148,
+                "bits": 61.6,
+                "expectation": 5.7e-11,
+                "identity": 49.0,
+                "positives": 63.3,
+                "gaps": 4,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWM--GSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "G+ C CDSDGP +R  +LSGI+W     CPSGW  CK++   +  CC Q",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 49,
+                  "text": "GVSCLCDSDGPSVRGNTLSGILWFYPSGCPSGWHNCKAHGPTIGWCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 80,
+          "database": "TR",
+          "id": "A0A0S1M156_ANESU",
+          "ac": "A0A0S1M156",
+          "length": 79,
+          "description": "Sodium channel toxin protein (Fragment) OS=Anemonia sulcata OX=6108 GN=NaTx PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 150,
+                "bits": 62.4,
+                "expectation": 5.8e-11,
+                "identity": 46.6,
+                "positives": 56.9,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 28,
+                  "end": 85,
+                  "text": "DDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "D   D    KRG  C C SDGP+ R  S+SG +W+  CPSGW  CK   +I+  CC Q",
+                "matchSeq": {
+                  "start": 23,
+                  "end": 79,
+                  "text": "DANEDVKMVKRGAACLCKSDGPNTRGNSMSGTIWVFGCPSGWNDCKG-RAIIGYCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 81,
+          "database": "TR",
+          "id": "A0A0S1M154_ANESU",
+          "ac": "A0A0S1M154",
+          "length": 61,
+          "description": "Sodium channel toxin protein (Fragment) OS=Anemonia sulcata OX=6108 GN=NaTx PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 148,
+                "bits": 61.6,
+                "expectation": 7.5e-11,
+                "identity": 44.8,
+                "positives": 58.6,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 28,
+                  "end": 85,
+                  "text": "DDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "D   D +  KRG  C C SDGP+ R  S+SG +W+  CPSGW  C+   +I+  CC Q",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 61,
+                  "text": "DANEDVNMVKRGAACLCKSDGPNTRGNSMSGTIWVFGCPSGWNDCEG-RAIIGYCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 82,
+          "database": "TR",
+          "id": "A0A0S1M150_ANESU",
+          "ac": "A0A0S1M150",
+          "length": 65,
+          "description": "Sodium channel toxin protein (Fragment) OS=Anemonia sulcata OX=6108 GN=NaTx PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 148,
+                "bits": 61.6,
+                "expectation": 8.3e-11,
+                "identity": 44.8,
+                "positives": 58.6,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 28,
+                  "end": 85,
+                  "text": "DDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "D   D +  KRG  C C SDGP+ R  S+SG +W+  CPSGW  C+   +I+  CC Q",
+                "matchSeq": {
+                  "start": 9,
+                  "end": 65,
+                  "text": "DANEDVNMVKRGAACLCKSDGPNTRGNSMSGTIWVFGCPSGWNDCEG-RAIIGYCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 83,
+          "database": "SP",
+          "id": "NA13_ANTXA",
+          "ac": "P0C5G0",
+          "length": 47,
+          "description": "Delta-actitoxin-Axm1d OS=Anthopleura xanthogrammica OX=6112 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 146,
+                "bits": 60.8,
+                "expectation": 1.1e-10,
+                "identity": 46.8,
+                "positives": 63.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "G  C CDSDGP +   +LSGI+W+  CPSGW  CK++   +  CC +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 47,
+                  "text": "GAACFCDSDGPSVSGNTLSGILWLAGCPSGWHNCKAHGPNIGWCCKK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 84,
+          "database": "TR",
+          "id": "A0A0S1M153_ANESU",
+          "ac": "A0A0S1M153",
+          "length": 81,
+          "description": "Sodium channel toxin protein (Fragment) OS=Anemonia sulcata OX=6108 GN=NaTx PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 148,
+                "bits": 61.6,
+                "expectation": 1.2e-10,
+                "identity": 44.8,
+                "positives": 58.6,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 28,
+                  "end": 85,
+                  "text": "DDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "D   D +  KRG  C C SDGP+ R  S+SG +W+  CPSGW  C+   +I+  CC Q",
+                "matchSeq": {
+                  "start": 25,
+                  "end": 81,
+                  "text": "DANEDVNMVKRGAACLCKSDGPNTRGNSMSGTIWVFGCPSGWNDCEG-RAIIGYCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 85,
+          "database": "SP",
+          "id": "NA11_BUNCP",
+          "ac": "P0DTR3",
+          "length": 43,
+          "description": "Delta-actitoxin-Bca1a OS=Bunodosoma capense OX=2022720 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 145,
+                "bits": 60.5,
+                "expectation": 1.4e-10,
+                "identity": 50.0,
+                "positives": 66.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 42,
+                  "end": 83,
+                  "text": "CACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCC"
+                },
+                "pattern": "C C+SDGP +R  +LSGI+W+  CPSGW  CK +   +  CC",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 42,
+                  "text": "CLCNSDGPSVRGNTLSGILWLAGCPSGWHNCKKHKPTIGWCC"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 86,
+          "database": "SP",
+          "id": "NA1A_ANTXA",
+          "ac": "P01530",
+          "length": 49,
+          "description": "Delta-actitoxin-Axm1a OS=Anthopleura xanthogrammica OX=6112 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 145,
+                "bits": 60.5,
+                "expectation": 1.6e-10,
+                "identity": 46.9,
+                "positives": 63.3,
+                "gaps": 4,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWM--GSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "G+ C CDSDGP +R  +LSG +W+    CPSGW  CK++   +  CC Q",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 49,
+                  "text": "GVSCLCDSDGPSVRGNTLSGTLWLYPSGCPSGWHNCKAHGPTIGWCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 87,
+          "database": "TR",
+          "id": "A0A0S1M160_ANESU",
+          "ac": "A0A0S1M160",
+          "length": 81,
+          "description": "Sodium channel toxin protein (Fragment) OS=Anemonia sulcata OX=6108 GN=NaTx PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 147,
+                "bits": 61.2,
+                "expectation": 1.7e-10,
+                "identity": 44.8,
+                "positives": 58.6,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 28,
+                  "end": 85,
+                  "text": "DDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "D   D +  KRG  C C SDGP+ R  S+SG +W+  CPSGW  C+   +I+  CC Q",
+                "matchSeq": {
+                  "start": 25,
+                  "end": 81,
+                  "text": "DANEDVNMVKRGAACLCKSDGPNTRGNSMSGTIWVLGCPSGWNDCEG-RAIIGYCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 88,
+          "database": "SP",
+          "id": "NA1C1_BUNCN",
+          "ac": "P82803",
+          "length": 48,
+          "description": "Delta-actitoxin-Bcg1a OS=Bunodosoma cangicum OX=138296 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 144,
+                "bits": 60.1,
+                "expectation": 2.3e-10,
+                "identity": 47.9,
+                "positives": 62.5,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWM-GSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "G+ C CDSDGP +R  SLSG +W+ G CPSGW  C+     +  CC +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 48,
+                  "text": "GVACRCDSDGPTVRGNSLSGTLWLTGGCPSGWHNCRGSGPFIGYCCKK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 89,
+          "database": "SP",
+          "id": "NA1B_BUNCN",
+          "ac": "P0C7P9",
+          "length": 48,
+          "description": "Delta-actitoxin-Bcg1b OS=Bunodosoma cangicum OX=138296 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 144,
+                "bits": 60.1,
+                "expectation": 2.3e-10,
+                "identity": 47.9,
+                "positives": 62.5,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWM-GSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "G+ C CDSDGP +R  SLSG +W+ G CPSGW  C+     +  CC +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 48,
+                  "text": "GVACRCDSDGPTVRGDSLSGTLWLTGGCPSGWHNCRGSGPFIGYCCKK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 90,
+          "database": "SP",
+          "id": "NA2H_ISOCA",
+          "ac": "P0C5G6",
+          "length": 47,
+          "description": "Delta-halcutoxin-Hcg1a OS=Isohalcurias carlgreni OX=3283203 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 142,
+                "bits": 59.3,
+                "expectation": 4.5e-10,
+                "identity": 47.8,
+                "positives": 71.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 40,
+                  "end": 85,
+                  "text": "IPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "+ C C+SDGPD+RSA+ +G V + +C +GW KC + Y+ VA CC +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 46,
+                  "text": "VACRCESDGPDVRSATFTGTVDLWNCNTGWHKCIATYTAVASCCKK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 91,
+          "database": "SP",
+          "id": "NA1B_ANTXA",
+          "ac": "P01531",
+          "length": 49,
+          "description": "Delta-actitoxin-Axm1b OS=Anthopleura xanthogrammica OX=6112 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 142,
+                "bits": 59.3,
+                "expectation": 4.7e-10,
+                "identity": 49.0,
+                "positives": 63.3,
+                "gaps": 4,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWM--GSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "G+PC CDSDGP  R  +LSGI+W     CPSGW  CK++   +  CC +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 49,
+                  "text": "GVPCLCDSDGPRPRGNTLSGILWFYPSGCPSGWHNCKAHGPNIGWCCKK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 92,
+          "database": "SP",
+          "id": "4AD_HETMG",
+          "ac": "P01534",
+          "length": 48,
+          "description": "Delta-stichotoxin-Hmg4a OS=Heteractis magnifica OX=38281 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 140,
+                "bits": 58.5,
+                "expectation": 9.2e-10,
+                "identity": 50.0,
+                "positives": 68.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 42,
+                  "end": 85,
+                  "text": "CACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "C CD DGPD+RSA+ +G V   +C  GW+KC + Y+ VA CC +",
+                "matchSeq": {
+                  "start": 3,
+                  "end": 46,
+                  "text": "CKCDDDGPDVRSATFTGTVDFWNCNEGWEKCTAVYTPVASCCRK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 93,
+          "database": "SP",
+          "id": "NA21_RADCR",
+          "ac": "P30831",
+          "length": 48,
+          "description": "Delta-stichotoxin-Hcr1e OS=Radianthus crispa OX=3122430 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 139,
+                "bits": 58.2,
+                "expectation": 1.3e-09,
+                "identity": 50.0,
+                "positives": 68.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 42,
+                  "end": 85,
+                  "text": "CACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "C CD DGPD+RSA+ +G V    C +GW+KC + Y+ VA CC +",
+                "matchSeq": {
+                  "start": 3,
+                  "end": 46,
+                  "text": "CKCDDDGPDVRSATFTGTVDFAYCNAGWEKCLAVYTPVASCCRK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 94,
+          "database": "SP",
+          "id": "NA1C3_BUNCN",
+          "ac": "P0C7Q0",
+          "length": 48,
+          "description": "Delta-actitoxin-Bcg1c OS=Bunodosoma cangicum OX=138296 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 139,
+                "bits": 58.2,
+                "expectation": 1.3e-09,
+                "identity": 45.8,
+                "positives": 60.4,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWM-GSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "G+ C CDSDGP +   SLSG +W+ G CPSGW  C+     +  CC +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 48,
+                  "text": "GVACRCDSDGPTVHGDSLSGTLWLTGGCPSGWHNCRGSGPFIGYCCKK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 95,
+          "database": "SP",
+          "id": "NA11_ANESU",
+          "ac": "P01533",
+          "length": 46,
+          "description": "Delta-actitoxin-Avd1a OS=Anemonia sulcata OX=6108 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 134,
+                "bits": 56.2,
+                "expectation": 7.2e-09,
+                "identity": 46.8,
+                "positives": 61.7,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "G  C C SDGP+ R  S+SG +W+  CPSGW  C+   +I+  CC Q",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 46,
+                  "text": "GAACLCKSDGPNTRGNSMSGTIWVFGCPSGWNNCEG-RAIIGYCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 96,
+          "database": "SP",
+          "id": "NA13_BUNCI",
+          "ac": "Q7M425",
+          "length": 48,
+          "description": "Delta-actitoxin-Bcs1a OS=Bunodosoma caissarum OX=31165 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 133,
+                "bits": 55.8,
+                "expectation": 1.1e-08,
+                "identity": 43.8,
+                "positives": 60.4,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWM-GSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "G+ C CDSDGP  R  +L+G +W+ G CPSGW  C+     +  CC +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 48,
+                  "text": "GVACRCDSDGPTSRGNTLTGTLWLTGGCPSGWHNCRGSGPFIGYCCKK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 97,
+          "database": "SP",
+          "id": "NA13_BUNGR",
+          "ac": "P0C1F5",
+          "length": 48,
+          "description": "Delta-actitoxin-Bgr2b OS=Bunodosoma granuliferum OX=31164 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 132,
+                "bits": 55.5,
+                "expectation": 1.5e-08,
+                "identity": 45.8,
+                "positives": 58.3,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWM-GSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "G  C CDSDGP  R  +L+G +W+ G CPSGW  C+     +  CC Q",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 48,
+                  "text": "GASCRCDSDGPTSRGDTLTGTLWLIGRCPSGWHNCRGSGPFIGYCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 98,
+          "database": "SP",
+          "id": "NA12_BUNGR",
+          "ac": "P0C1F4",
+          "length": 48,
+          "description": "Delta-actitoxin-Bgr2a OS=Bunodosoma granuliferum OX=31164 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 132,
+                "bits": 55.5,
+                "expectation": 1.5e-08,
+                "identity": 45.8,
+                "positives": 58.3,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWM-GSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "G  C CDSDGP  R  +L+G +W+ G CPSGW  C+     +  CC Q",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 48,
+                  "text": "GASCRCDSDGPTSRGNTLTGTLWLIGRCPSGWHNCRGSGPFIGYCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 99,
+          "database": "TR",
+          "id": "A0A0S1M162_ANESU",
+          "ac": "A0A0S1M162",
+          "length": 82,
+          "description": "Sodium channel toxin protein (Fragment) OS=Anemonia sulcata OX=6108 GN=NaTx PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 133,
+                "bits": 55.8,
+                "expectation": 2.4e-08,
+                "identity": 43.5,
+                "positives": 54.8,
+                "gaps": 5,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 26,
+                  "end": 85,
+                  "text": "MSDDELDYHFSKRGIP--CACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "+  D  D +  KR +   C C SDGP+ R  S+SG VW+  CPSGW  CK   +I   CC Q",
+                "matchSeq": {
+                  "start": 22,
+                  "end": 82,
+                  "text": "IDQDAYDVNMVKRFVSASCLCASDGPNTRGNSMSGTVWVFGCPSGWHDCKG-RAIAGWCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 100,
+          "database": "TR",
+          "id": "A0A4Y5RX10_9CNID",
+          "ac": "A0A4Y5RX10",
+          "length": 83,
+          "description": "Sodium ion channel toxin OS=Edwardsia elegans OX=132404 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 132,
+                "bits": 55.5,
+                "expectation": 3.4e-08,
+                "identity": 34.2,
+                "positives": 50.6,
+                "gaps": 15,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 8,
+                  "end": 83,
+                  "text": "IVCLALLVAVASAR---RRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCC"
+                },
+                "pattern": "+VCL LLV  +S R     D  ++   +Y  +KRG PC C+           +GI W+  C +GW  CK Y+  + +CC",
+                "matchSeq": {
+                  "start": 10,
+                  "end": 79,
+                  "text": "VVCLVLLVGCSSGRFVTPDDADTEYSSEYALAKRGAPCVCEK-------GDKTGIYWVAGCSTGWSNCKKYF--MGNCC"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 101,
+          "database": "SP",
+          "id": "NA22_RADCR",
+          "ac": "P30783",
+          "length": 48,
+          "description": "Delta-stichotoxin-Hcr1b OS=Radianthus crispa OX=3122430 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 128,
+                "bits": 53.9,
+                "expectation": 6.1e-08,
+                "identity": 43.2,
+                "positives": 63.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 42,
+                  "end": 85,
+                  "text": "CACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "C CD DGPD+R+A+ +G     +C   W+KC + Y+ VA CC +",
+                "matchSeq": {
+                  "start": 3,
+                  "end": 46,
+                  "text": "CKCDDDGPDVRTATFTGSTEFANCNESWEKCLAVYTPVASCCRK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 102,
+          "database": "SP",
+          "id": "NA3A_HETAU",
+          "ac": "A0A0N7KBN8",
+          "length": 75,
+          "description": "U-stichotoxin-Hau3a OS=Heteractis aurora OX=478399 GN=HAUTX4 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 129,
+                "bits": 54.3,
+                "expectation": 8e-08,
+                "identity": 30.0,
+                "positives": 51.2,
+                "gaps": 12,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 85,
+                  "text": "IVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "I++V  A+ + +ASA           D    +  + C C SDGP +    L+G V +G C  GW KC + ++++ +CC +",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 74,
+                  "text": "IILVVAAVFLGMASAE----------DVFHKRFTVSCLCASDGPSVHGNKLTGTVAVGGCNPGWHKCNTEHNVLYECCKK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 103,
+          "database": "TR",
+          "id": "A0A0S1M173_ANESU",
+          "ac": "A0A0S1M173",
+          "length": 77,
+          "description": "Sodium channel toxin protein (Fragment) OS=Anemonia sulcata OX=6108 GN=NaTx PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 129,
+                "bits": 54.3,
+                "expectation": 8.4e-08,
+                "identity": 35.9,
+                "positives": 52.6,
+                "gaps": 13,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 83,
+                  "text": "IVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCC"
+                },
+                "pattern": "+ ++  A  + V SA  +D   D  +     + G PC CD DG      S+SGI+W  SCP+GW+KC + +   A CC",
+                "matchSeq": {
+                  "start": 6,
+                  "end": 73,
+                  "text": "VFVMLGAAFMLVVSAVDQDAYEDVNM---LKRGGTPCPCDGDGE-----SMSGIIWFWSCPAGWRKCGAEWP--APCC"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 104,
+          "database": "SP",
+          "id": "NA19_ANEVI",
+          "ac": "B1NWT5",
+          "length": 83,
+          "description": "U-actitoxin-Avd1g OS=Anemonia viridis OX=51769 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 129,
+                "bits": 54.3,
+                "expectation": 9.7e-08,
+                "identity": 41.9,
+                "positives": 53.2,
+                "gaps": 5,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 26,
+                  "end": 85,
+                  "text": "MSDDELDYHFSKRGIP--CACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "+  D  D +  KR +   C C SDGP  R  SLSG +W+  CPSGW  CK   +I   CC +",
+                "matchSeq": {
+                  "start": 22,
+                  "end": 82,
+                  "text": "IDQDANDVNMVKRFVSASCLCASDGPTTRGNSLSGTIWLFGCPSGWGDCKG-RAIAGTCCKR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 105,
+          "database": "SP",
+          "id": "NA11_ANEER",
+          "ac": "P69943",
+          "length": 47,
+          "description": "Delta-actitoxin-Aer1a OS=Anemonia erythraea OX=48400 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 124,
+                "bits": 52.4,
+                "expectation": 2.4e-07,
+                "identity": 44.7,
+                "positives": 59.6,
+                "gaps": 2,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 39,
+                  "end": 85,
+                  "text": "GIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "G PC C + GP+ R   L+GIVW+  CPSGW  C    ++V  CC +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 46,
+                  "text": "GAPCLCANSGPNTRGNDLNGIVWVFGCPSGWHDCHG-RAMVGYCCQE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 106,
+          "database": "TR",
+          "id": "A0A0S1M159_ANESU",
+          "ac": "A0A0S1M159",
+          "length": 76,
+          "description": "Sodium channel toxin protein OS=Anemonia sulcata OX=6108 GN=NaTx PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 124,
+                "bits": 52.4,
+                "expectation": 4.7e-07,
+                "identity": 36.2,
+                "positives": 48.8,
+                "gaps": 11,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 85,
+                  "text": "IVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "+ ++  A  + V SA  +D   D  +     + G PC CD DG      S+SGI+W  SCP+GW  C S     A CC Q",
+                "matchSeq": {
+                  "start": 6,
+                  "end": 76,
+                  "text": "VFVMLGAAFMLVVSAVDQDAYEDVNM---LKRGGTPCRCDGDGE-----SMSGIIWFWSCPAGWHHC-SAQGWPAPCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 107,
+          "database": "SP",
+          "id": "CJ1C1_EPIJA",
+          "ac": "P0DPE5",
+          "length": 54,
+          "description": "Toxin AnmTx Cj 1c-1 (Fragment) OS=Epiactis japonica OX=58804 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 120,
+                "bits": 50.8,
+                "expectation": 1.1e-06,
+                "identity": 40.4,
+                "positives": 67.3,
+                "gaps": 6,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 36,
+                  "end": 85,
+                  "text": "SKRGIPCACDSDGPDIRSASLSGIVW--MGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "+KRG+PC C+SDGP  ++ +LSG  +  +G   +GW KC+ Y + ++ CC +",
+                "matchSeq": {
+                  "start": 3,
+                  "end": 53,
+                  "text": "NKRGVPCRCESDGPPRQNNALSGTTFYVVGCNKAGWNKCR-YINAISTCCKE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 108,
+          "database": "TR",
+          "id": "A0A0S1M178_ANESU",
+          "ac": "A0A0S1M178",
+          "length": 75,
+          "description": "Sodium channel toxin protein OS=Anemonia sulcata OX=6108 GN=NaTx PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 119,
+                "bits": 50.4,
+                "expectation": 2.6e-06,
+                "identity": 32.5,
+                "positives": 48.8,
+                "gaps": 12,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 85,
+                  "text": "IVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "+ ++  A  + V SA  +D   D  +     + G PC C  DG      S+SGI+W  SCP+GW +C   +   + CC Q",
+                "matchSeq": {
+                  "start": 6,
+                  "end": 75,
+                  "text": "VFVMLGAAFMLVVSAVDQDAYEDVNM---LKRGGTPCRCHGDGE-----SMSGIIWFWSCPAGWHRCSQEWP--SPCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 109,
+          "database": "TR",
+          "id": "A0A0S1M176_ANESU",
+          "ac": "A0A0S1M176",
+          "length": 74,
+          "description": "Sodium channel toxin protein (Fragment) OS=Anemonia sulcata OX=6108 GN=NaTx PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 118,
+                "bits": 50.1,
+                "expectation": 3.6e-06,
+                "identity": 40.7,
+                "positives": 55.9,
+                "gaps": 17,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 26,
+                  "end": 83,
+                  "text": "MSDDELDYHFSKRG-IPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCC"
+                },
+                "pattern": "+  D  D +  KRG  PC CD +       S+SGI+W  SCP+GW+KC + +   A CC",
+                "matchSeq": {
+                  "start": 21,
+                  "end": 70,
+                  "text": "VDQDAYDVNMLKRGGTPCPCDGE-------SMSGIIWFWSCPAGWRKCGAEWP--APCC"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 110,
+          "database": "SP",
+          "id": "NA18_ANEVI",
+          "ac": "B1NWT4",
+          "length": 76,
+          "description": "U-actitoxin-Avd7a OS=Anemonia viridis OX=51769 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 118,
+                "bits": 50.1,
+                "expectation": 3.8e-06,
+                "identity": 33.3,
+                "positives": 51.3,
+                "gaps": 15,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 83,
+                  "text": "IVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCC"
+                },
+                "pattern": "+ ++  A  + V SA  +D   D  +     + G PC CD +       S+SGI+W  SCP+GW+KC + +   A CC",
+                "matchSeq": {
+                  "start": 7,
+                  "end": 72,
+                  "text": "VFVMLGAAFMLVVSAVDQDAYEDVNM---LKRGGTPCPCDGE-------SMSGIIWFWSCPAGWRKCGAEWP--APCC"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 111,
+          "database": "SP",
+          "id": "NV7_NEMVE",
+          "ac": "P0DQR3",
+          "length": 89,
+          "description": "N.vectensis toxin 7 OS=Nematostella vectensis OX=45351 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 112,
+                "bits": 47.8,
+                "expectation": 4.1e-05,
+                "identity": 37.1,
+                "positives": 55.1,
+                "gaps": 15,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 85,
+                  "text": "MASF-KIVIVCLALLVAVASARRRDMMSDDELDYHFSKR-GIPCAC-DSDGPDIRSASLSGIVWMG-SCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "MASF KI ++CL +LV  ++AR  D+  D  +D+  SKR G  C C    GP       +G  W G +CP+G   C+   +I+ +CC +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 80,
+                  "text": "MASFFKIAVICLVMLVVCSNARVIDVDDDYLMDFAASKRGGQTCYCRGGSGP-------TGGFWGGQNCPAGMTSCRK--NILGNCCQK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 112,
+          "database": "SP",
+          "id": "NV5_NEMVE",
+          "ac": "A0A5J6KCM0",
+          "length": 84,
+          "description": "N.vectensis toxin 5 OS=Nematostella vectensis OX=45351 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 111,
+                "bits": 47.4,
+                "expectation": 5.2e-05,
+                "identity": 32.1,
+                "positives": 48.8,
+                "gaps": 14,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 5,
+                  "end": 85,
+                  "text": "KIVIVCLALLVAVASAR---RRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "K+ +VCL +LVA +S R     D  ++   +Y  +KR + C C+    +       G  W+  CP  W  CKS Y +   CC+Q",
+                "matchSeq": {
+                  "start": 6,
+                  "end": 80,
+                  "text": "KVAVVCLVMLVACSSGRVVLPDDADTEYNSEYALAKR-VNCKCEGGHEE-------GTYWVFGCPKNWYSCKSGY-VYGRCCSQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 113,
+          "database": "SP",
+          "id": "NA16_ANEVI",
+          "ac": "B1NWT3",
+          "length": 72,
+          "description": "U-actitoxin-Avd1f OS=Anemonia viridis OX=51769 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 107,
+                "bits": 45.8,
+                "expectation": 0.00016,
+                "identity": 36.8,
+                "positives": 46.1,
+                "gaps": 24,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 12,
+                  "end": 85,
+                  "text": "ALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVAD--CCNQ"
+                },
+                "pattern": "A  + V SA  +D   D  +     KRG+PC CD D        +SG  WM  CP GW  C     +VA+  CC Q",
+                "matchSeq": {
+                  "start": 13,
+                  "end": 72,
+                  "text": "AAFMLVVSAIDQDANEDVNM-----KRGLPCKCDGD------KHMSGTFWMFGCPPGWHSC-----VVANAFCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 114,
+          "database": "TR",
+          "id": "A0A0S1M149_ANESU",
+          "ac": "A0A0S1M149",
+          "length": 57,
+          "description": "Sodium channel toxin protein (Fragment) OS=Anemonia sulcata OX=6108 GN=NaTx PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 105,
+                "bits": 45.1,
+                "expectation": 0.00023,
+                "identity": 38.0,
+                "positives": 46.5,
+                "gaps": 25,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 17,
+                  "end": 85,
+                  "text": "VASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVAD--CCNQ"
+                },
+                "pattern": "V SA  +D   D  +     KRG+PC CD D        +SG  WM  CP GW  C     +VA+  CC Q",
+                "matchSeq": {
+                  "start": 3,
+                  "end": 57,
+                  "text": "VVSAIDQDAXEDVNM-----KRGLPCKCDGD------KHMSGTFWMFGCPPGWHSC-----VVANAFCCKQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 115,
+          "database": "SP",
+          "id": "NA291_NEMVE",
+          "ac": "P0CH45-2",
+          "length": 23,
+          "description": "Isoform 2 of Putative N.vectensis toxin 1 9 OS=Nematostella vectensis OX=45351 GN=v1g150294",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 101,
+                "bits": 43.5,
+                "expectation": 0.00051,
+                "identity": 95.7,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 23,
+                  "text": "MASFKIVIVCLALLVAVASARRR"
+                },
+                "pattern": "MASFKIVIVCLALLVAVASARR+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 23,
+                  "text": "MASFKIVIVCLALLVAVASARRK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 116,
+          "database": "SP",
+          "id": "NA237_NEMVE",
+          "ac": "P0CH90-2",
+          "length": 23,
+          "description": "Isoform 2 of N.vectensis toxin 1 4 OS=Nematostella vectensis OX=45351 GN=v1g113210",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 101,
+                "bits": 43.5,
+                "expectation": 0.00051,
+                "identity": 95.7,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 23,
+                  "text": "MASFKIVIVCLALLVAVASARRR"
+                },
+                "pattern": "MASFKIVIVCLALLVAVASARR+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 23,
+                  "text": "MASFKIVIVCLALLVAVASARRK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 117,
+          "database": "SP",
+          "id": "NA227_NEMVE",
+          "ac": "B1NWS1-2",
+          "length": 23,
+          "description": "Isoform 2 of N.vectensis toxin 1 2 OS=Nematostella vectensis OX=45351 GN=v1g113065",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 101,
+                "bits": 43.5,
+                "expectation": 0.00051,
+                "identity": 95.7,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 23,
+                  "text": "MASFKIVIVCLALLVAVASARRR"
+                },
+                "pattern": "MASFKIVIVCLALLVAVASARR+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 23,
+                  "text": "MASFKIVIVCLALLVAVASARRK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 118,
+          "database": "SP",
+          "id": "NATX_CALPY",
+          "ac": "P0DY38",
+          "length": 76,
+          "description": "Sea anemone sodium channel inhibitor type I OS=Calliactis polypus OX=656064 GN=c50240_g1_i1 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 102,
+                "bits": 43.9,
+                "expectation": 0.00098,
+                "identity": 30.5,
+                "positives": 48.8,
+                "gaps": 16,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 85,
+                  "text": "IVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKS--YYSIVADCCNQ"
+                },
+                "pattern": "++I  +  +  +AS    +M + D       + G  C C+ DG      + +GI W GSCP GW  CK+  Y+ +  +CC Q",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 75,
+                  "text": "LIIFVVVTVFGLASGLGPNMPAPDLA----KRNGKGCTCN-DG------TTTGIFWAGSCPGGWSYCKTMWYWVVPGECCTQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 119,
+          "database": "SP",
+          "id": "NA245_NEMVE",
+          "ac": "B1NWR7-2",
+          "length": 23,
+          "description": "Isoform 2 of N.vectensis toxin 1 8 OS=Nematostella vectensis OX=45351 GN=v1g113209",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 96,
+                "bits": 41.6,
+                "expectation": 0.0029,
+                "identity": 91.3,
+                "positives": 95.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 23,
+                  "text": "MASFKIVIVCLALLVAVASARRR"
+                },
+                "pattern": "MASFKIVIVCLALLVAVA ARR+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 23,
+                  "text": "MASFKIVIVCLALLVAVACARRK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 120,
+          "database": "SP",
+          "id": "NA240_NEMVE",
+          "ac": "B1NWS8-2",
+          "length": 23,
+          "description": "Isoform 2 of N.vectensis toxin 1 6 OS=Nematostella vectensis OX=45351 GN=v1g113221",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 96,
+                "bits": 41.6,
+                "expectation": 0.0029,
+                "identity": 91.3,
+                "positives": 95.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 23,
+                  "text": "MASFKIVIVCLALLVAVASARRR"
+                },
+                "pattern": "MASFKIVIVCLALLVAVA ARR+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 23,
+                  "text": "MASFKIVIVCLALLVAVACARRK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 121,
+          "database": "SP",
+          "id": "NA239_NEMVE",
+          "ac": "P0CH46-2",
+          "length": 23,
+          "description": "Isoform 2 of N.vectensis toxin 1 5 OS=Nematostella vectensis OX=45351 GN=v1g113166",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 96,
+                "bits": 41.6,
+                "expectation": 0.0029,
+                "identity": 91.3,
+                "positives": 95.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 23,
+                  "text": "MASFKIVIVCLALLVAVASARRR"
+                },
+                "pattern": "MASFKIVIVCLALLVAVA ARR+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 23,
+                  "text": "MASFKIVIVCLALLVAVACARRK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 122,
+          "database": "SP",
+          "id": "NA228_NEMVE",
+          "ac": "B1NWR6-2",
+          "length": 23,
+          "description": "Isoform 2 of N.vectensis toxin 1 3 OS=Nematostella vectensis OX=45351 GN=v1g113139",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 96,
+                "bits": 41.6,
+                "expectation": 0.0029,
+                "identity": 91.3,
+                "positives": 95.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 23,
+                  "text": "MASFKIVIVCLALLVAVASARRR"
+                },
+                "pattern": "MASFKIVIVCLALLVAVA ARR+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 23,
+                  "text": "MASFKIVIVCLALLVAVACARRK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 123,
+          "database": "SP",
+          "id": "NA225_NEMVE",
+          "ac": "B1NWS4-2",
+          "length": 23,
+          "description": "Isoform 2 of N.vectensis toxin 1 1 OS=Nematostella vectensis OX=45351 GN=v1g113108",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 96,
+                "bits": 41.6,
+                "expectation": 0.0029,
+                "identity": 91.3,
+                "positives": 95.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 23,
+                  "text": "MASFKIVIVCLALLVAVASARRR"
+                },
+                "pattern": "MASFKIVIVCLALLVAVA ARR+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 23,
+                  "text": "MASFKIVIVCLALLVAVACARRK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 124,
+          "database": "SP",
+          "id": "NAU1A_EXADI",
+          "ac": "E3P6S4",
+          "length": 90,
+          "description": "Delta-aiptatoxin-Adi1a OS=Exaiptasia diaphana OX=2652724 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 98,
+                "bits": 42.4,
+                "expectation": 0.0052,
+                "identity": 38.8,
+                "positives": 55.1,
+                "gaps": 8,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 37,
+                  "end": 85,
+                  "text": "KRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "KRGIPC CD +  ++           G+C  GWKKC+S  +I  +CC +",
+                "matchSeq": {
+                  "start": 45,
+                  "end": 89,
+                  "text": "KRGIPCRCDKNSDELNGEQS---YMNGNCGDGWKKCRSVNAIF-NCCQR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 125,
+          "database": "SP",
+          "id": "TXCL1_CALPA",
+          "ac": "P14531",
+          "length": 79,
+          "description": "Delta-hormotoxin-Cpt1b OS=Calliactis parasitica OX=6114 PE=1 SV=2",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 96,
+                "bits": 41.6,
+                "expectation": 0.0083,
+                "identity": 40.4,
+                "positives": 61.5,
+                "gaps": 13,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 37,
+                  "end": 85,
+                  "text": "KRGIPCACDSDGPDIRSASLSGIVWMGSCPSG---WKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "++ I C C+ D PD+  + ++G V+  SC  G   W KC +Y + VADCC+Q",
+                "matchSeq": {
+                  "start": 31,
+                  "end": 78,
+                  "text": "EKRIECKCEGDAPDL--SHMTGTVYF-SCKGGDGSWSKCNTY-TAVADCCHQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 126,
+          "database": "SP",
+          "id": "BDS1_URTCR",
+          "ac": "A0A1X9QHL1",
+          "length": 79,
+          "description": "Crassicorin-I OS=Urticina crassicornis OX=45621 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 96,
+                "bits": 41.6,
+                "expectation": 0.0083,
+                "identity": 34.8,
+                "positives": 46.1,
+                "gaps": 20,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 83,
+                  "text": "MASFKIVIVCLALLVAVASARRRDMMSDDELDYH-FSKRGIPCACDSDGPDIRSASLSGIVWMG--SCPSGW---KKCKSYYSIVADCC"
+                },
+                "pattern": "M  F + IV + +LV  A+   RD+ S DE +   F KRG  C C             G  W G  +CPSG    KKC S++ +   CC",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 77,
+                  "text": "MKLFLVSIVLVGMLVLAAARPERDIDSFDEQEEKGFVKRGASCDCH---------PFVGTYWFGISNCPSGHGYRKKCASFFGV---CC"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 127,
+          "database": "TR",
+          "id": "A0A0S1M171_ANESU",
+          "ac": "A0A0S1M171",
+          "length": 65,
+          "description": "Sodium channel toxin protein OS=Anemonia sulcata OX=6108 GN=NaTx PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 95,
+                "bits": 41.2,
+                "expectation": 0.0087,
+                "identity": 31.3,
+                "positives": 47.8,
+                "gaps": 16,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 72,
+                  "text": "IVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKC"
+                },
+                "pattern": "++++  A+ + +ASA       D   D    KRG  C C  D   +     +G +W+  CPSGWK C",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 56,
+                  "text": "MILLFAAVFLTLASA-------DTYEDVDMPKRGFACKCIGDSQKV----WTGTIWLFGCPSGWKVC"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 128,
+          "database": "SP",
+          "id": "NV4_NEMVE",
+          "ac": "A0A5J6K6K4",
+          "length": 81,
+          "description": "N.vectensis toxin 4 OS=Nematostella vectensis OX=45351 PE=1 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 95,
+                "bits": 41.2,
+                "expectation": 0.01,
+                "identity": 30.4,
+                "positives": 50.6,
+                "gaps": 13,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 75,
+                  "text": "MASFKIVIVCLALLVAVASAR--RRDMMSDDEL--DYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSY"
+                },
+                "pattern": "M S  + ++C A+L+   + R  R +   +DEL  D   +KR + C+C+ DG     +  +G  W+  CP GW  C  +",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 73,
+                  "text": "MRSSWMFVICFAMLILYTNGRILRPETSWEDELEDDLANNKRSLACSCE-DG-----SGRTGTHWIFDCPKGWADCGGF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 129,
+          "database": "TR",
+          "id": "A0A913YM11_EXADI",
+          "ac": "A0A913YM11",
+          "length": 92,
+          "description": "Uncharacterized protein OS=Exaiptasia diaphana OX=2652724 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 95,
+                "bits": 41.2,
+                "expectation": 0.02,
+                "identity": 44.9,
+                "positives": 57.1,
+                "gaps": 8,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 37,
+                  "end": 85,
+                  "text": "KRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "KRGIPC C SD  D+     S I   G C  GWKKCK   + +++CC +",
+                "matchSeq": {
+                  "start": 47,
+                  "end": 91,
+                  "text": "KRGIPCKC-SDRSDVLDGEQSYIG--GDCGKGWKKCK-IVNALSNCCQR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 130,
+          "database": "SP",
+          "id": "NA241_NEMVE",
+          "ac": "A7SCE5-2",
+          "length": 23,
+          "description": "Isoform 2 of N.vectensis toxin 1 7 OS=Nematostella vectensis OX=45351 GN=v1g113105",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 90,
+                "bits": 39.3,
+                "expectation": 0.02,
+                "identity": 95.2,
+                "positives": 95.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 21,
+                  "text": "MASFKIVIVCLALLVAVASAR"
+                },
+                "pattern": "M SFKIVIVCLALLVAVASAR",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 21,
+                  "text": "MTSFKIVIVCLALLVAVASAR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 131,
+          "database": "SP",
+          "id": "TXCL2_CALPA",
+          "ac": "P49127",
+          "length": 79,
+          "description": "Delta-hormotoxin-Cpt1a OS=Calliactis parasitica OX=6114 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 92,
+                "bits": 40.0,
+                "expectation": 0.03,
+                "identity": 42.9,
+                "positives": 59.2,
+                "gaps": 14,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 40,
+                  "end": 85,
+                  "text": "IPCACDSDGPDIRSASLSGIVWMGSCPSG---WKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "I C C  D PD+  + ++G V+  SC  G   W KC +Y + VADCC+Q",
+                "matchSeq": {
+                  "start": 34,
+                  "end": 78,
+                  "text": "IECKCKGDAPDL--SHMTGTVYF-SCKGGDGSWSKCNTY-TAVADCCHQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 132,
+          "database": "TR",
+          "id": "A0A0S1M181_ANESU",
+          "ac": "A0A0S1M181",
+          "length": 60,
+          "description": "Sodium channel toxin protein (Fragment) OS=Anemonia sulcata OX=6108 GN=NaTx PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 89,
+                "bits": 38.9,
+                "expectation": 0.06,
+                "identity": 32.4,
+                "positives": 47.3,
+                "gaps": 24,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 12,
+                  "end": 85,
+                  "text": "ALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "A+ +A+ASA       D E+    SKRG  C C  D     +   +G +W+  CP+GW  C+      A CC +",
+                "matchSeq": {
+                  "start": 4,
+                  "end": 59,
+                  "text": "AVFLALASA-------DQEVG--ISKRGFICRCQDD-----TGKSTGTLWVFGCPNGWYSCR----YGASCCRR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 133,
+          "database": "TR",
+          "id": "A7T0H2_NEMVE",
+          "ac": "A7T0H2",
+          "length": 341,
+          "description": "PHD-type domain-containing protein OS=Nematostella vectensis OX=45351 GN=NEMVEDRAFT_v1g220426 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 92,
+                "bits": 40.0,
+                "expectation": 0.16,
+                "identity": 65.5,
+                "positives": 79.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 29,
+                  "text": "MASFKIVIVCLALLVAVASARRRDMMSDD"
+                },
+                "pattern": "MASFKIV VCLALL+A+A+AR  D   D+",
+                "matchSeq": {
+                  "start": 303,
+                  "end": 331,
+                  "text": "MASFKIVFVCLALLLALAAARSNDEQGDE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 134,
+          "database": "TR",
+          "id": "A0A8B6DDX5_MYTGA",
+          "ac": "A0A8B6DDX5",
+          "length": 148,
+          "description": "Uncharacterized protein OS=Mytilus galloprovincialis OX=29158 GN=MGAL_10B063201 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 88,
+                "bits": 38.5,
+                "expectation": 0.36,
+                "identity": 36.0,
+                "positives": 44.2,
+                "gaps": 12,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 85,
+                  "text": "IVIVCLALLVAVASARRRD-MMSDDELDYHFSKRGI----PCACDSDGPDIRSASLSGIVWMGSCPS-GWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "I +V   LLV V ++   D MM D+EL  H  KR +    PCA D       S  L      G C S   +KCK       DCC+Q",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 86,
+                  "text": "ICLVAGLLLVFVGASMANDEMMEDNELANHLVKRSVLPSPPCADDGANCRKSSCCLGSTCVYGKCKSCNPRKCKK----ARDCCDQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 135,
+          "database": "SP",
+          "id": "NV8_NEMVE",
+          "ac": "P0DQR4",
+          "length": 91,
+          "description": "N.vectensis toxin 8 OS=Nematostella vectensis OX=45351 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 85,
+                "bits": 37.4,
+                "expectation": 0.46,
+                "identity": 32.1,
+                "positives": 46.4,
+                "gaps": 15,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 5,
+                  "end": 85,
+                  "text": "KIVIVCLALLVAVASAR---RRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCNQ"
+                },
+                "pattern": "K+ +VCL +LVA    R     D  ++   DY   KR   C C +DG            +MG C  GW +C  +Y ++ DCC +",
+                "matchSeq": {
+                  "start": 6,
+                  "end": 79,
+                  "text": "KVAVVCLVMLVACFVPRVILTDDADTEYNSDYLLPKRA-GCKC-ADGRQ------ETYYFMG-CQGGWYRCSPHY-VIGDCCKK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 136,
+          "database": "TR",
+          "id": "A0AAV3Y8P4_9GAST",
+          "ac": "A0AAV3Y8P4",
+          "length": 366,
+          "description": "C-type mannose receptor 2 OS=Plakobranchus ocellatus OX=259542 GN=PoB_000609600 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 85,
+                "bits": 37.4,
+                "expectation": 1.5,
+                "identity": 42.9,
+                "positives": 51.0,
+                "gaps": 14,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 33,
+                  "end": 74,
+                  "text": "YHFSKR----GIPCACDSDGPD---IRSASLSGIVWMGSCPSGWKKCKS"
+                },
+                "pattern": "Y FS R        AC  DG D   I +A ++  V  G CPSGWK+C S",
+                "matchSeq": {
+                  "start": 47,
+                  "end": 95,
+                  "text": "YWFSNRKTWENARAACQRDGGDLLAIYNAEMNEFVAAGECPSGWKQCPS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 137,
+          "database": "TR",
+          "id": "A0A0A7ACX1_MYTGA",
+          "ac": "A0A0A7ACX1",
+          "length": 119,
+          "description": "Multi-CRP-I 1 OS=Mytilus galloprovincialis OX=29158 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 81,
+                "bits": 35.8,
+                "expectation": 2.7,
+                "identity": 25.6,
+                "positives": 41.0,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 7,
+                  "end": 84,
+                  "text": "VIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCN"
+                },
+                "pattern": "++ CL L+    +    +M+ D+EL ++  KR  PC  + D    +    +     G C    K CK        CCN",
+                "matchSeq": {
+                  "start": 7,
+                  "end": 82,
+                  "text": "LVACLLLVFIGVNMATDEMVEDNELTHNLVKRAAPCGSNGDNCQYKKCCNNFNCVKGRCKP--KSCKRSCRNSRQCCN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 138,
+          "database": "TR",
+          "id": "A0A4D8XXM8_OULSP",
+          "ac": "A0A4D8XXM8",
+          "length": 82,
+          "description": "mRNA OS=Oulactis sp. OX=2093647 GN=U-AITX-Oulsp14 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 79,
+                "bits": 35.0,
+                "expectation": 3.0,
+                "identity": 29.6,
+                "positives": 45.7,
+                "gaps": 14,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 83,
+                  "text": "IVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIR-SASLSGIVWMG--SCPSGWKKCKSYYSIVADCC"
+                },
+                "pattern": "+ +  +ALL+A  +AR    + DD +     KRG PC+C      IR    ++G+ W    +CP G+    S       CC",
+                "matchSeq": {
+                  "start": 7,
+                  "end": 79,
+                  "text": "LYLAVIALLIAATTAR--SFVDDDIIQDELMKRGSPCSC------IRYERIVTGVYWFARKTCPDGYGYDYSCDRWTGICC"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 139,
+          "database": "TR",
+          "id": "A1WGM2_VEREI",
+          "ac": "A1WGM2",
+          "length": 412,
+          "description": "Signal peptide prediction OS=Verminephrobacter eiseniae (strain EF01-2) OX=391735 GN=Veis_1002 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 82,
+                "bits": 36.2,
+                "expectation": 3.8,
+                "identity": 42.6,
+                "positives": 51.9,
+                "gaps": 7,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 18,
+                  "end": 71,
+                  "text": "ASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKK"
+                },
+                "pattern": "AS R RD +S  E DY +   G P ACD  GPD R    +G +  G   S W+K",
+                "matchSeq": {
+                  "start": 328,
+                  "end": 377,
+                  "text": "ASRRVRDWLSPQEWDYWYE--GKPAACDLRGPDGRIVVRAGTLRSGG--SYWRK"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 140,
+          "database": "TR",
+          "id": "A0A4Y5RX14_9CNID",
+          "ac": "A0A4Y5RX14",
+          "length": 82,
+          "description": "Sodium ion channel toxin OS=Edwardsia elegans OX=132404 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 78,
+                "bits": 34.7,
+                "expectation": 4.3,
+                "identity": 37.7,
+                "positives": 48.1,
+                "gaps": 17,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 74,
+                  "text": "MASFKIVIVCLALLVAVASAR---RRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKS"
+                },
+                "pattern": "MASFKI++VCL L   +AS R   R D  + +EL      +   C C SDG        +GI     C SG+  C S",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 67,
+                  "text": "MASFKIMLVCLVLCFVMASGRHHYRND--NPEELGPAQPHKRYDCVC-SDGS-------TGIWKPFGCGSGYAMCAS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 141,
+          "database": "TR",
+          "id": "A0A0K0NJZ7_MYTGA",
+          "ac": "A0A0K0NJZ7",
+          "length": 154,
+          "description": "CRP-I14 OS=Mytilus galloprovincialis OX=29158 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 80,
+                "bits": 35.4,
+                "expectation": 5.1,
+                "identity": 33.3,
+                "positives": 46.0,
+                "gaps": 16,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 8,
+                  "end": 84,
+                  "text": "IVCLALLVAV-ASARRRDMMSDDELDYHFSKRGIPCA------CDSDGP---DIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCN"
+                },
+                "pattern": "+V + LLV V A+    +MMSDD L +   KRG+P        C ++G    D R  S    V +       +KCK+      DCCN",
+                "matchSeq": {
+                  "start": 7,
+                  "end": 89,
+                  "text": "LVAVLLLVFVEANMANEEMMSDDGLVHKLVKRGLPLPPGLKKWCKNEGENCWDFRCCSGLNCVDLTCKSCNQRKCKN----TRDCCN"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 142,
+          "database": "TR",
+          "id": "A0A0S1M169_ANESU",
+          "ac": "A0A0S1M169",
+          "length": 78,
+          "description": "Type III potassium channel toxin protein (Fragment) OS=Anemonia sulcata OX=6108 GN=KTx PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 77,
+                "bits": 34.3,
+                "expectation": 5.6,
+                "identity": 29.6,
+                "positives": 39.5,
+                "gaps": 15,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 5,
+                  "end": 83,
+                  "text": "KIVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWM--GSCPSGWKKCKSYYSIVADCC"
+                },
+                "pattern": "K + +CL +L A       D+ +     +   KR  PC C       +   L G  WM  G CP G+   KS Y     CC",
+                "matchSeq": {
+                  "start": 3,
+                  "end": 73,
+                  "text": "KALFLCLVVLCAAVVFATEDLQN---AKHALIKRAAPCQC-------KGMILFGDQWMWRGDCPGGYGYTKSCYYWPNICC"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 143,
+          "database": "TR",
+          "id": "A0AAQ3Q6N3_9LILI",
+          "ac": "A0AAQ3Q6N3",
+          "length": 245,
+          "description": "Zinc finger PMZ-type domain-containing protein OS=Canna indica OX=4628 GN=Cni_G07167 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 80,
+                "bits": 35.4,
+                "expectation": 6.6,
+                "identity": 46.3,
+                "positives": 58.5,
+                "gaps": 7,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 21,
+                  "end": 58,
+                  "text": "RRRDMMSDDELDYHFSKRGIPCA---CDSDGPDIRSASLSG"
+                },
+                "pattern": "RRRDM  +DE     ++RGI      C+ DG +IRS SL G",
+                "matchSeq": {
+                  "start": 149,
+                  "end": 189,
+                  "text": "RRRDMHEEDESSTRLTRRGITITCHPCNVDGHNIRSCSLRG"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 144,
+          "database": "SP",
+          "id": "BDS3B_BUNGR",
+          "ac": "G0W2H9",
+          "length": 74,
+          "description": "U-actitoxin-Bgr3b OS=Bunodosoma granuliferum OX=31164 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 76,
+                "bits": 33.9,
+                "expectation": 7.3,
+                "identity": 26.8,
+                "positives": 40.2,
+                "gaps": 24,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 4,
+                  "end": 83,
+                  "text": "FKIVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVW--MGSCPSGWKKCKSYYSIVADCC"
+                },
+                "pattern": "F  ++V  +L+ A  +A +         D   +KRG PC C             G+ W  M  CPSG+    + Y  +  CC",
+                "matchSeq": {
+                  "start": 6,
+                  "end": 69,
+                  "text": "FLFLLVVTSLIAASLAAPK---------DVQMTKRGTPCWC---------GQTKGVYWYWMRKCPSGYGYTGNCYHFMGRCC"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 145,
+          "database": "TR",
+          "id": "A0AAV4D0V3_9GAST",
+          "ac": "A0AAV4D0V3",
+          "length": 2435,
+          "description": "Macrophage mannose receptor 1 OS=Plakobranchus ocellatus OX=259542 GN=PoB_006411100 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 80,
+                "bits": 35.4,
+                "expectation": 7.6,
+                "identity": 48.6,
+                "positives": 54.3,
+                "gaps": 9,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 43,
+                  "end": 74,
+                  "text": "ACDSDGPD---IRSASLSGIVWMGSCPSGWKKCKS"
+                },
+                "pattern": "AC  +G D   IR  S S  VW  +CPSGW K  S",
+                "matchSeq": {
+                  "start": 1928,
+                  "end": 1962,
+                  "text": "ACQQNGGDLVTIRDDSTSQFVWASTCPSGWTKSPS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 146,
+          "database": "TR",
+          "id": "A0A4D8Y603_OULSP",
+          "ac": "A0A4D8Y603",
+          "length": 68,
+          "description": "mRNA putative toxin OS=Oulactis sp. OX=2093647 GN=U-AITX-Oulsp3 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 75,
+                "bits": 33.5,
+                "expectation": 9.2,
+                "identity": 30.0,
+                "positives": 48.6,
+                "gaps": 17,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 75,
+                  "text": "IVIVCLALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSY"
+                },
+                "pattern": "++I+C+ +LVA A+      MS++       K+G+ C C   G D+        VW  SCP+   +C  Y",
+                "matchSeq": {
+                  "start": 4,
+                  "end": 61,
+                  "text": "LIILCVVVLVAKATTASDRGMSEE-------KKGVGCKCS--GRDVWGTYW---VWRFSCPNNGYRCDVY"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 147,
+          "database": "TR",
+          "id": "A1CWB6_ASPF1",
+          "ac": "A1CWB6",
+          "length": 391,
+          "description": "Uncharacterized protein OS=Aspergillus fischeri (strain ATCC 1020 / DSM 3700 / CBS 544.65 / FGSC A1164 / JCM 1740 / NRRL 181 / WB 181) OX=331117 GN=NFIA_104060 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 79,
+                "bits": 35.0,
+                "expectation": 9.6,
+                "identity": 33.9,
+                "positives": 53.6,
+                "gaps": 14,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 14,
+                  "end": 69,
+                  "text": "LVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGW"
+                },
+                "pattern": "+VA+ S R   +  DD++D + S+  +P     DGP +RS  L  + W G  P+ W",
+                "matchSeq": {
+                  "start": 260,
+                  "end": 307,
+                  "text": "MVALGSPR---VSKDDDIDPYLSRYSVP----DDGP-VRSVDLVSLTWHGFVPASW"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 148,
+          "database": "TR",
+          "id": "A0A4Y5RXH5_EXADI",
+          "ac": "A0A4Y5RXH5",
+          "length": 72,
+          "description": "Sodium ion channel toxin OS=Exaiptasia diaphana OX=2652724 PE=2 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 75,
+                "bits": 33.5,
+                "expectation": 9.9,
+                "identity": 31.1,
+                "positives": 44.6,
+                "gaps": 16,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 11,
+                  "end": 84,
+                  "text": "LALLVAVASARRRDMMSDDELDYHFSKRGIPCACDSDGPDIRSASLSGIVWMGSCPSGWKKCKSYYSIVADCCN"
+                },
+                "pattern": "L  L+ V  AR     SD+E    F +  + C C +DG         G  + GSCPS +++C  Y      CC+",
+                "matchSeq": {
+                  "start": 10,
+                  "end": 71,
+                  "text": "LVFLIIVIDARYHIPNSDEE---RFGRTIVSCTC-TDGR-------VGFSYPGSCPSNYRQC-GYAPFFGPCCS"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

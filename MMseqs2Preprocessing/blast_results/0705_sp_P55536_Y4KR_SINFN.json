@@ -1,0 +1,5585 @@
+{
+  "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "http://www.ebi.ac.uk/Tools/common/schema/ApplicationResult.xsd",
+  "Header": {
+    "program": {
+      "name": "blastp",
+      "version": "BLASTP 2.16.0+"
+    },
+    "commandLine": {
+      "command": "singularity exec $APPBIN/singularity/ncbiblast:2.16.0 /ncbiblast/bin/blastp -db \"uniprotkb\" -query ncbiblast-R20261113-201638-0332-24353708-p1m.sequence  -num_threads 32 -outfmt 11 -out ncbiblast-R20261113-201638-0332-24353708-p1m.archive -seg no -comp_based_stats F"
+    },
+    "parameters": {
+      "sequences": {
+        "total": 1,
+        "sequence": [
+          {
+            "number": 1,
+            "name": "sp|P55536|Y4KR_SINFN",
+            "type": "PROTEIN",
+            "length": 43
+          }
+        ]
+      },
+      "databases": {
+        "total": 1,
+        "sequences": 154263579,
+        "letters": 60059520377,
+        "database": [
+          {
+            "number": 1,
+            "name": "uniprotkb",
+            "type": "PROTEIN",
+            "created": "2026-11-02T10:56:00+00:00"
+          }
+        ]
+      },
+      "expectationUpper": 10.0,
+      "filter": "F",
+      "gapExtension": 1.0,
+      "gapOpen": 11.0,
+      "matrix": "BLOSUM62"
+    },
+    "timeInfo": {
+      "start": "2026-11-13T20:16:38+00:00",
+      "end": "2026-11-13T20:17:53+00:00",
+      "search": "P0Y0M0DT0H0M75.000S"
+    }
+  },
+  "SequenceSimilaritySearchResult": {
+    "hits": {
+      "total": 158,
+      "hit": [
+        {
+          "number": 1,
+          "database": "SP",
+          "id": "Y4KR_SINFN",
+          "ac": "P55536",
+          "length": 43,
+          "description": "Putative uncharacterized protein y4kR OS=Sinorhizobium fredii (strain NBRC 101917 / NGR234) OX=394 GN=NGR_a02780 PE=5 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 219,
+                "bits": 89.0,
+                "expectation": 1.3e-22,
+                "identity": 100.0,
+                "positives": 100.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 43,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFELSSDGD"
+                },
+                "pattern": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFELSSDGD",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 43,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFELSSDGD"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 2,
+          "database": "TR",
+          "id": "A0ABR6IZQ9_9HYPH",
+          "ac": "A0ABR6IZQ9",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Rhizobium mongolense OX=57676 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 152,
+                "bits": 63.2,
+                "expectation": 1.9e-10,
+                "identity": 83.8,
+                "positives": 89.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M DTA+S+RKDDHLDIVLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MSDTALSRRKDDHLDIVLDRRTAPATVAAGWEYIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 3,
+          "database": "TR",
+          "id": "A0ABY8D8Y3_9HYPH",
+          "ac": "A0ABY8D8Y3",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Sinorhizobium numidicum OX=680248 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 152,
+                "bits": 63.2,
+                "expectation": 1.9e-10,
+                "identity": 83.8,
+                "positives": 89.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M DTA+S+RKDDHLDIVLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MSDTALSRRKDDHLDIVLDRRTAPATVAAGWEYIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 4,
+          "database": "TR",
+          "id": "A0A178YDJ6_9HYPH",
+          "ac": "A0A178YDJ6",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Sinorhizobium glycinis OX=1472378 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 152,
+                "bits": 63.2,
+                "expectation": 1.9e-10,
+                "identity": 83.8,
+                "positives": 89.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M DTA+S+RKDDHLDIVLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MSDTALSRRKDDHLDIVLDRRTAPATVAAGWEYIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 5,
+          "database": "TR",
+          "id": "A0A249PNG5_9HYPH",
+          "ac": "A0A249PNG5",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Sinorhizobium sojae CCBAU 05684 OX=716928 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 152,
+                "bits": 63.2,
+                "expectation": 1.9e-10,
+                "identity": 83.8,
+                "positives": 89.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M DTA+S+RKDDHLDIVLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MSDTALSRRKDDHLDIVLDRRTAPATVAAGWEYIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 6,
+          "database": "TR",
+          "id": "A0A3P3FS97_9HYPH",
+          "ac": "A0A3P3FS97",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Mesorhizobium tamadayense OX=425306 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 152,
+                "bits": 63.2,
+                "expectation": 1.9e-10,
+                "identity": 83.8,
+                "positives": 89.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M DTA+SQRKDDHLDIVLD +TAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MSDTALSQRKDDHLDIVLDRQTAPATVAAGWEYIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 7,
+          "database": "TR",
+          "id": "A0A562P7X8_9HYPH",
+          "ac": "A0A562P7X8",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Mesorhizobium tianshanense OX=39844 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 152,
+                "bits": 63.2,
+                "expectation": 1.9e-10,
+                "identity": 83.8,
+                "positives": 89.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M DTA+S+RKDDHLDIVLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MSDTALSRRKDDHLDIVLDRRTAPATVAAGWEYIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 8,
+          "database": "TR",
+          "id": "A0ABV2DMF1_9HYPH",
+          "ac": "A0ABV2DMF1",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Mesorhizobium shangrilense OX=460060 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 152,
+                "bits": 63.2,
+                "expectation": 1.9e-10,
+                "identity": 83.8,
+                "positives": 89.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M DTA+S+RKDDHLDIVLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MSDTALSRRKDDHLDIVLDRRTAPATVAAGWEYIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 9,
+          "database": "TR",
+          "id": "A0A1H8WHX5_9HYPH",
+          "ac": "A0A1H8WHX5",
+          "length": 371,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Rhizobium tibeticum OX=501024 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 152,
+                "bits": 63.2,
+                "expectation": 2e-10,
+                "identity": 83.8,
+                "positives": 89.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M DTA+S+RKDDHLDIVLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 23,
+                  "end": 59,
+                  "text": "MSDTALSRRKDDHLDIVLDRRTAPATVAAGWEYIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 10,
+          "database": "TR",
+          "id": "W6RNL6_9HYPH",
+          "ac": "W6RNL6",
+          "length": 382,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Rhizobium favelukesii OX=348824 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 152,
+                "bits": 63.2,
+                "expectation": 2e-10,
+                "identity": 83.8,
+                "positives": 89.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M DTA+S+RKDDHLDIVLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 34,
+                  "end": 70,
+                  "text": "MSDTALSRRKDDHLDIVLDRRTAPATVAAGWEYIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 11,
+          "database": "TR",
+          "id": "A0ABU8K7M6_9HYPH",
+          "ac": "A0ABU8K7M6",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Mesorhizobium argentiipisi (SeqCode) OX=3015175 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 149,
+                "bits": 62.0,
+                "expectation": 5e-10,
+                "identity": 81.1,
+                "positives": 86.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M DTA+S+RKDDHLDIVLD RTAP TVAAG E IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MSDTALSRRKDDHLDIVLDRRTAPTTVAAGWESIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 12,
+          "database": "TR",
+          "id": "A0ABY5QWD9_9HYPH",
+          "ac": "A0ABY5QWD9",
+          "length": 361,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Mesorhizobium onobrychidis OX=2775404 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 149,
+                "bits": 62.0,
+                "expectation": 5.1e-10,
+                "identity": 83.8,
+                "positives": 86.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M DTA+S RKDDHLDIVLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MTDTALSGRKDDHLDIVLDRRTAPATVAAGWEYIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 13,
+          "database": "TR",
+          "id": "A0A5N7MR71_9HYPH",
+          "ac": "A0A5N7MR71",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Microvirga tunisiensis OX=2108360 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 148,
+                "bits": 61.6,
+                "expectation": 6.9e-10,
+                "identity": 81.1,
+                "positives": 86.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M DT +S+RKDDHLDIVLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MSDTTLSRRKDDHLDIVLDRRTAPATVAAGWEYIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 14,
+          "database": "TR",
+          "id": "L0KTG9_MESAW",
+          "ac": "L0KTG9",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Mesorhizobium australicum (strain HAMBI 3006 / LMG 24608 / WSM2073) OX=754035 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 147,
+                "bits": 61.2,
+                "expectation": 9.4e-10,
+                "identity": 81.1,
+                "positives": 86.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M DTA+S+RKDDHLDIVLD RTAPA VAAG E IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MTDTALSRRKDDHLDIVLDRRTAPARVAAGWESIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 15,
+          "database": "TR",
+          "id": "A0A6M7UPU8_9HYPH",
+          "ac": "A0A6M7UPU8",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Mesorhizobium erdmanii OX=1777866 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 146,
+                "bits": 60.8,
+                "expectation": 1.3e-09,
+                "identity": 81.1,
+                "positives": 86.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M D A+S+RKDDHLDIVLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MSDIALSRRKDDHLDIVLDRRTAPATVAAGWEYIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 16,
+          "database": "TR",
+          "id": "M5B2Q7_RHILI",
+          "ac": "M5B2Q7",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Rhizobium loti OX=381 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 146,
+                "bits": 60.8,
+                "expectation": 1.3e-09,
+                "identity": 81.1,
+                "positives": 86.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M D A+S+RKDDHLDIVLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MSDIALSRRKDDHLDIVLDRRTAPATVAAGWEYIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 17,
+          "database": "TR",
+          "id": "A0ABY8DKP8_9HYPH",
+          "ac": "A0ABY8DKP8",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Sinorhizobium garamanticum OX=680247 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 145,
+                "bits": 60.5,
+                "expectation": 1.8e-09,
+                "identity": 81.1,
+                "positives": 86.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M D A+S+RKDDHLDIVLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MSDIALSRRKDDHLDIVLDRRTAPATVAAGWEHIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 18,
+          "database": "TR",
+          "id": "A0A5S4YC39_9BRAD",
+          "ac": "A0A5S4YC39",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Bradyrhizobium hipponense OX=2605638 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 141,
+                "bits": 58.9,
+                "expectation": 6.3e-09,
+                "identity": 78.4,
+                "positives": 83.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M DTA+S+RKDDHLDIVLD RTAP  VAAG E IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MSDTAVSRRKDDHLDIVLDRRTAPTKVAAGWEYIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 19,
+          "database": "TR",
+          "id": "A0A0H1R684_9HYPH",
+          "ac": "A0A0H1R684",
+          "length": 360,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Microvirga vignae OX=1225564 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 140,
+                "bits": 58.5,
+                "expectation": 8.7e-09,
+                "identity": 78.4,
+                "positives": 83.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M DTA+S+RKDDHLDIVLD RTA AT AAG E IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MSDTALSRRKDDHLDIVLDRRTATATAAAGWEYIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 20,
+          "database": "TR",
+          "id": "H0HX05_9HYPH",
+          "ac": "H0HX05",
+          "length": 374,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Mesorhizobium alhagi CCNWXJ12-2 OX=1107882 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 140,
+                "bits": 58.5,
+                "expectation": 8.8e-09,
+                "identity": 78.4,
+                "positives": 86.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M DTA+S+RK+DHLDIVLD RTA ATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 23,
+                  "end": 59,
+                  "text": "MSDTALSRRKEDHLDIVLDRRTAAATVAAGWEYIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 21,
+          "database": "TR",
+          "id": "A0A2S6ZLC1_9XANT",
+          "ac": "A0A2S6ZLC1",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Xanthomonas theicola OX=56464 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 139,
+                "bits": 58.2,
+                "expectation": 1.2e-08,
+                "identity": 78.4,
+                "positives": 83.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M D A+S+RK DHLDIVLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MSDDALSRRKGDHLDIVLDRRTAPATVAAGWEWIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 22,
+          "database": "TR",
+          "id": "A0ABU8L3I1_9HYPH",
+          "ac": "A0ABU8L3I1",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Mesorhizobium salmacidum (SeqCode) OX=3015171 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 137,
+                "bits": 57.4,
+                "expectation": 2.2e-08,
+                "identity": 75.7,
+                "positives": 86.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M DTA+S+RK+DHLDI LD+RTA ATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MSDTALSRRKEDHLDIALDQRTARATVAAGWEYIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 23,
+          "database": "TR",
+          "id": "A0ABV2GZE8_9HYPH",
+          "ac": "A0ABV2GZE8",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Mesorhizobium robiniae OX=559315 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 136,
+                "bits": 57.0,
+                "expectation": 3e-08,
+                "identity": 75.7,
+                "positives": 86.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M DTA+S+RKDDHLDIV+D+RTA A VAAG E IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MSDTALSRRKDDHLDIVVDQRTALAAVAAGWEYIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 24,
+          "database": "TR",
+          "id": "A0ACC6N6F1_9HYPH",
+          "ac": "A0ACC6N6F1",
+          "length": 371,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Rhizobium mulingense OX=3031128 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 136,
+                "bits": 57.0,
+                "expectation": 3.1e-08,
+                "identity": 77.1,
+                "positives": 88.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 37,
+                  "text": "DTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "D A+++RKDDHLD+VLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 25,
+                  "end": 59,
+                  "text": "DDALTRRKDDHLDLVLDRRTAPATVAAGWEQIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 25,
+          "database": "TR",
+          "id": "Q8KLD3_RHIEC",
+          "ac": "Q8KLD3",
+          "length": 377,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Rhizobium etli (strain ATCC 51251 / DSM 11541 / JCM 21823 / NBRC 15573 / CFN 42) OX=347834 GN=fni PE=3 SV=2",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 136,
+                "bits": 57.0,
+                "expectation": 3.1e-08,
+                "identity": 77.1,
+                "positives": 88.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 37,
+                  "text": "DTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "D A+++RKDDHLD+VLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 25,
+                  "end": 59,
+                  "text": "DDALTRRKDDHLDLVLDRRTAPATVAAGWEQIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 26,
+          "database": "TR",
+          "id": "A0ABS7M874_9HYPH",
+          "ac": "A0ABS7M874",
+          "length": 377,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Rhizobium croatiense OX=2867516 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 136,
+                "bits": 57.0,
+                "expectation": 3.1e-08,
+                "identity": 77.1,
+                "positives": 88.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 37,
+                  "text": "DTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "D A+++RKDDHLD+VLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 25,
+                  "end": 59,
+                  "text": "DDALTRRKDDHLDLVLDRRTAPATVAAGWEQIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 27,
+          "database": "TR",
+          "id": "G6YG67_9HYPH",
+          "ac": "G6YG67",
+          "length": 381,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Mesorhizobium amorphae CCNWGS0123 OX=1082933 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 136,
+                "bits": 57.0,
+                "expectation": 3.1e-08,
+                "identity": 75.7,
+                "positives": 86.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M DTA+S+RKDDHLDIV+D+RTA A VAAG E IRFE",
+                "matchSeq": {
+                  "start": 33,
+                  "end": 69,
+                  "text": "MSDTALSRRKDDHLDIVVDQRTALAAVAAGWEYIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 28,
+          "database": "TR",
+          "id": "A0A4R3Q6M0_9HYPH",
+          "ac": "A0A4R3Q6M0",
+          "length": 388,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Rhizobium azibense OX=1136135 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 136,
+                "bits": 57.0,
+                "expectation": 3.1e-08,
+                "identity": 77.1,
+                "positives": 88.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 37,
+                  "text": "DTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "D A+++RKDDHLD+VLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 36,
+                  "end": 70,
+                  "text": "DDALTRRKDDHLDLVLDRRTAPATVAAGWEQIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 29,
+          "database": "TR",
+          "id": "A0ABM6CIM9_9HYPH",
+          "ac": "A0ABM6CIM9",
+          "length": 388,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Rhizobium phaseoli OX=396 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 136,
+                "bits": 57.0,
+                "expectation": 3.1e-08,
+                "identity": 77.1,
+                "positives": 88.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 37,
+                  "text": "DTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "D A+++RKDDHLD+VLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 36,
+                  "end": 70,
+                  "text": "DDALTRRKDDHLDLVLDRRTAPATVAAGWEQIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 30,
+          "database": "TR",
+          "id": "A0ACD7KHW1_9HYPH",
+          "ac": "A0ACD7KHW1",
+          "length": 388,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Rhizobium esperanzae OX=1967781 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 136,
+                "bits": 57.0,
+                "expectation": 3.1e-08,
+                "identity": 77.1,
+                "positives": 88.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 37,
+                  "text": "DTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "D A+++RKDDHLD+VLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 36,
+                  "end": 70,
+                  "text": "DDALTRRKDDHLDLVLDRRTAPATVAAGWEQIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 31,
+          "database": "TR",
+          "id": "A0A8T9AL57_9HYPH",
+          "ac": "A0A8T9AL57",
+          "length": 351,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Mesorhizobium intechi OX=537601 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 134,
+                "bits": 56.2,
+                "expectation": 5.7e-08,
+                "identity": 80.0,
+                "positives": 82.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 37,
+                  "text": "DTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "D   S+RKDDHLDIVLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 39,
+                  "text": "DNIPSRRKDDHLDIVLDRRTAPATVAAGWEYIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 32,
+          "database": "TR",
+          "id": "A0A2T4IKN4_9HYPH",
+          "ac": "A0A2T4IKN4",
+          "length": 351,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Mesorhizobium helmanticense OX=1776423 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 134,
+                "bits": 56.2,
+                "expectation": 5.7e-08,
+                "identity": 80.0,
+                "positives": 82.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 37,
+                  "text": "DTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "D   S+RKDDHLDIVLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 39,
+                  "text": "DNIPSRRKDDHLDIVLDRRTAPATVAAGWEYIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 33,
+          "database": "TR",
+          "id": "A0A2A6FKS3_9HYPH",
+          "ac": "A0A2A6FKS3",
+          "length": 351,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Mesorhizobium sanjuanii OX=2037900 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 134,
+                "bits": 56.2,
+                "expectation": 5.7e-08,
+                "identity": 80.0,
+                "positives": 82.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 37,
+                  "text": "DTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "D   S+RKDDHLDIVLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 39,
+                  "text": "DNIPSRRKDDHLDIVLDRRTAPATVAAGWEYIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 34,
+          "database": "TR",
+          "id": "A0ABZ0VIJ8_9HYPH",
+          "ac": "A0ABZ0VIJ8",
+          "length": 351,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Mesorhizobium huakuii OX=28104 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 134,
+                "bits": 56.2,
+                "expectation": 5.7e-08,
+                "identity": 80.0,
+                "positives": 82.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 37,
+                  "text": "DTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "D   S+RKDDHLDIVLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 39,
+                  "text": "DNIPSRRKDDHLDIVLDRRTAPATVAAGWEYIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 35,
+          "database": "TR",
+          "id": "A0A9X1AHR4_9HYPH",
+          "ac": "A0A9X1AHR4",
+          "length": 351,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Aminobacter anthyllidis OX=1035067 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 134,
+                "bits": 56.2,
+                "expectation": 5.7e-08,
+                "identity": 80.0,
+                "positives": 82.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 37,
+                  "text": "DTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "D   S+RKDDHLDIVLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 39,
+                  "text": "DNIPSRRKDDHLDIVLDRRTAPATVAAGWEYIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 36,
+          "database": "TR",
+          "id": "A0ABX6MZ15_9HYPH",
+          "ac": "A0ABX6MZ15",
+          "length": 351,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Mesorhizobium japonicum R7A OX=935547 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 134,
+                "bits": 56.2,
+                "expectation": 5.7e-08,
+                "identity": 80.0,
+                "positives": 82.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 37,
+                  "text": "DTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "D   S+RKDDHLDIVLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 39,
+                  "text": "DNIPSRRKDDHLDIVLDRRTAPATVAAGWEYIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 37,
+          "database": "SP",
+          "id": "IDI2_RHILO",
+          "ac": "Q989L5",
+          "length": 351,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Mesorhizobium japonicum (strain LMG 29417 / CECT 9101 / MAFF 303099) OX=266835 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 134,
+                "bits": 56.2,
+                "expectation": 5.7e-08,
+                "identity": 80.0,
+                "positives": 82.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 37,
+                  "text": "DTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "D   S+RKDDHLDIVLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 39,
+                  "text": "DNIPSRRKDDHLDIVLDRRTAPATVAAGWEYIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 38,
+          "database": "TR",
+          "id": "A0AAE6C278_9HYPH",
+          "ac": "A0AAE6C278",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Rhizobium acidisoli OX=1538158 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 133,
+                "bits": 55.8,
+                "expectation": 7.8e-08,
+                "identity": 73.0,
+                "positives": 86.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M D A+++RKDDHLD+VL+ RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MCDDALTRRKDDHLDLVLNRRTAPATVAAGWEQIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 39,
+          "database": "TR",
+          "id": "A0A7W9CYC9_9HYPH",
+          "ac": "A0A7W9CYC9",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Rhizobium lentis OX=1138194 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 133,
+                "bits": 55.8,
+                "expectation": 7.8e-08,
+                "identity": 73.0,
+                "positives": 86.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M D A+++RKDDHLD+VL+ RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MCDDALTRRKDDHLDLVLNRRTAPATVAAGWEQIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 40,
+          "database": "TR",
+          "id": "A0ABU3YXW3_9HYPH",
+          "ac": "A0ABU3YXW3",
+          "length": 344,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Rhizobium brockwellii OX=3019932 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 130,
+                "bits": 54.7,
+                "expectation": 2e-07,
+                "identity": 73.0,
+                "positives": 81.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M DTA+S+RKDDHLDIVL +RTAPAT A G E I FE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MSDTALSRRKDDHLDIVLAQRTAPATGAGGWEYIHFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 41,
+          "database": "TR",
+          "id": "A0ABX4IZK2_9HYPH",
+          "ac": "A0ABX4IZK2",
+          "length": 344,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Rhizobium anhuiense OX=1184720 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 130,
+                "bits": 54.7,
+                "expectation": 2e-07,
+                "identity": 81.2,
+                "positives": 90.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 37,
+                  "text": "MSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M++RKDDHLD+VLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 32,
+                  "text": "MTRRKDDHLDLVLDRRTAPATVAAGWEQIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 42,
+          "database": "TR",
+          "id": "A0A2A5KJP3_9HYPH",
+          "ac": "A0A2A5KJP3",
+          "length": 350,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Rhizobium sophoriradicis OX=1535245 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 130,
+                "bits": 54.7,
+                "expectation": 2e-07,
+                "identity": 81.2,
+                "positives": 90.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 37,
+                  "text": "MSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M++RKDDHLD+VLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 32,
+                  "text": "MTRRKDDHLDLVLDRRTAPATVAAGWEQIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 43,
+          "database": "TR",
+          "id": "A0A8E3B228_RHILI",
+          "ac": "A0A8E3B228",
+          "length": 350,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Rhizobium loti OX=381 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 130,
+                "bits": 54.7,
+                "expectation": 2e-07,
+                "identity": 77.1,
+                "positives": 80.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 37,
+                  "text": "DTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "D    +RKDDHLDIVLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 5,
+                  "end": 39,
+                  "text": "DNIPGRRKDDHLDIVLDRRTAPATVAAGWEYIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 44,
+          "database": "TR",
+          "id": "A0A432PBF0_9HYPH",
+          "ac": "A0A432PBF0",
+          "length": 350,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Rhizobium vallis OX=634290 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 130,
+                "bits": 54.7,
+                "expectation": 2e-07,
+                "identity": 81.2,
+                "positives": 90.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 37,
+                  "text": "MSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M++RKDDHLD+VLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 32,
+                  "text": "MTRRKDDHLDLVLDRRTAPATVAAGWEQIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 45,
+          "database": "TR",
+          "id": "A0ABX4JKE6_9HYPH",
+          "ac": "A0ABX4JKE6",
+          "length": 350,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Rhizobium hidalgonense OX=1538159 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 130,
+                "bits": 54.7,
+                "expectation": 2e-07,
+                "identity": 81.2,
+                "positives": 90.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 37,
+                  "text": "MSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M++RKDDHLD+VLD RTAPATVAAG E IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 32,
+                  "text": "MTRRKDDHLDLVLDRRTAPATVAAGWEQIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 46,
+          "database": "TR",
+          "id": "A0ABV1YJ98_9HYPH",
+          "ac": "A0ABV1YJ98",
+          "length": 348,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Mesorhizobium opportunistum OX=593909 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 116,
+                "bits": 49.3,
+                "expectation": 1.6e-05,
+                "identity": 73.0,
+                "positives": 78.4,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M DT +S+RKDDHLDIVLD RTA A  AAG E IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 36,
+                  "text": "MSDTKLSRRKDDHLDIVLDRRTARAK-AAGWEYIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 47,
+          "database": "TR",
+          "id": "A0A0K2ZS75_9XANT",
+          "ac": "A0A0K2ZS75",
+          "length": 382,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Xanthomonas graminis pv. arrhenatheri LMG 727 OX=1195923 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 114,
+                "bits": 48.5,
+                "expectation": 3.1e-05,
+                "identity": 64.9,
+                "positives": 70.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M D  +SQRKDDHLDIVLD R A AT  A  + IRFE",
+                "matchSeq": {
+                  "start": 34,
+                  "end": 70,
+                  "text": "MSDRGLSQRKDDHLDIVLDRRAASATATADWDGIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 48,
+          "database": "TR",
+          "id": "A0ABV1Z6V2_9HYPH",
+          "ac": "A0ABV1Z6V2",
+          "length": 348,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Mesorhizobium caraganae OX=483206 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 111,
+                "bits": 47.4,
+                "expectation": 7.8e-05,
+                "identity": 70.3,
+                "positives": 78.4,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M DT +S+RKDDHLDIVL+ RTA A  AAG E IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 36,
+                  "text": "MSDTKLSRRKDDHLDIVLNRRTARAK-AAGWEYIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 49,
+          "database": "TR",
+          "id": "A0ABX5BS96_9XANT",
+          "ac": "A0ABX5BS96",
+          "length": 352,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Xanthomonas bromi OX=56449 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 111,
+                "bits": 47.4,
+                "expectation": 7.8e-05,
+                "identity": 68.6,
+                "positives": 74.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 37,
+                  "text": "DTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "D A+SQRKDDHLDIVL +  A A V AG E IRFE",
+                "matchSeq": {
+                  "start": 11,
+                  "end": 45,
+                  "text": "DDALSQRKDDHLDIVLAQHAASAKVVAGWERIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 50,
+          "database": "TR",
+          "id": "A0ACC6T6S6_9HYPH",
+          "ac": "A0ACC6T6S6",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Mesorhizobium australicum OX=536018 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 109,
+                "bits": 46.6,
+                "expectation": 0.00015,
+                "identity": 62.2,
+                "positives": 67.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M D  +S+RKDDHLDIVLD R A    A G E IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MGDAKLSRRKDDHLDIVLDRRMASGKAAGGWEYIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 51,
+          "database": "TR",
+          "id": "A0ABX3XA01_9BRAD",
+          "ac": "A0ABX3XA01",
+          "length": 84,
+          "description": "Uncharacterized protein OS=Bradyrhizobium canariense OX=255045 GN=BST63_03270 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 102,
+                "bits": 43.9,
+                "expectation": 0.00024,
+                "identity": 62.9,
+                "positives": 77.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 37,
+                  "text": "DTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "DTA+S+  DD+LDIVLD RTA AT+A G + I FE",
+                "matchSeq": {
+                  "start": 22,
+                  "end": 56,
+                  "text": "DTALSRCTDDYLDIVLDRRTAKATLAGGWKYIGFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 52,
+          "database": "TR",
+          "id": "A0ABW9KSD9_XANCT",
+          "ac": "A0ABW9KSD9",
+          "length": 384,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Xanthomonas translucens pv. translucens OX=134875 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 106,
+                "bits": 45.4,
+                "expectation": 0.00038,
+                "identity": 61.5,
+                "positives": 74.4,
+                "gaps": 5,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDER--TAPATVAAGRECIRFE"
+                },
+                "pattern": "M D  +S+RKDDHLDIVLD+R  +A A  AAG + IRFE",
+                "matchSeq": {
+                  "start": 34,
+                  "end": 72,
+                  "text": "MSDCGLSRRKDDHLDIVLDQRMTSATAAAAAGWDRIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 53,
+          "database": "TR",
+          "id": "A0A514EIK3_9XANT",
+          "ac": "A0A514EIK3",
+          "length": 351,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Xanthomonas cerealis pv. cerealis OX=152263 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 100,
+                "bits": 43.1,
+                "expectation": 0.0025,
+                "identity": 59.0,
+                "positives": 69.2,
+                "gaps": 5,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDER--TAPATVAAGRECIRFE"
+                },
+                "pattern": "M D  +S+RKDDHLDIVLD R  +  A  AAG + IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 39,
+                  "text": "MSDCGLSRRKDDHLDIVLDRRATSVTAAAAAGWDRIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 54,
+          "database": "TR",
+          "id": "A0A8J7VSJ6_9GAMM",
+          "ac": "A0A8J7VSJ6",
+          "length": 357,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Coralloluteibacterium stylophorae OX=1776034 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 100,
+                "bits": 43.1,
+                "expectation": 0.0025,
+                "identity": 57.1,
+                "positives": 68.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 37,
+                  "text": "DTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "D A+ +RKDDHLDIVLD+  A +TV  G    RFE",
+                "matchSeq": {
+                  "start": 10,
+                  "end": 44,
+                  "text": "DAALLRRKDDHLDIVLDDERARSTVVTGFSAYRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 55,
+          "database": "TR",
+          "id": "A0ABR9FBR3_9GAMM",
+          "ac": "A0ABR9FBR3",
+          "length": 347,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Halomonas citrativorans OX=2742612 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 98,
+                "bits": 42.4,
+                "expectation": 0.0047,
+                "identity": 56.8,
+                "positives": 70.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+DT ++QRK+DHLDIVL  R A  T+  G E  RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKDTELTQRKNDHLDIVLHPRQAVGTLRPGFEHWRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 56,
+          "database": "TR",
+          "id": "A0ABY5J8C7_9GAMM",
+          "ac": "A0ABY5J8C7",
+          "length": 351,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Phytopseudomonas seleniipraecipitans OX=640205 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 98,
+                "bits": 42.4,
+                "expectation": 0.0047,
+                "identity": 54.1,
+                "positives": 70.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M ++ +S+RKDDHLDIVLD   A   V+AG   I+FE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MNNSDLSRRKDDHLDIVLDRHKASTRVSAGWSTIQFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 57,
+          "database": "TR",
+          "id": "A0ABR9FZ75_9GAMM",
+          "ac": "A0ABR9FZ75",
+          "length": 347,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Halomonas colorata OX=2742615 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 96,
+                "bits": 41.6,
+                "expectation": 0.0087,
+                "identity": 54.1,
+                "positives": 70.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+DT ++QRK+DHLDIVL+   A  T+  G E  RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKDTELTQRKNDHLDIVLNPALARKTIRTGFERWRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 58,
+          "database": "TR",
+          "id": "F6AD49_PSEF1",
+          "ac": "F6AD49",
+          "length": 345,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas fulva (strain 12-X) OX=743720 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 95,
+                "bits": 41.2,
+                "expectation": 0.01,
+                "identity": 48.6,
+                "positives": 75.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+++ +S+RKDDHLDIVLD   A + ++AG   ++FE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKNSDLSRRKDDHLDIVLDRHKATSRISAGWANLQFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 59,
+          "database": "TR",
+          "id": "A0A7Y9XJZ3_9GAMM",
+          "ac": "A0A7Y9XJZ3",
+          "length": 351,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Phytopseudomonas flavescens OX=29435 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 95,
+                "bits": 41.2,
+                "expectation": 0.01,
+                "identity": 51.4,
+                "positives": 67.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M +  +S+RKDDHLDIVLD   A   V+AG   ++FE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MNNNDLSRRKDDHLDIVLDRHKATTRVSAGWASVQFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 60,
+          "database": "TR",
+          "id": "A0A8D4C8G8_9GAMM",
+          "ac": "A0A8D4C8G8",
+          "length": 346,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Stutzerimonas balearica DSM 6083 OX=1123016 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 94,
+                "bits": 40.8,
+                "expectation": 0.02,
+                "identity": 51.4,
+                "positives": 67.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M D  ++ RK+DHLDIVLD     A+ +AG E +RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MADNELTTRKNDHLDIVLDASRRRASASAGFEALRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 61,
+          "database": "TR",
+          "id": "C9Y0E6_CROTZ",
+          "ac": "C9Y0E6",
+          "length": 347,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Cronobacter turicensis (strain DSM 18703 / CCUG 55852 / LMG 23827 / z3032) OX=693216 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 94,
+                "bits": 40.8,
+                "expectation": 0.02,
+                "identity": 56.8,
+                "positives": 64.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+D  +SQRK+DHLDIVL    A  TV  G E  RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKDMELSQRKNDHLDIVLHPERAKQTVRTGFEQWRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 62,
+          "database": "TR",
+          "id": "A0ABY0UU68_PSECE",
+          "ac": "A0ABY0UU68",
+          "length": 351,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas cedrina OX=651740 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 94,
+                "bits": 40.8,
+                "expectation": 0.02,
+                "identity": 45.9,
+                "positives": 67.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M D  +S+RKDDHLDIVL+    P+ +  G + ++FE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MSDNDLSRRKDDHLDIVLNASACPSGIGTGFDALQFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 63,
+          "database": "TR",
+          "id": "A0A1I1W404_PSEOC",
+          "ac": "A0A1I1W404",
+          "length": 345,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas straminea OX=47882 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 93,
+                "bits": 40.4,
+                "expectation": 0.02,
+                "identity": 48.6,
+                "positives": 75.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+++ +S+RKDDHLDIVLD   A + ++AG   ++FE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKNSDLSRRKDDHLDIVLDRYKATSRISAGWAQLQFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 64,
+          "database": "TR",
+          "id": "V5TWR1_9ENTR",
+          "ac": "V5TWR1",
+          "length": 347,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Cronobacter malonaticus OX=413503 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 93,
+                "bits": 40.4,
+                "expectation": 0.02,
+                "identity": 54.1,
+                "positives": 64.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+D  +SQRK+DHLDIVL    A  T+  G E  RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKDKELSQRKNDHLDIVLHPERAKQTIRTGFEQWRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 65,
+          "database": "TR",
+          "id": "A0ACT0PFH5_9ENTR",
+          "ac": "A0ACT0PFH5",
+          "length": 347,
+          "description": "Type 2 isopentenyl-diphosphate Delta-isomerase OS=Yokenella regensburgei OX=158877 GN=fni PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 93,
+                "bits": 40.4,
+                "expectation": 0.02,
+                "identity": 54.1,
+                "positives": 64.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+D  +SQRK+DHLDIVL    A  T+  G E  RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKDKELSQRKNDHLDIVLHPERAKQTIRTGFEHWRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 66,
+          "database": "SP",
+          "id": "IDI2_CROS8",
+          "ac": "A7MPA0",
+          "length": 347,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Cronobacter sakazakii (strain ATCC BAA-894) OX=290339 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 93,
+                "bits": 40.4,
+                "expectation": 0.02,
+                "identity": 54.1,
+                "positives": 64.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+D  +SQRK+DHLDIVL    A  T+  G E  RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKDKELSQRKNDHLDIVLHPERAKQTIRTGFEQWRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 67,
+          "database": "TR",
+          "id": "A0A1I3NLG0_9GAMM",
+          "ac": "A0A1I3NLG0",
+          "length": 351,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Phytopseudomonas argentinensis OX=289370 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 93,
+                "bits": 40.4,
+                "expectation": 0.02,
+                "identity": 48.6,
+                "positives": 70.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M ++ +S+RKDDHLDIVLD   A + ++AG   + FE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MNNSDLSRRKDDHLDIVLDRHKAASRISAGWSEVHFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 68,
+          "database": "TR",
+          "id": "A0A1M7J395_9GAMM",
+          "ac": "A0A1M7J395",
+          "length": 345,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Phytopseudomonas punonensis OX=1220495 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 92,
+                "bits": 40.0,
+                "expectation": 0.03,
+                "identity": 48.6,
+                "positives": 70.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M ++ +S+RKDDHLDIVLD   A + ++AG   + FE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MNNSDLSRRKDDHLDIVLDRHKAASHISAGWSEVHFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 69,
+          "database": "TR",
+          "id": "A0ABR9BWY4_9PSED",
+          "ac": "A0ABR9BWY4",
+          "length": 348,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas coleopterorum OX=1605838 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 92,
+                "bits": 40.0,
+                "expectation": 0.03,
+                "identity": 51.4,
+                "positives": 67.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+   +S+RKDDHLDIVLD   A   + AG + I+FE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKPDELSRRKDDHLDIVLDPLRATTRMGAGWDTIQFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 70,
+          "database": "TR",
+          "id": "A0ABS6NU56_9PSED",
+          "ac": "A0ABS6NU56",
+          "length": 351,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas azadiae OX=2843612 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 92,
+                "bits": 40.0,
+                "expectation": 0.03,
+                "identity": 45.9,
+                "positives": 67.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M D  +S+RKDDHLDIVL+    P+ +  G + ++FE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MSDNDLSRRKDDHLDIVLNASACPSGMGTGFDTVQFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 71,
+          "database": "TR",
+          "id": "A0A089WUJ2_9PSED",
+          "ac": "A0A089WUJ2",
+          "length": 345,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas cremoricolorata OX=157783 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 91,
+                "bits": 39.7,
+                "expectation": 0.04,
+                "identity": 51.4,
+                "positives": 62.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+   +SQRKDDHLDIVLD   A +    G   +RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKKNTLSQRKDDHLDIVLDPHRATSHCHDGWAAVRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 72,
+          "database": "TR",
+          "id": "A0A090UVU1_PSEVU",
+          "ac": "A0A090UVU1",
+          "length": 347,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudescherichia vulneris NBRC 102420 OX=1115515 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 91,
+                "bits": 39.7,
+                "expectation": 0.04,
+                "identity": 55.6,
+                "positives": 66.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 36,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRF"
+                },
+                "pattern": "M+D  + QRK+DHLDIVLD R A    +AG E  RF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 36,
+                  "text": "MKDERLVQRKNDHLDIVLDPRRAVTQASAGFERWRF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 73,
+          "database": "SP",
+          "id": "IDI2_PSEVU",
+          "ac": "Q01335",
+          "length": 347,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudescherichia vulneris OX=566 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 91,
+                "bits": 39.7,
+                "expectation": 0.04,
+                "identity": 55.6,
+                "positives": 66.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 36,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRF"
+                },
+                "pattern": "M+D  + QRK+DHLDIVLD R A    +AG E  RF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 36,
+                  "text": "MKDERLVQRKNDHLDIVLDPRRAVTQASAGFERWRF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 74,
+          "database": "TR",
+          "id": "A0ACG1UH81_9PSED",
+          "ac": "A0ACG1UH81",
+          "length": 348,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas monteilii OX=76759 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 91,
+                "bits": 39.7,
+                "expectation": 0.04,
+                "identity": 54.1,
+                "positives": 64.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+ + +SQRKDDHLDIVL    A + V  G   IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKKSLLSQRKDDHLDIVLAPGQAASAVDPGWSAIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 75,
+          "database": "TR",
+          "id": "A0A089ZQT4_9PSED",
+          "ac": "A0A089ZQT4",
+          "length": 348,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas rhizosphaerae OX=216142 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 91,
+                "bits": 39.7,
+                "expectation": 0.04,
+                "identity": 48.6,
+                "positives": 67.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+   +S+RKDDHLDIVLD   A    +AG + ++FE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKHDELSRRKDDHLDIVLDPLRAGTRASAGWDAVQFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 76,
+          "database": "TR",
+          "id": "A0ABS9ZLD2_9PSED",
+          "ac": "A0ABS9ZLD2",
+          "length": 351,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas maioricensis OX=1766623 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 91,
+                "bits": 39.7,
+                "expectation": 0.04,
+                "identity": 45.9,
+                "positives": 70.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+D  +S+RKDDHL+IVLD+R       +G + ++FE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKDHDLSRRKDDHLNIVLDQRARAQARLSGLDAVQFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 77,
+          "database": "TR",
+          "id": "A0ABP1WCP1_9ENTR",
+          "ac": "A0ABP1WCP1",
+          "length": 347,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Cronobacter dublinensis 1210 OX=1208656 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 90,
+                "bits": 39.3,
+                "expectation": 0.06,
+                "identity": 54.1,
+                "positives": 62.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+D  +SQRK+DHLDIVL    A  T   G E  RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKDKELSQRKNDHLDIVLHPERAKQTTRTGFEQWRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 78,
+          "database": "TR",
+          "id": "A0ABQ6TX70_9ENTR",
+          "ac": "A0ABQ6TX70",
+          "length": 347,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Cronobacter muytjensii OX=413501 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 90,
+                "bits": 39.3,
+                "expectation": 0.06,
+                "identity": 54.1,
+                "positives": 62.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+D  +SQRK+DHLDIVL    A  T   G E  RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKDKELSQRKNDHLDIVLHPERAKQTTRTGFEQWRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 79,
+          "database": "TR",
+          "id": "A0A6M8MU66_9PSED",
+          "ac": "A0A6M8MU66",
+          "length": 351,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas graminis OX=158627 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 90,
+                "bits": 39.3,
+                "expectation": 0.06,
+                "identity": 51.4,
+                "positives": 67.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M  + M +RKDDHLDIVLD R +  +  +G + IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MTHSDMGRRKDDHLDIVLDRRASVRSSFSGLDDIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 80,
+          "database": "TR",
+          "id": "A0ABS9I7F7_9PSED",
+          "ac": "A0ABS9I7F7",
+          "length": 351,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas petrae OX=2912190 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 90,
+                "bits": 39.3,
+                "expectation": 0.06,
+                "identity": 51.4,
+                "positives": 67.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M  + M +RKDDHLDIVLD R +  +  +G + IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MTHSDMGRRKDDHLDIVLDRRASVRSSFSGLDDIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 81,
+          "database": "TR",
+          "id": "A0A2S7EUY4_9XANT",
+          "ac": "A0A2S7EUY4",
+          "length": 354,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Xanthomonas populi OX=53414 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 90,
+                "bits": 39.3,
+                "expectation": 0.06,
+                "identity": 57.1,
+                "positives": 65.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 37,
+                  "text": "DTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "D A+S+RKDDHLDIVL  +   A V  G E I FE",
+                "matchSeq": {
+                  "start": 13,
+                  "end": 47,
+                  "text": "DKALSRRKDDHLDIVLARQATSAPVVPGWERILFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 82,
+          "database": "TR",
+          "id": "A0ABY7HS84_9GAMM",
+          "ac": "A0ABY7HS84",
+          "length": 347,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Rouxiella chamberiensis OX=1513468 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 89,
+                "bits": 38.9,
+                "expectation": 0.08,
+                "identity": 54.1,
+                "positives": 67.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+D  + QRK+DHLDIVL+   A + VA G E  RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKDAELVQRKNDHLDIVLNPDRARSKVATGFERWRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 83,
+          "database": "TR",
+          "id": "A0ABU8ZVV7_9PSED",
+          "ac": "A0ABU8ZVV7",
+          "length": 348,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas shirazensis OX=2745494 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 89,
+                "bits": 38.9,
+                "expectation": 0.08,
+                "identity": 51.4,
+                "positives": 62.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+ + +SQRKDDHLDIVL      A   AG   +RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKKSVLSQRKDDHLDIVLGADKTTAHADAGWAAVRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 84,
+          "database": "TR",
+          "id": "A0A7X1G1U9_9PSED",
+          "ac": "A0A7X1G1U9",
+          "length": 348,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas baltica OX=2762576 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 89,
+                "bits": 38.9,
+                "expectation": 0.08,
+                "identity": 48.6,
+                "positives": 64.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+   +S+RKDDHLDIVLD   A     AG + ++FE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKHDELSRRKDDHLDIVLDPLRAGTRAGAGWDVVQFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 85,
+          "database": "TR",
+          "id": "A0ACT2AQE0_9GAMM",
+          "ac": "A0ACT2AQE0",
+          "length": 361,
+          "description": "Type 2 isopentenyl-diphosphate Delta-isomerase OS=Stutzerimonas urumqiensis OX=638269 GN=HKW98_02720 PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 89,
+                "bits": 38.9,
+                "expectation": 0.08,
+                "identity": 54.5,
+                "positives": 69.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 5,
+                  "end": 37,
+                  "text": "AMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "A+  RK+DHLDIVLD   A +  A+G + IRFE",
+                "matchSeq": {
+                  "start": 17,
+                  "end": 49,
+                  "text": "ALEARKNDHLDIVLDPSRARSVTASGLDAIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 86,
+          "database": "TR",
+          "id": "A0AAC9EWJ5_9ENTR",
+          "ac": "A0AAC9EWJ5",
+          "length": 347,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Cronobacter universalis NCTC 9529 OX=1074000 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 88,
+                "bits": 38.5,
+                "expectation": 0.11,
+                "identity": 52.8,
+                "positives": 63.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 36,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRF"
+                },
+                "pattern": "M+D  +SQRK+DHLDIVL    A  T+  G E  RF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 36,
+                  "text": "MKDKELSQRKNDHLDIVLHPERAKQTIRTGFEQWRF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 87,
+          "database": "TR",
+          "id": "A0A3S0YI65_9GAMM",
+          "ac": "A0A3S0YI65",
+          "length": 347,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Vreelandella populi OX=2498858 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 88,
+                "bits": 38.5,
+                "expectation": 0.11,
+                "identity": 51.4,
+                "positives": 64.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+DT +++RK+DHLDIVLD   A      G E  RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKDTELTRRKNDHLDIVLDPALAMKKTRTGFERWRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 88,
+          "database": "TR",
+          "id": "A0A3S0XQQ3_9GAMM",
+          "ac": "A0A3S0XQQ3",
+          "length": 347,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Vreelandella nanhaiensis OX=1258546 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 87,
+                "bits": 38.1,
+                "expectation": 0.15,
+                "identity": 51.4,
+                "positives": 64.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+DT +++RK+DHLDIVLD   A      G E  RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKDTELTRRKNDHLDIVLDPALAIKKTRTGFEHWRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 89,
+          "database": "TR",
+          "id": "K8A1Y7_9ENTR",
+          "ac": "K8A1Y7",
+          "length": 347,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Cronobacter condimenti 1330 OX=1073999 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 87,
+                "bits": 38.1,
+                "expectation": 0.15,
+                "identity": 51.4,
+                "positives": 62.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+D  +SQRK+DHLDIVL    A   +  G E  RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKDKELSQRKNDHLDIVLHPERAKQKIRTGFEHWRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 90,
+          "database": "TR",
+          "id": "A0ABQ2GQL9_9PSED",
+          "ac": "A0ABQ2GQL9",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas asuensis OX=1825787 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 87,
+                "bits": 38.1,
+                "expectation": 0.15,
+                "identity": 45.9,
+                "positives": 70.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M D  ++ RK+DHLDIVLD + A +++  G E ++FE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MVDWELASRKNDHLDIVLDPKRALSSITTGFEQVQFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 91,
+          "database": "TR",
+          "id": "A0ABS1X6X7_PSEC1",
+          "ac": "A0ABS1X6X7",
+          "length": 351,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas cannabina pv. alisalensis OX=757414 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 87,
+                "bits": 38.1,
+                "expectation": 0.15,
+                "identity": 43.2,
+                "positives": 70.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M ++ + +RKDDHLDIVL++R A +    G + ++FE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MDNSDLGRRKDDHLDIVLEQRGAGSGAVTGLDAVQFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 92,
+          "database": "TR",
+          "id": "A0A1X0NCP1_9PSED",
+          "ac": "A0A1X0NCP1",
+          "length": 354,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas floridensis OX=1958950 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 87,
+                "bits": 38.1,
+                "expectation": 0.15,
+                "identity": 51.4,
+                "positives": 75.7,
+                "gaps": 5,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M  + +S+RKDDHLDIVL++R+A +   AG + +RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 35,
+                  "text": "MDKSDLSRRKDDHLDIVLEQRSAGS--GAGFDALRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 93,
+          "database": "TR",
+          "id": "Q2VJ79_9ENTR",
+          "ac": "Q2VJ79",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Enterobacteriaceae bacterium DC404 OX=338905 GN=idi PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 86,
+                "bits": 37.7,
+                "expectation": 0.2,
+                "identity": 48.6,
+                "positives": 64.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+D  + QRK+DHLDIVL    A +T+  G +  RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKDAHLVQRKNDHLDIVLHPDRAMSTIRTGFDAWRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 94,
+          "database": "TR",
+          "id": "A0ACT0NWS4_STUCH",
+          "ac": "A0ACT0NWS4",
+          "length": 349,
+          "description": "Type 2 isopentenyl-diphosphate Delta-isomerase OS=Stutzerimonas chloritidismutans OX=203192 GN=fni PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 86,
+                "bits": 37.7,
+                "expectation": 0.2,
+                "identity": 48.6,
+                "positives": 67.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M    +++RK+DHLDIVLD R A +TV +G   + FE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MSKETIAERKNDHLDIVLDPRRACSTVDSGFAALTFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 95,
+          "database": "TR",
+          "id": "A0A2P8VGN0_9ENTR",
+          "ac": "A0A2P8VGN0",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Siccibacter turicensis OX=357233 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 86,
+                "bits": 37.7,
+                "expectation": 0.2,
+                "identity": 48.6,
+                "positives": 64.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+D  + QRK+DHLDIVL    A +T+  G +  RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKDAHLVQRKNDHLDIVLHPDRAMSTIRTGFDAWRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 96,
+          "database": "TR",
+          "id": "A0ABR9A478_9PSED",
+          "ac": "A0ABR9A478",
+          "length": 351,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas lutea OX=243924 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 86,
+                "bits": 37.7,
+                "expectation": 0.2,
+                "identity": 51.4,
+                "positives": 62.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M  T   +RKDDHLDIVLD R    +  +G + IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MTHTETGRRKDDHLDIVLDRRANVRSSFSGLDDIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 97,
+          "database": "TR",
+          "id": "A0AAJ0LLC1_9PSED",
+          "ac": "A0AAJ0LLC1",
+          "length": 348,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas parafulva OX=157782 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 85,
+                "bits": 37.4,
+                "expectation": 0.28,
+                "identity": 51.4,
+                "positives": 62.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M  + +SQRKDDHLDIVL   +    V AG   +RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MNKSPLSQRKDDHLDIVLATGSTSHGVDAGWSALRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 98,
+          "database": "TR",
+          "id": "A0ABS3J8F1_9HYPH",
+          "ac": "A0ABS3J8F1",
+          "length": 358,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Jiella sonneratiae OX=2816856 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 85,
+                "bits": 37.4,
+                "expectation": 0.28,
+                "identity": 50.0,
+                "positives": 65.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 37,
+                  "text": "MSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "++ RK DH+DIVL  R  P  VA G + +RFE",
+                "matchSeq": {
+                  "start": 18,
+                  "end": 49,
+                  "text": "IAARKSDHIDIVLGSRREPPRVATGLDAVRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 99,
+          "database": "TR",
+          "id": "A0ABU9M3Q6_STUCH",
+          "ac": "A0ABU9M3Q6",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Stutzerimonas chloritidismutans OX=203192 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 84,
+                "bits": 37.0,
+                "expectation": 0.38,
+                "identity": 45.9,
+                "positives": 64.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M    +++RK+DHLDIVLD R A + + AG   + FE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MTKETIAERKNDHLDIVLDPRRACSVIDAGYAALTFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 100,
+          "database": "TR",
+          "id": "A0A562QAG4_9PSED",
+          "ac": "A0A562QAG4",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas duriflava OX=459528 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 84,
+                "bits": 37.0,
+                "expectation": 0.38,
+                "identity": 48.6,
+                "positives": 64.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M D  ++ RK+DHLDIVLD + A  T+  G E + FE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MVDWELASRKNDHLDIVLDPQRALNTIRTGFEQLHFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 101,
+          "database": "TR",
+          "id": "A0A2N5EB85_9GAMM",
+          "ac": "A0A2N5EB85",
+          "length": 347,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Chimaeribacter coloradensis OX=2060068 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 83,
+                "bits": 36.6,
+                "expectation": 0.52,
+                "identity": 48.6,
+                "positives": 62.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+D  + +RK+DHLDIVL    A + V  G E  RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKDAELIKRKNDHLDIVLHPAQAVSRVTTGFERFRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 102,
+          "database": "TR",
+          "id": "A0ACG5BCG0_9GAMM",
+          "ac": "A0ACG5BCG0",
+          "length": 347,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Erwinia tasmaniensis OX=338565 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 83,
+                "bits": 36.6,
+                "expectation": 0.52,
+                "identity": 48.6,
+                "positives": 64.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+D  + QRK+DHLDIVL+   A + +  G E  RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKDADLIQRKNDHLDIVLNPARAVSRIRTGFERWRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 103,
+          "database": "TR",
+          "id": "A0A2T0V9G3_9GAMM",
+          "ac": "A0A2T0V9G3",
+          "length": 347,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Vreelandella songnenensis OX=1176243 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 83,
+                "bits": 36.6,
+                "expectation": 0.52,
+                "identity": 48.6,
+                "positives": 64.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+++ ++QRK+DHLDIVLD   A      G E  RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MQESELTQRKNDHLDIVLDPALAVQKTRTGFERWRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 104,
+          "database": "TR",
+          "id": "A0ACT0CFF6_9PSED",
+          "ac": "A0ACT0CFF6",
+          "length": 348,
+          "description": "Type 2 isopentenyl-diphosphate Delta-isomerase OS=Pseudomonas alloputida OX=2093743 GN=fni PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 83,
+                "bits": 36.6,
+                "expectation": 0.52,
+                "identity": 48.6,
+                "positives": 59.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+ + +SQRKDDHLDIVL        V  G   +RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKKSPLSQRKDDHLDIVLTAAATAHGVDPGWSALRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 105,
+          "database": "TR",
+          "id": "A0A923GPH5_9PSED",
+          "ac": "A0A923GPH5",
+          "length": 348,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas vlassakiae OX=485888 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 83,
+                "bits": 36.6,
+                "expectation": 0.52,
+                "identity": 48.6,
+                "positives": 56.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+   +SQRKDDHLDIVL     P     G   +RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKKNPLSQRKDDHLDIVLAAGNNPLGADPGWSSVRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 106,
+          "database": "TR",
+          "id": "A0ABT4IQS5_9GAMM",
+          "ac": "A0ABT4IQS5",
+          "length": 353,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Vreelandella janggokensis OX=370767 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 83,
+                "bits": 36.6,
+                "expectation": 0.52,
+                "identity": 52.8,
+                "positives": 61.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 36,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRF"
+                },
+                "pattern": "M D +M +RK+DHLDIVLD R A A    G    RF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 36,
+                  "text": "MTDDSMVKRKNDHLDIVLDARRANARTLTGFADYRF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 107,
+          "database": "TR",
+          "id": "A0A2X2CP66_PSELU",
+          "ac": "A0A2X2CP66",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas luteola OX=47886 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 82,
+                "bits": 36.2,
+                "expectation": 0.72,
+                "identity": 45.9,
+                "positives": 67.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M D  ++ RK+DHLDIVLD   A +++  G E I+F+",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MVDWELASRKNDHLDIVLDPARALSSITTGFEQIQFQ"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 108,
+          "database": "TR",
+          "id": "A0A0M2KIH5_9GAMM",
+          "ac": "A0A0M2KIH5",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Erwinia tracheiphila OX=65700 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 82,
+                "bits": 36.2,
+                "expectation": 0.72,
+                "identity": 56.2,
+                "positives": 75.0,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 37,
+                  "text": "MSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "+SQRKDDHLDIVL ++T   T  AG + ++FE",
+                "matchSeq": {
+                  "start": 7,
+                  "end": 37,
+                  "text": "LSQRKDDHLDIVLRQKTTSHT-TAGWDFVQFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 109,
+          "database": "TR",
+          "id": "A0ABY6JKU4_9ENTR",
+          "ac": "A0ABY6JKU4",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Siccibacter colletis OX=1505757 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 82,
+                "bits": 36.2,
+                "expectation": 0.72,
+                "identity": 48.6,
+                "positives": 64.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+D  + QRK+DHLDIVL+   A  T+  G +  RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKDAHLVQRKNDHLDIVLNPGRAVNTIRTGFDDWRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 110,
+          "database": "TR",
+          "id": "A0ABX3XJ98_9GAMM",
+          "ac": "A0ABX3XJ98",
+          "length": 357,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Lonsdalea iberica OX=1082703 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 82,
+                "bits": 36.2,
+                "expectation": 0.72,
+                "identity": 54.5,
+                "positives": 78.8,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 5,
+                  "end": 37,
+                  "text": "AMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "A+SQRK+DHLDIVL ++ A  T +AG + ++FE",
+                "matchSeq": {
+                  "start": 6,
+                  "end": 37,
+                  "text": "ALSQRKNDHLDIVLRQKAASHT-SAGWDLVQFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 111,
+          "database": "TR",
+          "id": "A0A365TPY7_9GAMM",
+          "ac": "A0A365TPY7",
+          "length": 347,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Vreelandella sulfidaeris OX=115553 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 81,
+                "bits": 35.8,
+                "expectation": 0.98,
+                "identity": 48.6,
+                "positives": 64.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M ++ ++QRK+DHLDIVL+   A  T   G E  RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MTESELTQRKNDHLDIVLNPSLAGHTTRTGFEHWRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 112,
+          "database": "TR",
+          "id": "A0ACC6JXK5_9PSED",
+          "ac": "A0ACC6JXK5",
+          "length": 348,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas hunanensis OX=1247546 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 81,
+                "bits": 35.8,
+                "expectation": 0.98,
+                "identity": 51.4,
+                "positives": 59.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+ + +SQRKDDHLDIVL    A      G   IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKKSFLSQRKDDHLDIVLAPTPAGPRQDPGWSAIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 113,
+          "database": "TR",
+          "id": "A0ABW8NZU2_9PSED",
+          "ac": "A0ABW8NZU2",
+          "length": 348,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas urmiensis OX=2745493 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 81,
+                "bits": 35.8,
+                "expectation": 0.98,
+                "identity": 51.4,
+                "positives": 59.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+ + +SQRKDDHLDIVL    A      G   IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKKSFLSQRKDDHLDIVLAPDPAQLRQDPGFSAIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 114,
+          "database": "TR",
+          "id": "A0ABT6IEC5_9PSED",
+          "ac": "A0ABT6IEC5",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas flavocrustae OX=2991719 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 81,
+                "bits": 35.8,
+                "expectation": 0.98,
+                "identity": 47.2,
+                "positives": 61.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 36,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRF"
+                },
+                "pattern": "M D  ++ RK+DHLDIVLD   A + V  G +  RF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 36,
+                  "text": "MVDWELASRKNDHLDIVLDPHKARSAVTTGFDAYRF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 115,
+          "database": "TR",
+          "id": "A0ABX3IK95_9PSED",
+          "ac": "A0ABX3IK95",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas oryzihabitans OX=47885 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 81,
+                "bits": 35.8,
+                "expectation": 0.98,
+                "identity": 47.2,
+                "positives": 61.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 36,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRF"
+                },
+                "pattern": "M D  ++ RK+DHLDIVLD   A + V  G +  RF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 36,
+                  "text": "MVDWELASRKNDHLDIVLDPHKARSAVTTGFDAYRF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 116,
+          "database": "TR",
+          "id": "A0ABZ2FXD0_9PSED",
+          "ac": "A0ABZ2FXD0",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas benzopyrenica OX=2993566 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 81,
+                "bits": 35.8,
+                "expectation": 0.98,
+                "identity": 47.2,
+                "positives": 61.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 36,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRF"
+                },
+                "pattern": "M D  ++ RK+DHLDIVLD   A + V  G +  RF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 36,
+                  "text": "MVDWELASRKNDHLDIVLDPHKARSAVTTGFDAYRF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 117,
+          "database": "TR",
+          "id": "A0ABZ0YNB7_9GAMM",
+          "ac": "A0ABZ0YNB7",
+          "length": 353,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Vreelandella neptunia OX=115551 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 81,
+                "bits": 35.8,
+                "expectation": 0.98,
+                "identity": 50.0,
+                "positives": 61.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 36,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRF"
+                },
+                "pattern": "M D +M +RK+DHLDIVLD R A  +   G    RF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 36,
+                  "text": "MTDDSMVKRKNDHLDIVLDARRANTSTLTGFADYRF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 118,
+          "database": "TR",
+          "id": "A0A246RX67_9GAMM",
+          "ac": "A0A246RX67",
+          "length": 353,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Halomonas campaniensis OX=213554 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 81,
+                "bits": 35.8,
+                "expectation": 0.98,
+                "identity": 50.0,
+                "positives": 61.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 36,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRF"
+                },
+                "pattern": "M D +M +RK+DHLDIVLD R A  +   G    RF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 36,
+                  "text": "MTDDSMVKRKNDHLDIVLDARRANTSTLTGFADYRF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 119,
+          "database": "TR",
+          "id": "A0A365PQ59_9GAMM",
+          "ac": "A0A365PQ59",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Stutzerimonas zhaodongensis OX=1176257 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 80,
+                "bits": 35.4,
+                "expectation": 1.3,
+                "identity": 45.9,
+                "positives": 62.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M    +++RK+DHLDIVLD R A + V  G   + FE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MTKETIAERKNDHLDIVLDPRRACSAVDPGYAALTFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 120,
+          "database": "TR",
+          "id": "A0ABY0ZZD1_9GAMM",
+          "ac": "A0ABY0ZZD1",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Stutzerimonas xanthomarina OX=271420 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 80,
+                "bits": 35.4,
+                "expectation": 1.3,
+                "identity": 43.2,
+                "positives": 64.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M   ++++RK+DHLDIVLD R A + +  G   + FE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MTKESIAERKNDHLDIVLDPRRACSVIDPGYAALTFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 121,
+          "database": "TR",
+          "id": "A0A7X3KS13_9GAMM",
+          "ac": "A0A7X3KS13",
+          "length": 350,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Vreelandella zhuhanensis OX=2684210 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 80,
+                "bits": 35.4,
+                "expectation": 1.3,
+                "identity": 50.0,
+                "positives": 58.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 36,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRF"
+                },
+                "pattern": "M D  + +RK+DHLDIVLD R A A    G    RF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 36,
+                  "text": "MTDEGLVKRKNDHLDIVLDARRATAPTLTGFADYRF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 122,
+          "database": "TR",
+          "id": "A0A4Q1JRQ1_9GAMM",
+          "ac": "A0A4Q1JRQ1",
+          "length": 358,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudoxanthomonas composti OX=2137479 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 80,
+                "bits": 35.4,
+                "expectation": 1.3,
+                "identity": 58.6,
+                "positives": 69.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 9,
+                  "end": 37,
+                  "text": "RKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "RK+DHLDIVLD+R A A    G +  RFE",
+                "matchSeq": {
+                  "start": 16,
+                  "end": 44,
+                  "text": "RKNDHLDIVLDQRRALARTRTGLDGYRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 123,
+          "database": "TR",
+          "id": "A0A0U5KWM6_9GAMM",
+          "ac": "A0A0U5KWM6",
+          "length": 344,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Duffyella gerundensis OX=1619313 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 79,
+                "bits": 35.0,
+                "expectation": 1.8,
+                "identity": 48.6,
+                "positives": 59.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+D  + QRK+DHLDIVL+   A      G E  RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKDPDLLQRKNDHLDIVLNPNRAVKQTTTGFERWRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 124,
+          "database": "TR",
+          "id": "A0ABR7Z1F3_9PSED",
+          "ac": "A0ABR7Z1F3",
+          "length": 346,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas typographi OX=2715964 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 79,
+                "bits": 35.0,
+                "expectation": 1.8,
+                "identity": 45.7,
+                "positives": 65.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 3,
+                  "end": 37,
+                  "text": "DTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "+T +  RK+DHLDI+L+ +  P T A G +  RFE",
+                "matchSeq": {
+                  "start": 2,
+                  "end": 36,
+                  "text": "ETDLVHRKNDHLDIILNAQRDPVTQANGFDRFRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 125,
+          "database": "TR",
+          "id": "A0A2N5EA09_9GAMM",
+          "ac": "A0A2N5EA09",
+          "length": 347,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Chimaeribacter californicus OX=2060067 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 79,
+                "bits": 35.0,
+                "expectation": 1.8,
+                "identity": 48.6,
+                "positives": 62.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+D  + +RK+DHLDIVL    A + V  G E  RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKDAELIKRKNDHLDIVLHPARAVSRVRTGFERWRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 126,
+          "database": "TR",
+          "id": "A0A2N5EQG3_9GAMM",
+          "ac": "A0A2N5EQG3",
+          "length": 347,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Chimaeribacter arupi OX=2060066 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 79,
+                "bits": 35.0,
+                "expectation": 1.8,
+                "identity": 48.6,
+                "positives": 62.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+D  + +RK+DHLDIVL    A + V  G E  RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKDAELIKRKNDHLDIVLHPARAVSRVRTGFERWRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 127,
+          "database": "TR",
+          "id": "A0ABS5JEF9_9GAMM",
+          "ac": "A0ABS5JEF9",
+          "length": 347,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Nissabacter archeti OX=1917880 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 79,
+                "bits": 35.0,
+                "expectation": 1.8,
+                "identity": 48.6,
+                "positives": 62.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+D  + +RK+DHLDIVL    A + V  G E  RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKDAELIKRKNDHLDIVLHPARAVSRVRTGFERWRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 128,
+          "database": "TR",
+          "id": "A0ABS4C3J5_9PSED",
+          "ac": "A0ABS4C3J5",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas alliivorans OX=2810613 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 79,
+                "bits": 35.0,
+                "expectation": 1.8,
+                "identity": 53.1,
+                "positives": 71.9,
+                "gaps": 6,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 37,
+                  "text": "MSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "+S+RKDDHLDIVL +R A +    G + +RFE",
+                "matchSeq": {
+                  "start": 6,
+                  "end": 35,
+                  "text": "LSRRKDDHLDIVLQQRCAGSD--TGLDAVRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 129,
+          "database": "TR",
+          "id": "A0A1W2CSD2_9HYPH",
+          "ac": "A0A1W2CSD2",
+          "length": 354,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Fulvimarina manganoxydans OX=937218 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 79,
+                "bits": 35.0,
+                "expectation": 1.8,
+                "identity": 58.6,
+                "positives": 69.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 9,
+                  "end": 37,
+                  "text": "RKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "RK DHLDIVL+ R A    A+G + IRFE",
+                "matchSeq": {
+                  "start": 16,
+                  "end": 44,
+                  "text": "RKSDHLDIVLEPRLAGRRAASGLDDIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 130,
+          "database": "TR",
+          "id": "A0A9K3KEX6_9STRA",
+          "ac": "A0A9K3KEX6",
+          "length": 627,
+          "description": "Pyridoxal-dependent decarboxylase OS=Nitzschia inconspicua OX=303405 GN=IV203_007431 PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 79,
+                "bits": 35.0,
+                "expectation": 1.9,
+                "identity": 35.7,
+                "positives": 69.0,
+                "gaps": 12,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 4,
+                  "end": 40,
+                  "text": "TAMSQRKDDHLDIVLDERTA-----PATVAAGRECIRFELSS"
+                },
+                "pattern": "+++ Q   DH D+V+DE ++     P+TV++  EC+R+E+S+",
+                "matchSeq": {
+                  "start": 19,
+                  "end": 60,
+                  "text": "SSLQQDNKDHNDVVIDEVSSCITWLPSTVSSFEECVRYEIST"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 131,
+          "database": "TR",
+          "id": "A0ACC5VQ44_9GAMM",
+          "ac": "A0ACC5VQ44",
+          "length": 347,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Vreelandella aquamarina OX=77097 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 78,
+                "bits": 34.7,
+                "expectation": 2.5,
+                "identity": 45.9,
+                "positives": 64.9,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+++ ++QRK+DHLDIVL+   A      G E  RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MQESELTQRKNDHLDIVLNPALAVQKTRTGFERWRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 132,
+          "database": "TR",
+          "id": "Q2VJ67_9ENTR",
+          "ac": "Q2VJ67",
+          "length": 344,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Enterobacteriaceae bacterium DC413 OX=338907 GN=idi PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 77,
+                "bits": 34.3,
+                "expectation": 3.5,
+                "identity": 54.8,
+                "positives": 77.4,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 31,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGR"
+                },
+                "pattern": "M+DT +++RK+DHLDIVL   TAPA+ +  R",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 30,
+                  "text": "MKDTDLTKRKNDHLDIVL-RNTAPASGSFAR"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 133,
+          "database": "TR",
+          "id": "A0A1H0DPR8_9HYPH",
+          "ac": "A0A1H0DPR8",
+          "length": 344,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Aureimonas jatrophae OX=1166073 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 77,
+                "bits": 34.3,
+                "expectation": 3.5,
+                "identity": 55.2,
+                "positives": 69.0,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 9,
+                  "end": 37,
+                  "text": "RKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "RKD HLD+VL  R A   V++G + IRFE",
+                "matchSeq": {
+                  "start": 10,
+                  "end": 38,
+                  "text": "RKDQHLDLVLASRGAGTPVSSGFDAIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 134,
+          "database": "TR",
+          "id": "A0ACT2EFM6_9ENTR",
+          "ac": "A0ACT2EFM6",
+          "length": 346,
+          "description": "Type 2 isopentenyl-diphosphate Delta-isomerase OS=Franconibacter helveticus 1159 OX=1405499 GN=fni PE=4 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 77,
+                "bits": 34.3,
+                "expectation": 3.5,
+                "identity": 60.0,
+                "positives": 63.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 8,
+                  "end": 37,
+                  "text": "QRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "QRK+DHLDIVLD   A   V  G E  RFE",
+                "matchSeq": {
+                  "start": 7,
+                  "end": 36,
+                  "text": "QRKNDHLDIVLDPARATNKVTTGFERWRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 135,
+          "database": "TR",
+          "id": "A0A383RUT2_9PSED",
+          "ac": "A0A383RUT2",
+          "length": 348,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas reidholzensis OX=1785162 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 77,
+                "bits": 34.3,
+                "expectation": 3.5,
+                "identity": 51.4,
+                "positives": 59.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+ + +SQRKDDHLDIVL    A      G   IRFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKKSFLSQRKDDHLDIVLAPAEALQRQDPGWSQIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 136,
+          "database": "TR",
+          "id": "A0ABV4ZEK0_9PSED",
+          "ac": "A0ABV4ZEK0",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas boreofloridensis OX=3064348 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 77,
+                "bits": 34.3,
+                "expectation": 3.5,
+                "identity": 47.4,
+                "positives": 57.9,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTA-PATVAAGRECIRFE"
+                },
+                "pattern": "M +  +SQRK+DHLDIVL      P    AG   +RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 38,
+                  "text": "MNENMLSQRKNDHLDIVLASAAGNPGDDGAGWSALRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 137,
+          "database": "TR",
+          "id": "A0AAI8KAN2_9PSED",
+          "ac": "A0AAI8KAN2",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas parafulva OX=157782 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 77,
+                "bits": 34.3,
+                "expectation": 3.5,
+                "identity": 47.4,
+                "positives": 57.9,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTA-PATVAAGRECIRFE"
+                },
+                "pattern": "M +  +SQRK+DHLDIVL      P    AG   +RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 38,
+                  "text": "MNENMLSQRKNDHLDIVLASAAGKPGDDGAGWSALRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 138,
+          "database": "TR",
+          "id": "A0A9X1VZZ0_9GAMM",
+          "ac": "A0A9X1VZZ0",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Stutzerimonas marianensis OX=2929513 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 77,
+                "bits": 34.3,
+                "expectation": 3.5,
+                "identity": 50.0,
+                "positives": 68.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 37,
+                  "text": "MSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "+++RK+DHLDIVLD R A + V  G   + FE",
+                "matchSeq": {
+                  "start": 6,
+                  "end": 37,
+                  "text": "IAERKNDHLDIVLDPRRACSLVDPGYAALTFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 139,
+          "database": "TR",
+          "id": "A0AAD0SFR5_9GAMM",
+          "ac": "A0AAD0SFR5",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Lonsdalea britannica OX=1082704 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 77,
+                "bits": 34.3,
+                "expectation": 3.5,
+                "identity": 54.5,
+                "positives": 78.8,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 5,
+                  "end": 37,
+                  "text": "AMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "A+SQRK+DHLDIVL ++ A +  +AG + I+FE",
+                "matchSeq": {
+                  "start": 6,
+                  "end": 37,
+                  "text": "ALSQRKNDHLDIVLRQQ-ADSPTSAGWDRIQFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 140,
+          "database": "TR",
+          "id": "A0A839V575_9GAMM",
+          "ac": "A0A839V575",
+          "length": 353,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Halomonas cerina OX=447424 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 77,
+                "bits": 34.3,
+                "expectation": 3.5,
+                "identity": 53.3,
+                "positives": 63.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 30,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAG"
+                },
+                "pattern": "M D  + +RK+DHLDIVLD R A A    G",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 30,
+                  "text": "MADDGLVKRKNDHLDIVLDARRAAAPTLTG"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 141,
+          "database": "TR",
+          "id": "A0ABS3E8W6_9GAMM",
+          "ac": "A0ABS3E8W6",
+          "length": 353,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Microbulbifer salipaludis OX=187980 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 77,
+                "bits": 34.3,
+                "expectation": 3.5,
+                "identity": 47.2,
+                "positives": 58.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 36,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRF"
+                },
+                "pattern": "M D  + +RK+DHLDIVLD R A  +   G    RF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 36,
+                  "text": "MTDNDLVKRKNDHLDIVLDARRAKTSALTGFADYRF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 142,
+          "database": "TR",
+          "id": "A0A5B8SQM8_9GAMM",
+          "ac": "A0A5B8SQM8",
+          "length": 358,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pistricoccus aurantiacus OX=1883414 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 77,
+                "bits": 34.3,
+                "expectation": 3.5,
+                "identity": 50.0,
+                "positives": 58.3,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 36,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRF"
+                },
+                "pattern": "M    + +RK+DHLDIVLD R A A  A G    RF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 36,
+                  "text": "MASDDLVKRKNDHLDIVLDARRADAPTATGFADYRF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 143,
+          "database": "TR",
+          "id": "A0ACC8S7T1_9ENTR",
+          "ac": "A0ACC8S7T1",
+          "length": 347,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Enterobacter kobei OX=208224 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 76,
+                "bits": 33.9,
+                "expectation": 4.8,
+                "identity": 48.6,
+                "positives": 59.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M+D  ++QRK+DHLDIVLD   A      G    RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MKDRELTQRKNDHLDIVLDPARALKKRGTGFAEWRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 144,
+          "database": "TR",
+          "id": "A0ABU7NCZ7_PSEVI",
+          "ac": "A0ABU7NCZ7",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Pseudomonas viridiflava OX=33069 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 76,
+                "bits": 33.9,
+                "expectation": 4.8,
+                "identity": 48.6,
+                "positives": 64.9,
+                "gaps": 5,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M +  +S+RKDDHLDIVL +  A +    G E +RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 35,
+                  "text": "MDNIDLSRRKDDHLDIVLKQSFAGS--GTGLEAVRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 145,
+          "database": "TR",
+          "id": "A0A4R5UGH5_9HYPH",
+          "ac": "A0A4R5UGH5",
+          "length": 343,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Rhizobium deserti OX=2547961 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 75,
+                "bits": 33.5,
+                "expectation": 6.5,
+                "identity": 46.9,
+                "positives": 65.6,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 37,
+                  "text": "MSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "+++RK  HLDIVL   +   ++A G E IRFE",
+                "matchSeq": {
+                  "start": 2,
+                  "end": 33,
+                  "text": "LAERKKQHLDIVLAGSSVSGSIATGFEAIRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 146,
+          "database": "TR",
+          "id": "A0A3N4NMT2_9GAMM",
+          "ac": "A0A3N4NMT2",
+          "length": 344,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Candidatus Pantoea deserta OX=1869313 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 75,
+                "bits": 33.5,
+                "expectation": 6.5,
+                "identity": 64.0,
+                "positives": 84.0,
+                "gaps": 4,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 25,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPA"
+                },
+                "pattern": "M+DT +++RK+DHLDIVL   TAPA",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 24,
+                  "text": "MKDTDLTKRKNDHLDIVL-RNTAPA"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 147,
+          "database": "TR",
+          "id": "A0A175RQ67_9HYPH",
+          "ac": "A0A175RQ67",
+          "length": 345,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Aureimonas ureilytica OX=401562 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 75,
+                "bits": 33.5,
+                "expectation": 6.5,
+                "identity": 45.9,
+                "positives": 56.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M +  +  RK DHLDIVL      A V AG + +RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MPEADIRSRKGDHLDIVLRPALVSARVNAGFDAVRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 148,
+          "database": "SP",
+          "id": "IDI2_STUS1",
+          "ac": "A4VR98",
+          "length": 346,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Stutzerimonas stutzeri (strain A1501) OX=379731 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 75,
+                "bits": 33.5,
+                "expectation": 6.5,
+                "identity": 45.9,
+                "positives": 54.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M   ++  RK+DHLDIVLD   A A    G    RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MSKQSLVSRKNDHLDIVLDPTRAIAATGTGFGAFRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 149,
+          "database": "TR",
+          "id": "A0ACG5FEL4_9CYAN",
+          "ac": "A0ACG5FEL4",
+          "length": 353,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Desertifilum tharense IPPAS B-1220 OX=1781255 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 75,
+                "bits": 33.5,
+                "expectation": 6.5,
+                "identity": 51.5,
+                "positives": 54.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 4,
+                  "end": 36,
+                  "text": "TAMSQRKDDHLDIVLDERTAPATVAAGRECIRF"
+                },
+                "pattern": "T+   RK DHL I LDE     TV  G EC RF",
+                "matchSeq": {
+                  "start": 10,
+                  "end": 42,
+                  "text": "TSTQTRKADHLRICLDEDVQCHTVTTGLECYRF"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 150,
+          "database": "TR",
+          "id": "A0A947D5C1_9HYPH",
+          "ac": "A0A947D5C1",
+          "length": 339,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Prosthecodimorpha staleyi OX=2840188 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 74,
+                "bits": 33.1,
+                "expectation": 9.0,
+                "identity": 60.6,
+                "positives": 60.6,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 37,
+                  "text": "MSQRKDDHLDIVLDERTAPATVA-AGRECIRFE"
+                },
+                "pattern": "M  RKD HLDIVLD RTA    A  G E I FE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 33,
+                  "text": "MLDRKDQHLDIVLDGRTARYRQAETGFEAIAFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 151,
+          "database": "TR",
+          "id": "A0ABX8JUU2_9ENTR",
+          "ac": "A0ABX8JUU2",
+          "length": 343,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Leclercia pneumoniae OX=2815358 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 74,
+                "bits": 33.1,
+                "expectation": 9.0,
+                "identity": 50.0,
+                "positives": 58.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 4,
+                  "end": 37,
+                  "text": "TAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "T++SQRK DHLDIVL          +G E  RFE",
+                "matchSeq": {
+                  "start": 2,
+                  "end": 35,
+                  "text": "TSLSQRKSDHLDIVLRNTAGVRKCTSGFERWRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 152,
+          "database": "TR",
+          "id": "A0A5J4JLQ0_9BACI",
+          "ac": "A0A5J4JLQ0",
+          "length": 344,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Weizmannia acidilactici OX=2607726 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 74,
+                "bits": 33.1,
+                "expectation": 9.0,
+                "identity": 40.5,
+                "positives": 62.2,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M D+++S+RK +H+ +VL+E  A      G E  RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MADSSISKRKAEHIRVVLEENVAGKETTTGFEKYRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 153,
+          "database": "TR",
+          "id": "A0A8E2QFM2_9GAMM",
+          "ac": "A0A8E2QFM2",
+          "length": 346,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Stutzerimonas degradans OX=2968968 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 74,
+                "bits": 33.1,
+                "expectation": 9.0,
+                "identity": 45.9,
+                "positives": 54.1,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M D  ++ RK+DHLDIVLD         AG    RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MADNELTTRKNDHLDIVLDPLRTRGAQRAGFAAWRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 154,
+          "database": "TR",
+          "id": "A0A0N8GG22_9HYPH",
+          "ac": "A0A0N8GG22",
+          "length": 347,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Prosthecodimorpha hirschii OX=665126 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 74,
+                "bits": 33.1,
+                "expectation": 9.0,
+                "identity": 66.7,
+                "positives": 66.7,
+                "gaps": 3,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 9,
+                  "end": 37,
+                  "text": "RKDDHLDIVLDERTAPATVAA-GRECIRFE"
+                },
+                "pattern": "RKD HLDIVLD RTA    AA G E I FE",
+                "matchSeq": {
+                  "start": 12,
+                  "end": 41,
+                  "text": "RKDQHLDIVLDGRTARYRQAATGFEVIAFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 155,
+          "database": "TR",
+          "id": "A0ABW5CM22_9HYPH",
+          "ac": "A0ABW5CM22",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Aureimonas populi OX=1701758 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 74,
+                "bits": 33.1,
+                "expectation": 9.0,
+                "identity": 46.9,
+                "positives": 62.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 6,
+                  "end": 37,
+                  "text": "MSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "+ +RK DHLDIVL      A ++ G E +RFE",
+                "matchSeq": {
+                  "start": 13,
+                  "end": 44,
+                  "text": "IGERKSDHLDIVLRPSLPSARLSTGFEAVRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 156,
+          "database": "TR",
+          "id": "A0A3M2HTK3_9GAMM",
+          "ac": "A0A3M2HTK3",
+          "length": 349,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Stutzerimonas zhaodongensis OX=1176257 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 74,
+                "bits": 33.1,
+                "expectation": 9.0,
+                "identity": 55.2,
+                "positives": 65.5,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 9,
+                  "end": 37,
+                  "text": "RKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "RK+DHLDIVLD R A + V  G   + FE",
+                "matchSeq": {
+                  "start": 9,
+                  "end": 37,
+                  "text": "RKNDHLDIVLDPRRACSAVDPGYAALTFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 157,
+          "database": "TR",
+          "id": "A0A8X8K3Q6_9GAMM",
+          "ac": "A0A8X8K3Q6",
+          "length": 350,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Stenotrophomonas lacuserhaii OX=2760084 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 74,
+                "bits": 33.1,
+                "expectation": 9.0,
+                "identity": 45.9,
+                "positives": 56.8,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRFE"
+                },
+                "pattern": "M  + + +RK+DHLDIVLDE  A      G    RFE",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 37,
+                  "text": "MPQSELVKRKNDHLDIVLDEARAWQRAETGFAAYRFE"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "number": 158,
+          "database": "TR",
+          "id": "A0A1H1Z001_9GAMM",
+          "ac": "A0A1H1Z001",
+          "length": 354,
+          "description": "Isopentenyl-diphosphate delta-isomerase OS=Halopseudomonas xinjiangensis OX=487184 GN=fni PE=3 SV=1",
+          "alignments": {
+            "total": 1,
+            "alignment": [
+              {
+                "number": 1,
+                "score": 74,
+                "bits": 33.1,
+                "expectation": 9.0,
+                "identity": 44.4,
+                "positives": 66.7,
+                "gaps": 0,
+                "strand": "none/none",
+                "frame": "0/0",
+                "querySeq": {
+                  "start": 1,
+                  "end": 36,
+                  "text": "MRDTAMSQRKDDHLDIVLDERTAPATVAAGRECIRF"
+                },
+                "pattern": "M  + + +RK+DHLDIVLD + A A+  +G   +RF",
+                "matchSeq": {
+                  "start": 1,
+                  "end": 36,
+                  "text": "MGKSDLVERKNDHLDIVLDAKRALASTDSGFAGVRF"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
