@@ -9,12 +9,8 @@ import subprocess
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from xmlProcess import build_pairs
-
 ROOT = Path(__file__).resolve().parent
-INPUT_FASTA = ROOT / "paired_hits.fasta"
-PSEUDOGENE_FASTA = ROOT / "data.fasta"
-BLAST_DIR = ROOT / "blast_results"
+INPUT_FASTA = ROOT / "PairPreProcess_out.json"
 OUTPUT_DIR = ROOT / "outputs"
 MMSEQS = "mmseqs"
 THREADS = 4
@@ -41,7 +37,8 @@ def embed_entries(entries):
     vectors = {}
     with torch.inference_mode():
         for entry in entries.values():
-            sequence = re.sub(r"[UZOBJ]", "X", entry["sequence"].upper())
+            sequence = re.sub(r"[UZOBJ]", "X", entry["alignments"]["alignment"][0]["matchSeq"]["text"].upper())
+            sequence = sequence.replace("-", "")
             if not sequence or re.search(r"[^ACDEFGHIKLMNPQRSTVWYX]", sequence):
                 raise ValueError(f"Invalid protein sequence in FASTA record {entry['id']}")
             if sequence not in vectors:
@@ -53,8 +50,6 @@ def embed_entries(entries):
                     total += hidden[0, :len(chunk)].float().sum(0)
                 vectors[sequence] = (total / len(sequence)).cpu().tolist()
             entry["embedding"] = vectors[sequence]
-            if entry["id"] % 100 == 0:
-                print(f"Embedded {entry['id']}/{len(entries)} records", flush=True)
 
 
 def main():
@@ -62,42 +57,27 @@ def main():
     if executable is None:
         raise SystemExit("Install MMseqs2 or set MMSEQS to the path of its executable.")
 
-    pseudogene_accessions = build_pairs(PSEUDOGENE_FASTA, BLAST_DIR, INPUT_FASTA)
-
     with TemporaryDirectory(prefix="mmseqs2-") as directory:
         work = Path(directory)
-        numbered_fasta = work / "records.fasta"
+        numbered_fasta = work / "records.fasta" # Temp work file
         entries = {}
         # A UniProt ID can occur twice, so use the 1-based FASTA position.
-        fasta = INPUT_FASTA.read_text().strip()
-        if not fasta:
-            raise ValueError(f"No FASTA records in {INPUT_FASTA}")
-        records = fasta.removeprefix(">").split("\n>")
+        input_data_file = None
+        with open(INPUT_FASTA, "r") as input:
+            input_data_file = json.load(input)
+        if not input_data_file:
+            raise ValueError("Could not load input file")
+
         with numbered_fasta.open("w") as numbered:
-            for record_id, record in enumerate(records, start=1):
-                header, _, sequence_lines = record.partition("\n")
-                fasta_id, *description = header.split(maxsplit=1)
-                database, accession, entry_name = fasta_id.split("|")
-                parts = re.split(r"\s+(OS|OX|GN|PE|SV)=", description[0] if description else "")
-                annotations = dict(zip(parts[1::2], parts[2::2]))
-                sequence = "".join(sequence_lines.split())
-                entries[record_id] = {
-                    "id": record_id,
-                    "fasta_id": fasta_id,
-                    "header": header,
-                    "database": database,
-                    "accession": accession,
-                    "tag": "pseudogene" if accession in pseudogene_accessions else "regular",
-                    "entry_name": entry_name,
-                    "protein_name": parts[0],
-                    "organism": annotations.get("OS"),
-                    "taxonomy_id": annotations.get("OX"),
-                    "gene_name": annotations.get("GN"),
-                    "protein_existence": annotations.get("PE"),
-                    "sequence_version": annotations.get("SV"),
-                    "sequence": sequence,
-                }
-                numbered.write(f">{record_id}\n{sequence}\n")
+            record_id = 1
+            for pair in input_data_file:
+                if "psudo" not in pair.keys() or "real" not in pair.keys():
+                    # Skip augmented data for now
+                    continue
+                for e in ("psudo", "real"):
+                    numbered.write(f">{record_id}\n{pair[e]["alignments"]["alignment"][0]["matchSeq"]["text"]}\n")
+                    entries[record_id] = pair[e]
+                    record_id += 1
 
         prefix = work / "clusters"
         subprocess.run(
@@ -131,7 +111,7 @@ def main():
         with TemporaryDirectory(dir=OUTPUT_DIR) as staging:
             pending = Path(staging) / "clusters.json"
             with pending.open("w", encoding="utf-8") as file:
-                json.dump(output, file, ensure_ascii=False, allow_nan=False)
+                json.dump(output, file, ensure_ascii=False, allow_nan=False, indent=4)
                 file.write("\n")
             pending.replace(OUTPUT_DIR / "clusters.json")
         shutil.copyfile(work / "clusters_rep_seq.fasta", OUTPUT_DIR / "cluster_representatives.fasta")
