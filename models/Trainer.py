@@ -26,9 +26,9 @@ hparams = {
     "val_fraction": 0.15,
     "test_fraction": 0.15,
     "hidden_sizes": (512, 64),
-    "batch_size": 16,
+    "batch_size": 8,
     "epochs": 256,
-    "early_stopping_patience": 256,
+    "early_stopping_patience": 16,
     "learning_rate": 1e-4,
     "weight_decay": 0.01,
     "betas": (0.9, 0.999),
@@ -38,12 +38,10 @@ hparams = {
 
 
 TUNING_EPOCHS = 20
-TUNING_TRIALS = 50
+TUNING_TRIALS = 1
 SEARCH_RANGES = {
     "learning_rate": (1e-4, 1e-3),
     "weight_decay": (0.001, 0.1),
-    "early_stopping_patience": (1, 200),
-    "batch_size": (2, 32),
 }
 
 

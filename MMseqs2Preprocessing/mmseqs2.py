@@ -53,6 +53,7 @@ def embed_entries(entries):
 
 
 def main():
+    from pprint import pprint
     executable = shutil.which(MMSEQS)
     if executable is None:
         raise SystemExit("Install MMseqs2 or set MMSEQS to the path of its executable.")
@@ -71,10 +72,10 @@ def main():
         with numbered_fasta.open("w") as numbered:
             record_id = 1
             for pair in input_data_file:
-                if "psudo" not in pair.keys() or "real" not in pair.keys():
-                    # Skip augmented data for now
-                    continue
-                for e in ("psudo", "real"):
+                for e in ("psudo", "real", "psudo_gen", "real_gen"):
+                    if e not in pair:
+                        continue
+                    pprint(pair)
                     numbered.write(f">{record_id}\n{pair[e]["alignments"]["alignment"][0]["matchSeq"]["text"]}\n")
                     entries[record_id] = pair[e]
                     record_id += 1
