@@ -10,12 +10,12 @@ import torch
 import torch.nn.functional as F
 from sklearn.metrics import accuracy_score, matthews_corrcoef, roc_auc_score
 
+import augment
 import data
 import embed
 import features
 import models
 
-MAX_LEN = 1024
 DEVICE = "cuda"
 METRICS = {
     "accuracy": lambda y, p, w=None: accuracy_score(y, p > 0.5, sample_weight=w),
@@ -25,12 +25,14 @@ METRICS = {
 
 
 def inputs(branch, items):
-    """Vector input, concatenated per-residue input and meta features of every item."""
+    """Vector input, concatenated per-residue input, its lengths and meta features."""
     sequences = [item["sequence"] for item in items]
     meta = features.features(sequences)
     if branch == "plm":
-        return *embed.load(items), meta
-    return meta[:, :1] if branch == "length" else meta, features.tokens(sequences), meta
+        return *embed.load(items), list(map(len, sequences)), meta
+    columns, view = features.BRANCHES[branch]
+    residues = list(map(view, sequences))
+    return meta[:, columns], features.tokens(residues), list(map(len, residues)), meta
 
 
 def standardize(x, train):
@@ -67,9 +69,10 @@ def fit(model, batch, labels, train, val, args):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--branch", choices=("length", "meta", "plm"), default="meta")
+    parser.add_argument("--branch", choices=(*features.BRANCHES, "plm"), default="meta")
     parser.add_argument("--model", choices=models.NAMES, default="mlp")
     parser.add_argument("--fuse", action="store_true", help="add meta features to head")
+    parser.add_argument("--augment", action="store_true", help="add synthetic pairs")
     parser.add_argument("--folds", type=int, default=data.FOLDS, help="test folds run")
     parser.add_argument("--seeds", type=int, default=3)
     parser.add_argument("--epochs", type=int, default=200)
@@ -80,14 +83,14 @@ def main():
     args = parser.parse_args()
     name = f"{args.branch}-{args.model}" + "-fuse" * args.fuse
 
-    items = data.load()
-    vec, flat, meta = inputs(args.branch, items)
+    items = data.load() + (augment.load() if args.augment else [])
+    vec, flat, lengths, meta = inputs(args.branch, items)
     sequence = args.model in models.SEQUENCE
     flat = torch.tensor(flat, device=DEVICE) if sequence else None
     labels = torch.tensor([item["label"] for item in items], device=DEVICE).float()
-    lengths = torch.tensor([len(item["sequence"]) for item in items], device=DEVICE)
+    lengths = torch.tensor(lengths, device=DEVICE)
     offsets = lengths.cumsum(0) - lengths
-    position = torch.arange(MAX_LEN, device=DEVICE)
+    position = torch.arange(features.MAX_LEN, device=DEVICE)
 
     args.out.mkdir(parents=True, exist_ok=True)
     predictions, metrics = [], []
@@ -103,7 +106,7 @@ def main():
                 return vec_k[idx], None, extra
             n, start = lengths[idx], offsets[idx]
             if crop:
-                room = (n - MAX_LEN + 1).clamp(min=1)
+                room = (n - features.MAX_LEN + 1).clamp(min=1)
                 start = start + (torch.rand(len(idx), device=DEVICE) * room).long()
             index = (start[:, None] + position).clamp(max=len(flat) - 1)
             return flat[index], position < n[:, None], extra

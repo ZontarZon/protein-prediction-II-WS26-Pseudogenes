@@ -1,6 +1,7 @@
 """ProtT5 per-residue embeddings (fp16, concatenated in item order) and their means."""
 
 import re
+from itertools import groupby
 
 import numpy as np
 
@@ -12,28 +13,34 @@ DIM = 1024
 EMBEDDINGS = data.DATASET / "embeddings"
 
 
-def load(items):
-    """Mean vectors (items, DIM) and per-residue vectors concatenated in item order."""
-    ids = np.load(EMBEDDINGS / "ids.npy")
-    mean = np.load(EMBEDDINGS / "mean.npy")
-    residues = np.load(EMBEDDINGS / "residues.npy", mmap_mode="r")
+def read(directory, items):
+    """Mean and per-residue vectors of a store that holds exactly the items."""
+    ids = np.load(directory / "ids.npy")
+    mean = np.load(directory / "mean.npy")
+    residues = np.load(directory / "residues.npy", mmap_mode="r")
     assert ids.tolist() == [item["id"] for item in items]
     assert len(residues) == sum(len(item["sequence"]) for item in items)
     return mean, residues
 
 
-def main():
+def load(items):
+    """Mean vectors (items, DIM) and per-residue vectors concatenated in item order."""
+    store = lambda item: item.get("embeddings", EMBEDDINGS)
+    parts = [read(d, list(group)) for d, group in groupby(items, store)]
+    return parts[0] if len(parts) == 1 else [np.concatenate(p) for p in zip(*parts)]
+
+
+def main(items, directory):
     import torch
     from transformers import T5EncoderModel, T5Tokenizer
 
-    items = data.load_items()
     tokenizer = T5Tokenizer.from_pretrained(CHECKPOINT, do_lower_case=False)
     encoder = T5EncoderModel.from_pretrained(CHECKPOINT, dtype=torch.float16)
     encoder = encoder.cuda().eval()
-    EMBEDDINGS.mkdir(parents=True, exist_ok=True)
+    directory.mkdir(parents=True, exist_ok=True)
     shape = (sum(len(item["sequence"]) for item in items), DIM)
     residues = np.lib.format.open_memmap(
-        EMBEDDINGS / "residues.npy", "w+", np.float16, shape
+        directory / "residues.npy", "w+", np.float16, shape
     )
     mean = np.empty((len(items), DIM), np.float32)
     offset = 0
@@ -48,9 +55,9 @@ def main():
             mean[k] = residues[offset : offset + len(sequence)].mean(0, np.float32)
             offset += len(sequence)
     residues.flush()
-    np.save(EMBEDDINGS / "mean.npy", mean)
-    np.save(EMBEDDINGS / "ids.npy", np.array([item["id"] for item in items]))
+    np.save(directory / "mean.npy", mean)
+    np.save(directory / "ids.npy", np.array([item["id"] for item in items]))
 
 
 if __name__ == "__main__":
-    main()
+    main(data.load_items(), EMBEDDINGS)

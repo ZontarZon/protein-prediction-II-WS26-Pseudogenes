@@ -45,6 +45,7 @@ def main():
     parser.add_argument("--results", type=Path, default=data.ROOT / "results")
     parser.add_argument("--references", nargs="+", default=["plm-mlp", "length-logreg"])
     parser.add_argument("--bootstrap", type=int, default=1000)
+    parser.add_argument("--baseline", type=Path, help="results to pair each run with")
     args = parser.parse_args()
 
     items = data.load()
@@ -52,7 +53,14 @@ def main():
     groups = np.array([item["group"] for item in items])
     pid = {int(row["id"]): float(row["identity"]) for row in read(identity.IDENTITY)}
     pid = np.array([pid[item["id"]] for item in items])
-    prob = dict(runs(args.results, {item["id"]: k for k, item in enumerate(items)}))
+    index = {item["id"]: k for k, item in enumerate(items)}
+    prob = dict(runs(args.results, index))
+    names, references, note = list(prob), args.references, ""
+    if args.baseline:
+        base = args.baseline.name
+        prob |= {f"{base}/{name}": p for name, p in runs(args.baseline, index)}
+        references = [*references, base]
+        note = f" Δ vs {base} is to the same-named run in {base}/."
     count = groups.max() + 1
     draws = np.random.default_rng(0).integers(count, size=(args.bootstrap, count))
     weights = [None] + [np.bincount(draw, minlength=count)[groups] for draw in draws]
@@ -69,7 +77,9 @@ def main():
         ])
 
     def delta(name, reference, metric, subset="all"):
-        if name == reference:
+        paired = f"{reference}/{name}"
+        reference = paired if paired in prob else reference
+        if name == reference or reference not in prob:
             return "–"
         values = scores(name, metric, subset) - scores(reference, metric, subset)
         return interval(values)
@@ -87,13 +97,13 @@ def main():
         yield from ("", f"## {title} by identity of pseudogene to parent (BLAST, %)")
         yield from ("", header)
         yield from (row(name, *(interval(scores(name, metric, b)) for b in bins))
-                    for name in prob)
-        for r in args.references:
+                    for name in names)
+        for r in references:
             yield from ("", f"### Paired Δ{title} vs {r} by identity", "", header)
             yield from (row(name, *(delta(name, r, metric, b) for b in bins))
-                        for name in prob)
+                        for name in names)
 
-    compared = [(m, r) for m in COMPARED for r in args.references]
+    compared = [(m, r) for m in COMPARED for r in references]
     limitations = (data.ROOT / "README.md").read_text().split("## Limitations")[1]
     lines = [
         "# Model comparison", "",
@@ -101,11 +111,11 @@ def main():
         f"{seeds} seeds. Metrics on the pooled out-of-fold predictions, averaged over "
         f"seeds, with 95% CIs from {args.bootstrap} bootstrap resamples of groups. "
         "Accuracy and MCC threshold at 0.5. Δ is the paired difference to the named "
-        "run on the same resamples.", "",
+        "run on the same resamples." + note, "",
         row("model", *METRICS, *(f"Δ{COMPARED[m]} vs {r}" for m, r in compared)),
         row(*["---"] * (len(METRICS) + len(compared) + 1)),
         *(row(name, *(interval(scores(name, m)) for m in METRICS),
-              *(delta(name, r, m) for m, r in compared)) for name in prob),
+              *(delta(name, r, m) for m, r in compared)) for name in names),
         *(line for m, title in COMPARED.items() for line in by_identity(m, title)),
         "", "## Limitations" + limitations,
     ]

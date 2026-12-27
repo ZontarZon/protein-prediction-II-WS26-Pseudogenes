@@ -20,6 +20,11 @@ family member it was trained on.
 - `dataset/identity.tsv` (built by `identity.py`): BLAST percent identity of each
   pseudogene to its parent, from `../MMseqs2Preprocessing/blast_results`. Both items of
   a pair get the value. It is used only for reporting.
+- `dataset/synthetic.tsv` (built by `augment.py`): optional extra training pairs from
+  `MMseqs2Preprocessing/PairPreProcess.py`, a functional protein's BLAST-aligned region
+  (label 0) and a copy with 20% random substitutions (label 1). Pairs with an item at
+  ≥50% identity over ≥80% of its length to any real item are dropped (570 of 2632
+  kept), so they train on every fold and are never validated or tested on.
 - Only the sequence is ever a model input. `data.load_items` drops every annotation
   field.
 
@@ -32,6 +37,7 @@ family member it was trained on.
 | `features.py` | sequence features (length, composition, …) and tokens |
 | `embed.py` | ProtT5 per-residue (fp16) and mean embeddings → `dataset/embeddings/` |
 | `identity.py` | pseudogene–parent identity from the BLAST XML |
+| `augment.py` | synthetic training pairs and their embeddings (`run.py --augment`) |
 | `models/` | `logreg`, `mlp`, `transformer`, `la` (Light Attention) |
 | `run_all.sh` | every compared configuration |
 | `report.py` | comparison table with group-bootstrap CIs → `results/summary.md` |
@@ -40,7 +46,9 @@ family member it was trained on.
 
 | branch | vector input (`logreg`, `mlp`) | per-residue input (`transformer`, `la`) |
 | --- | --- | --- |
-| `length` | log length | – |
+| `length` | log length | one constant token, d=128 |
+| `comp` | amino-acid composition (20 fractions of the length) | 256 quantiles of the sorted residues, d=128 |
+| `comp-len` | log length and composition | sorted residues, d=128 |
 | `meta` | sequence features | learned amino-acid embeddings, d=128 |
 | `plm` | mean ProtT5 | ProtT5 per residue projected to d=256 |
 
@@ -55,6 +63,7 @@ Use the `pp2-pseudo` environment, with `mmseqs` on `PATH`. Run from this folder.
 python data.py        # MMseqs2 + groups + folds; prints fold balance and leakage check
 python identity.py    # identity file (needs ../MMseqs2Preprocessing/blast_results)
 python embed.py       # ProtT5 embeddings, about 1 min on one GPU, about 1 GB on disk
+python augment.py PairPreProcess_out.json  # optional synthetic pairs, about 30 s
 ```
 
 Smoke test (1 fold, 1 seed, 3 epochs, every model):
@@ -68,6 +77,13 @@ Full comparison (5 folds × 3 seeds) and report:
 ```bash
 ./run_all.sh 2>&1 | tee results/run.log
 python report.py
+```
+
+The same with the synthetic pairs added to training, paired with the runs above:
+
+```bash
+./run_all.sh --augment --out results-aug 2>&1 | tee results-aug/run.log
+python report.py --results results-aug --baseline results
 ```
 
 Each configuration writes `results/<name>.metrics.tsv` (per-fold accuracy, AUROC, MCC)
