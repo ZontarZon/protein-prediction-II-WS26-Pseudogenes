@@ -69,10 +69,14 @@ def fit(model, batch, labels, train, val, args):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--dataset", choices=("uniprot", "merged"), default="uniprot")
     parser.add_argument("--branch", choices=(*features.BRANCHES, "plm"), default="meta")
     parser.add_argument("--model", choices=models.NAMES, default="mlp")
     parser.add_argument("--fuse", action="store_true", help="add meta features to head")
-    parser.add_argument("--augment", action="store_true", help="add synthetic pairs")
+    parser.add_argument(
+        "--augment", nargs="?", const="synthetic", default=None,
+        help="add extra training TSV (default: synthetic)",
+    )
     parser.add_argument("--folds", type=int, default=data.FOLDS, help="test folds run")
     parser.add_argument("--seeds", type=int, default=3)
     parser.add_argument("--epochs", type=int, default=200)
@@ -81,9 +85,13 @@ def main():
     parser.add_argument("--lr", type=float, default=3e-4)
     parser.add_argument("--out", type=Path, default=data.ROOT / "results")
     args = parser.parse_args()
+    if args.dataset == "merged" and args.augment == "gencode":
+        raise SystemExit("gencode is already part of --dataset merged")
     name = f"{args.branch}-{args.model}" + "-fuse" * args.fuse
 
-    items = data.load() + (augment.load() if args.augment else [])
+    items = data.load(args.dataset)
+    if args.augment:
+        items += augment.load(args.augment)
     vec, flat, lengths, meta = inputs(args.branch, items)
     sequence = args.model in models.SEQUENCE
     flat = torch.tensor(flat, device=DEVICE) if sequence else None

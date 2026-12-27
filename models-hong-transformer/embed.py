@@ -46,7 +46,7 @@ def main(items, directory):
     offset = 0
     with torch.inference_mode():
         for k, item in enumerate(items):
-            sequence = re.sub(r"[UZOBJ]", "X", item["sequence"])
+            sequence = re.sub(r"[UZOBJ]", "X", item["sequence"].upper())
             for start in range(0, len(sequence), CHUNK):
                 chunk = sequence[start : start + CHUNK]
                 batch = tokenizer(" ".join(chunk), return_tensors="pt").to("cuda")

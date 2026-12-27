@@ -42,16 +42,19 @@ def interval(values):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--dataset", choices=("uniprot", "merged"), default="uniprot")
     parser.add_argument("--results", type=Path, default=data.ROOT / "results")
     parser.add_argument("--references", nargs="+", default=["plm-mlp", "length-logreg"])
     parser.add_argument("--bootstrap", type=int, default=1000)
     parser.add_argument("--baseline", type=Path, help="results to pair each run with")
     args = parser.parse_args()
 
-    items = data.load()
+    items = data.load(args.dataset)
     y = np.array([item["label"] for item in items])
     groups = np.array([item["group"] for item in items])
-    pid = {int(row["id"]): float(row["identity"]) for row in read(identity.IDENTITY)}
+    sources = np.array([item["source"] for item in items])
+    id_path = identity.IDENTITY if args.dataset == "uniprot" else data.IDENTITY_MERGED
+    pid = {int(row["id"]): float(row["identity"]) for row in read(id_path)}
     pid = np.array([pid[item["id"]] for item in items])
     index = {item["id"]: k for k, item in enumerate(items)}
     prob = dict(runs(args.results, index))
@@ -65,7 +68,11 @@ def main():
     draws = np.random.default_rng(0).integers(count, size=(args.bootstrap, count))
     weights = [None] + [np.bincount(draw, minlength=count)[groups] for draw in draws]
     bins = {b: (pid >= low) & (pid < high) for b, (low, high) in BINS.items()}
-    subsets = {"all": np.ones(len(y), bool), **bins}
+    src_masks = (
+        {s: sources == s for s in ("uniprot", "gencode")}
+        if args.dataset == "merged" else {}
+    )
+    subsets = {"all": np.ones(len(y), bool), **bins, **src_masks}
 
     @cache
     def scores(name, metric, subset="all"):
@@ -88,20 +95,25 @@ def main():
         return "| " + " | ".join(cells) + " |"
 
     seeds = len(next(iter(prob.values())))
-    header = "\n".join([
-        row("model", *(f"{b} (n={m.sum() // 2} pairs)" for b, m in bins.items())),
-        row(*["---"] * (len(bins) + 1)),
-    ])
 
-    def by_identity(metric, title):
-        yield from ("", f"## {title} by identity of pseudogene to parent (BLAST, %)")
-        yield from ("", header)
-        yield from (row(name, *(interval(scores(name, metric, b)) for b in bins))
+    def by_subset(metric, title, heading, label, masks):
+        head = "\n".join([
+            row("model", *(f"{k} (n={m.sum() // 2} pairs)" for k, m in masks.items())),
+            row(*["---"] * (len(masks) + 1)),
+        ])
+        yield from ("", f"## {heading}", "", head)
+        yield from (row(name, *(interval(scores(name, metric, k)) for k in masks))
                     for name in names)
         for r in references:
-            yield from ("", f"### Paired Δ{title} vs {r} by identity", "", header)
-            yield from (row(name, *(delta(name, r, metric, b) for b in bins))
+            yield from ("", f"### Paired Δ{title} vs {r} by {label}", "", head)
+            yield from (row(name, *(delta(name, r, metric, k) for k in masks))
                         for name in names)
+
+    def by_identity(metric, title):
+        heading = f"{title} by identity of pseudogene to parent (BLAST, %)"
+        yield from by_subset(metric, title, heading, "identity", bins)
+        if src_masks:
+            yield from by_subset(metric, title, f"{title} by source", "source", src_masks)
 
     compared = [(m, r) for m in COMPARED for r in references]
     limitations = (data.ROOT / "README.md").read_text().split("## Limitations")[1]

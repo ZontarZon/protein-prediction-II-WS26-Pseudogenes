@@ -25,6 +25,18 @@ family member it was trained on.
   (label 0) and a copy with 20% random substitutions (label 1). Pairs with an item at
   ≥50% identity over ≥80% of its length to any real item are dropped (570 of 2632
   kept), so they train on every fold and are never validated or tested on.
+- `dataset/gencode_2way.tsv` (built by `gencode.py`): balanced GENCODE v50 2-way
+  human pairs from branch `origin/gencode` (1049 unique parent proteins, 1 longest
+  truncated pseudogene each, 2098 items). `dataset/gencode.tsv` keeps the 989 pairs
+  without a UniProt homolog for `--augment gencode`. `dataset/split_merged.tsv` and
+  `dataset/identity_merged.tsv` hold the unified 3414-item MMseqs2-grouped 5-fold split
+  (1442 groups, 45 spanning both UniProt and GENCODE, 0 crossing folds) for
+  `--dataset merged`.
+  - `gencode_main_processed` (7332 positive-only human rows) is excluded because no
+    paired human negatives exist in the repo (mixing with 68.5% non-human UniProt
+    items creates class imbalance and a species shortcut).
+  - `origin/philipp:MMseqs2Preprocessing/realgenes.json` is excluded because its
+    sequences are BLAST-aligned partial fragments with gap dashes.
 - Only the sequence is ever a model input. `data.load_items` drops every annotation
   field.
 
@@ -38,6 +50,7 @@ family member it was trained on.
 | `embed.py` | ProtT5 per-residue (fp16) and mean embeddings → `dataset/embeddings/` |
 | `identity.py` | pseudogene–parent identity from the BLAST XML |
 | `augment.py` | synthetic training pairs and their embeddings (`run.py --augment`) |
+| `gencode.py` | balanced GENCODE 2-way pairs, UniProt filter, merged split and embeddings |
 | `models/` | `logreg`, `mlp`, `transformer`, `la` (Light Attention) |
 | `run_all.sh` | every compared configuration |
 | `report.py` | comparison table with group-bootstrap CIs → `results/summary.md` |
@@ -64,6 +77,7 @@ python data.py        # MMseqs2 + groups + folds; prints fold balance and leakag
 python identity.py    # identity file (needs ../MMseqs2Preprocessing/blast_results)
 python embed.py       # ProtT5 embeddings, about 1 min on one GPU, about 1 GB on disk
 python augment.py PairPreProcess_out.json  # optional synthetic pairs, about 30 s
+python gencode.py     # GENCODE 2-way pairs, embeddings and merged split, about 1 min
 ```
 
 Smoke test (1 fold, 1 seed, 3 epochs, every model):
@@ -84,6 +98,16 @@ The same with the synthetic pairs added to training, paired with the runs above:
 ```bash
 ./run_all.sh --augment --out results-aug 2>&1 | tee results-aug/run.log
 python report.py --results results-aug --baseline results
+```
+
+The same with non-homologous GENCODE 2-way pairs added to training (`results-gencode`),
+and the unified 3414-item grouped 5-fold benchmark (`results-merged`):
+
+```bash
+./run_all.sh --augment gencode --out results-gencode 2>&1 | tee results-gencode/run.log
+python report.py --results results-gencode --baseline results
+./run_all.sh --dataset merged --out results-merged 2>&1 | tee results-merged/run.log
+python report.py --dataset merged --results results-merged
 ```
 
 Each configuration writes `results/<name>.metrics.tsv` (per-fold accuracy, AUROC, MCC)

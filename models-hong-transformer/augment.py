@@ -33,27 +33,36 @@ def pairs(path):
             if "real_gen" in p]
 
 
-def homologous(items):
+def homologous(items, name="synthetic"):
     """Ids of the items that match a real item."""
-    directory = data.MMSEQS_DIR / "synthetic"
+    directory = data.MMSEQS_DIR / name
     directory.mkdir(parents=True, exist_ok=True)
-    for name, fasta in (("real", data.load_items()), ("synthetic", items)):
+    for kind, fasta in (("real", data.load_items()), (name, items)):
         text = "".join(f">{i['id']}\n{i['sequence']}\n" for i in fasta)
-        (directory / f"{name}.fasta").write_text(text)
+        (directory / f"{kind}.fasta").write_text(text)
     hits = directory / "hits.m8"
-    command = [data.MMSEQS, "easy-search", directory / "synthetic.fasta",
+    command = [data.MMSEQS, "easy-search", directory / f"{name}.fasta",
                directory / "real.fasta", hits, directory / "tmp"]
     options = ["--min-seq-id", "0.5", "-c", "0.8", "--cov-mode", "2", "-v", "1"]
     subprocess.run(command + options, check=True)
     return {line.split("\t")[0] for line in hits.open()}
 
 
-def load():
-    """Synthetic items; fold -1 is never a validation or test fold."""
-    with SYNTHETIC.open() as file:
+def load(name="synthetic"):
+    """Extra training items; fold -1 is never a validation or test fold."""
+    path = data.DATASET / f"{name}.tsv"
+    extra = {"fold": -1, "embeddings": embed.EMBEDDINGS / name}
+    with path.open() as file:
         rows = csv.DictReader(file, delimiter="\t")
-        extra = {"fold": -1, "embeddings": EMBEDDINGS}
-        return [{**row, "label": int(row["label"]), **extra} for row in rows]
+        return [
+            {
+                "id": int(row["id"]) if row["id"].isdigit() else row["id"],
+                "label": int(row["label"]),
+                "sequence": row["sequence"],
+                **extra,
+            }
+            for row in rows
+        ]
 
 
 def main(path):
